@@ -1,0 +1,1560 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SCIENCE REVIEW M.1</title>
+<meta name="claude:search" content="เว็บไซต์ทบทวนวิทยาศาสตร์ ม.1 ก่อนสอบกลางภาค เรื่องการหดและขยายตัวของสสาร และการถ่ายโอนพลังงานความร้อน มีสรุปความรู้พร้อมภาพประกอบแบบจำลอง คลังแนวข้อสอบ 100 ข้อพร้อมเฉลย และสนามสอบจำลองจับเวลา หน้าตาแบบเว็บการศึกษาสมัยใหม่โทนกรมท่า ฟ้า และส้ม คล้ายติวออนไลน์หรือแบบฝึกหัดอินเทอร์แอคทีฟ">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--navy:#0F172A;--blue:#2563EB;--sky:#38BDF8;--orange:#F97316;--yellow:#FACC15;--off:#F8FAFC;--red:#DC2626;--green:#16A34A;
+--bg:light-dark(#F8FAFC,#0B1222);--card:light-dark(#FFFFFF,#131C31);--ink:light-dark(#0F172A,#E5ECF6);--mut:light-dark(#475569,#9FB0C8);--line:light-dark(#E2E8F0,#24324F);--panel:light-dark(#F1F5F9,#18233D);--soft-b:light-dark(#EFF6FF,#132447);--soft-o:light-dark(#FFF7ED,#2A1C12);--soft-y:light-dark(#FEFCE8,#29260F);--soft-r:light-dark(#FEF2F2,#2B1517);--soft-g:light-dark(#F0FDF4,#11261A);--soft-s:light-dark(#F0F9FF,#0F2533)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 Prompt,Kanit,"Noto Sans Thai","Leelawadee UI",Thonburi,Sarabun,Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{line-height:1.25;margin:0 0 .5em;font-weight:600}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+.scroll,pre{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<marker id="ah-hot" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#F97316"/></marker>
+<marker id="ah-cold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0EA5E9"/></marker>
+<marker id="ah-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#64748B"/></marker>
+<marker id="ah-yel" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#EAB308"/></marker>
+<linearGradient id="g-rod" x1="0" x2="1"><stop offset="0" stop-color="#F97316"/><stop offset=".45" stop-color="#FDBA74"/><stop offset="1" stop-color="#94A3B8"/></linearGradient>
+<radialGradient id="g-sun"><stop offset="0" stop-color="#FDE047"/><stop offset=".6" stop-color="#FACC15"/><stop offset="1" stop-color="#F97316"/></radialGradient>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.3 5.8 20.9l1.6-7L2 9.2l7.1-.6z" fill="currentColor"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></symbol>
+<symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 21h6v-1.5H9zm3-19a7 7 0 0 0-4 12.7V17a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.3A7 7 0 0 0 12 2z" fill="currentColor"/></symbol>
+<symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 2L1 21h22zm1 15h-2v-2h2zm0-4h-2V9h2z" fill="currentColor"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M12 3L2 12h3v8h5v-5h4v5h5v-8h3z" fill="currentColor"/></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 17a7 7 0 1 1 7-7 7 7 0 0 1-7 7zm0-11a4 4 0 1 0 4 4 4 4 0 0 0-4-4zm0 5.5A1.5 1.5 0 1 1 13.5 12 1.5 1.5 0 0 1 12 13.5z" fill="currentColor"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v16H6.5A2.5 2.5 0 0 0 4 20.5zM6.5 19H20v3H6.5a1.5 1.5 0 0 1 0-3z" fill="currentColor"/></symbol>
+<symbol id="i-pen" viewBox="0 0 24 24"><path d="M3 17.3V21h3.7L17.8 9.9l-3.7-3.7zM20.7 7a1 1 0 0 0 0-1.4l-2.3-2.3a1 1 0 0 0-1.4 0l-1.8 1.8 3.7 3.7z" fill="currentColor"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><path d="M10 2a8 8 0 0 1 6.3 12.9l5.4 5.4-1.4 1.4-5.4-5.4A8 8 0 1 1 10 2zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12z" fill="currentColor"/></symbol>
+<symbol id="i-flame" viewBox="0 0 24 24"><path d="M13.5 1s.7 3.3-1.5 6.2C10 9.8 7 11 7 15a5 5 0 0 0 10 0c0-2.2-1-3.7-1-3.7s-.5 2.2-2 2.7c0 0 1.5-4-0.5-13z" fill="currentColor"/></symbol>
+<symbol id="i-snow" viewBox="0 0 24 24"><path d="M11 2h2v4.2l2.5-2.5 1.4 1.4L13 9v2h2l3.9-3.9 1.4 1.4L17.8 11H22v2h-4.2l2.5 2.5-1.4 1.4L15 13h-2v2l3.9 3.9-1.4 1.4-2.5-2.5V22h-2v-4.2l-2.5 2.5-1.4-1.4L11 15v-2H9l-3.9 3.9-1.4-1.4L6.2 13H2v-2h4.2L3.7 8.5l1.4-1.4L9 11h2V9L7.1 5.1l1.4-1.4L11 6.2z" fill="currentColor"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M9 16.2l-3.5-3.5L4 14.2l5 5 11-11-1.4-1.4z" fill="currentColor"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M18.3 5.7L12 12l6.3 6.3-1.4 1.4L10.6 13.4 4.3 19.7 2.9 18.3 9.2 12 2.9 5.7 4.3 4.3l6.3 6.3 6.3-6.3z" fill="currentColor"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8zm.5-13H11v6l5.2 3.2.8-1.3-4.5-2.7z" fill="currentColor"/></symbol>
+<symbol id="i-up" viewBox="0 0 24 24"><path d="M12 5l-7 7 1.4 1.4L11 8.8V20h2V8.8l4.6 4.6L19 12z" fill="currentColor"/></symbol>
+</defs>
+</svg>
+
+<style>
+#prog{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,var(--sky),var(--orange));z-index:60;transition:width .1s}
+header.top{position:sticky;top:0;z-index:50;background:var(--navy);color:#fff;box-shadow:0 2px 14px rgba(0,0,0,.18)}
+header.top .wrap{display:flex;align-items:center;gap:12px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:700;letter-spacing:.3px;margin-right:auto;font-size:17px;line-height:1.1}
+.brand small{display:block;font-weight:400;font-size:12.5px;color:#BAE6FD}
+.logo{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--blue),var(--orange));display:grid;place-items:center;flex:none}
+.nav{display:flex;gap:6px}
+.nav a{color:#E2E8F0;text-decoration:none;padding:10px 14px;border-radius:12px;font-weight:500;min-height:44px;display:flex;align-items:center;gap:7px;font-size:16px}
+.nav a svg{width:18px;height:18px}
+.nav a:hover{background:rgba(255,255,255,.08)}
+.nav a.on{background:var(--blue);color:#fff}
+@media(max-width:600px){.brand .bn{display:none}.brand{font-size:15px}.nav{gap:4px}.nav a{padding:8px 11px;font-size:15px;white-space:nowrap}.nav a svg{display:none}}
+@media(max-width:440px){.brand>span:last-child{display:none}}
+#totop{position:fixed;right:16px;bottom:18px;width:50px;height:50px;border-radius:50%;border:0;background:var(--orange);color:#fff;box-shadow:0 6px 18px rgba(249,115,22,.4);display:grid;place-items:center;opacity:0;pointer-events:none;transform:translateY(10px);transition:.25s;z-index:40}
+#totop.show{opacity:1;pointer-events:auto;transform:none}
+#totop svg{width:24px;height:24px}
+.view{display:none}.view.on{display:block;animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 20px;border-radius:14px;border:2px solid transparent;font-weight:600;font-size:16.5px;text-decoration:none;transition:transform .15s,box-shadow .15s,background .15s;line-height:1.3;text-align:center}
+.btn svg{width:20px;height:20px;flex:none}
+.btn:active{transform:scale(.98)}
+.b-pri{background:var(--orange);color:#fff;box-shadow:0 6px 16px rgba(249,115,22,.3)}
+.b-pri:hover{background:#EA580C}
+.b-blue{background:var(--blue);color:#fff}
+.b-blue:hover{background:#1D4ED8}
+.b-ghost{background:var(--card);border-color:var(--line);color:var(--ink)}
+.b-ghost:hover{border-color:var(--sky)}
+.b-light{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.35);color:#fff}
+.b-light:hover{background:rgba(255,255,255,.18)}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+/* svg figure text */
+.sv{width:100%;height:auto;display:block}
+.sv text{font-family:Prompt,Kanit,"Noto Sans Thai",Tahoma,sans-serif}
+.tx{fill:var(--ink);font-size:15px}.tl{fill:var(--mut);font-size:13px}.tb{fill:var(--ink);font-size:16px;font-weight:600}
+.th{fill:#EA580C;font-weight:600}.tc{fill:#0284C7;font-weight:600}
+.pnl{fill:var(--panel)}
+.jg1{animation:jig 1.1s infinite ease-in-out;transform-box:fill-box;transform-origin:center}
+.jg2{animation:jig2 .32s infinite linear;transform-box:fill-box;transform-origin:center}
+@keyframes jig{0%,100%{transform:translate(0,0)}25%{transform:translate(1px,-.8px)}50%{transform:translate(-.8px,1px)}75%{transform:translate(-1px,-.6px)}}
+@keyframes jig2{0%,100%{transform:translate(0,0)}25%{transform:translate(3px,-2.5px)}50%{transform:translate(-2.5px,3px)}75%{transform:translate(-3px,-2px)}}
+.flow{stroke-dasharray:10 8;animation:flow 1.2s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-36}}
+.flick{animation:flick .5s infinite alternate ease-in-out;transform-box:fill-box;transform-origin:50% 100%}
+@keyframes flick{from{transform:scaleY(1)}to{transform:scaleY(1.12) scaleX(.94)}}
+.drop{animation:drop 3s infinite ease-in;transform-box:fill-box}
+@keyframes drop{0%,45%{transform:translateY(0);opacity:1}80%{transform:translateY(46px);opacity:0}100%{opacity:0}}
+.pulse{animation:pulse 2.4s infinite ease-in-out;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{50%{transform:scale(1.06);opacity:.85}}
+.bob{animation:bob 4s infinite ease-in-out}
+@keyframes bob{50%{transform:translateY(-8px)}}
+</style>
+<div id="prog"></div>
+<header class="top">
+<div class="wrap">
+<a class="brand" href="#home" data-route="home"><span class="logo"><svg width="22" height="22" style="color:#fff"><use href="#i-flame"/></svg></span><span>SCIENCE REVIEW M.1<small class="bn">วิทยาศาสตร์พื้นฐาน ว21102</small></span></a>
+<nav class="nav" aria-label="เมนูหลัก">
+<a href="#summary" data-route="summary"><svg><use href="#i-book"/></svg>สรุปความรู้</a>
+<a href="#practice" data-route="practice"><svg><use href="#i-pen"/></svg>แนวข้อสอบ</a>
+</nav>
+</div>
+</header>
+
+<!-- ================= HOME ================= -->
+<style>
+.hero{background:radial-gradient(900px 500px at 85% 20%,rgba(249,115,22,.28),transparent 60%),radial-gradient(700px 500px at 10% 90%,rgba(56,189,248,.22),transparent 60%),var(--navy);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:30px;align-items:center;padding-top:46px;padding-bottom:54px}
+.hero h1{font-size:clamp(34px,5.4vw,56px);line-height:1.05;margin:0 0 10px;font-weight:700;letter-spacing:.5px}
+.hero h1 span{color:var(--yellow)}
+.hero .th1{font-size:clamp(21px,2.6vw,28px);font-weight:600;color:#BAE6FD;margin:0 0 14px}
+.hero .quote{font-size:18px;color:#E2E8F0;border-left:4px solid var(--orange);padding:4px 0 4px 14px;margin:0 0 22px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:14.5px;color:#CBD5E1;margin:0 0 24px}
+.meta b{color:#fff;font-weight:500}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero-art{max-width:520px;width:100%;justify-self:center}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr);padding-top:30px}.hero-art{max-width:400px;order:-1}}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:-30px;position:relative}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 10px 28px rgba(15,23,42,.08);display:flex;gap:14px;align-items:center}
+.stat .ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;flex:none}
+.stat .ic svg{width:26px;height:26px}
+.stat b{display:block;font-size:26px;line-height:1.1}
+.stat span{font-size:14.5px;color:var(--mut)}
+@media(max-width:860px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.home-ch{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:34px 0 50px}
+.chc{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.chc .tag{align-self:flex-start;font-size:13.5px;padding:4px 12px;border-radius:99px;font-weight:600}
+.chc h3{font-size:23px;margin:0}
+.chc ul{margin:0;padding-left:20px;color:var(--mut);font-size:15.5px}
+.chc .btn{align-self:flex-start;margin-top:auto}
+@media(max-width:760px){.home-ch{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main>
+<section class="view" id="v-home">
+<div class="hero">
+<div class="wrap">
+<div>
+<h1>SCIENCE REVIEW <span>M.1</span></h1>
+<p class="th1">สรุปวิทยาศาสตร์ พิชิตสอบกลางภาค</p>
+<p class="quote">“เข้าใจหลักการ แม่นทุกเนื้อหา พร้อมก่อนลงสนามสอบ”</p>
+<div class="meta">
+<span>รายวิชา <b>วิทยาศาสตร์พื้นฐาน ว21102</b></span>
+<span>ระดับชั้น <b>มัธยมศึกษาปีที่ 1</b></span>
+<span>ภาคเรียนที่ <b>2 ปีการศึกษา 2569</b></span>
+<span><b>โรงเรียนสามเสนนอก (ประชาราษฎร์อนุกูล)</b></span>
+<span>ผู้สอน <b>ครูอริศรา สอนโยหา</b></span>
+</div>
+<div class="cta">
+<a class="btn b-pri" href="#summary" data-route="summary"><svg><use href="#i-book"/></svg>เริ่มอ่านสรุปความรู้</a>
+<a class="btn b-light" href="#practice" data-route="practice"><svg><use href="#i-pen"/></svg>เริ่มทำแนวข้อสอบ</a>
+</div>
+</div>
+<div class="hero-art">
+<svg class="sv" viewBox="0 0 480 400" role="img" aria-label="ภาพประกอบอนุภาค เทอร์มอมิเตอร์ และพลังงานความร้อน">
+<circle cx="240" cy="200" r="170" fill="rgba(255,255,255,.04)" stroke="rgba(255,255,255,.12)"/>
+<circle cx="240" cy="200" r="120" fill="none" stroke="rgba(56,189,248,.35)" stroke-dasharray="4 8"/>
+<g class="bob">
+<rect x="210" y="40" width="60" height="250" rx="30" fill="#E2E8F0"/>
+<rect x="226" y="56" width="28" height="230" rx="14" fill="#fff"/>
+<rect x="226" y="120" width="28" height="170" fill="#F97316"><animate attributeName="y" values="160;110;160" dur="5s" repeatCount="indefinite"/><animate attributeName="height" values="130;180;130" dur="5s" repeatCount="indefinite"/></rect>
+<circle cx="240" cy="310" r="44" fill="#E2E8F0"/><circle cx="240" cy="310" r="32" fill="#F97316"/>
+<g stroke="#94A3B8" stroke-width="3"><line x1="262" y1="80" x2="272" y2="80"/><line x1="262" y1="110" x2="272" y2="110"/><line x1="262" y1="140" x2="272" y2="140"/><line x1="262" y1="170" x2="272" y2="170"/><line x1="262" y1="200" x2="272" y2="200"/><line x1="262" y1="230" x2="272" y2="230"/></g>
+</g>
+<g fill="#38BDF8"><circle class="jg1" cx="90" cy="110" r="14"/><circle class="jg1" cx="122" cy="110" r="14" style="animation-delay:-.3s"/><circle class="jg1" cx="90" cy="142" r="14" style="animation-delay:-.6s"/><circle class="jg1" cx="122" cy="142" r="14" style="animation-delay:-.2s"/></g>
+<text x="106" y="186" text-anchor="middle" fill="#BAE6FD" font-size="15">เย็น: ชิดกัน</text>
+<g fill="#F97316"><circle class="jg2" cx="350" cy="250" r="14"/><circle class="jg2" cx="402" cy="246" r="14" style="animation-delay:-.1s"/><circle class="jg2" cx="352" cy="302" r="14" style="animation-delay:-.2s"/><circle class="jg2" cx="404" cy="300" r="14" style="animation-delay:-.15s"/></g>
+<text x="378" y="345" text-anchor="middle" fill="#FED7AA" font-size="15">ร้อน: ห่างกัน</text>
+<g fill="none" stroke="#FACC15" stroke-width="4" stroke-linecap="round" opacity=".9">
+<path class="flow" d="M330 70 q12 -14 24 0 t24 0 t24 0"/><path class="flow" d="M340 100 q12 -14 24 0 t24 0 t24 0" style="animation-delay:-.4s"/>
+</g>
+<path d="M100 300 q-8 -40 22 -64 q-4 30 14 40 q8 -20 2 -36 q30 22 24 60 a31 31 0 0 1 -62 0z" fill="#F97316" class="flick"/>
+<path d="M118 312 q-4 -22 12 -34 q2 18 12 24 q4 14 -4 22 a12 12 0 0 1 -20 -12z" fill="#FACC15" class="flick" style="animation-delay:-.2s"/>
+</svg>
+</div>
+</div>
+</div>
+<div class="wrap">
+<div class="stats">
+<div class="stat"><span class="ic" style="background:var(--soft-b);color:var(--blue)"><svg><use href="#i-book"/></svg></span><div><b>2</b><span>บทเรียนหลัก</span></div></div>
+<div class="stat"><span class="ic" style="background:var(--soft-o);color:var(--orange)"><svg><use href="#i-pen"/></svg></span><div><b>100</b><span>แนวข้อสอบ</span></div></div>
+<div class="stat"><span class="ic" style="background:var(--soft-s);color:#0284C7"><svg><use href="#i-target"/></svg></span><div><b>2</b><span>ครอบคลุม 2 ตัวชี้วัด</span></div></div>
+<div class="stat"><span class="ic" style="background:var(--soft-g);color:var(--green)"><svg><use href="#i-check"/></svg></span><div><b>ทุกข้อ</b><span>มีเฉลยพร้อมคำอธิบาย</span></div></div>
+</div>
+<div class="home-ch">
+<div class="chc"><span class="tag" style="background:var(--soft-o);color:#C2410C">บทที่ 1 · ตัวชี้วัด ว 2.3 ม.1/4</span><h3>การหดและขยายตัวของสสาร</h3><ul><li>ความร้อนกับการเคลื่อนที่และระยะห่างของอนุภาค</li><li>สิ่งที่เปลี่ยนและไม่เปลี่ยน: ปริมาตร มวล ความหนาแน่น</li><li>รางรถไฟ สะพาน สายไฟ บอลลูน เทอร์มอมิเตอร์</li></ul><a class="btn b-ghost" href="#summary" data-goto="ch1">อ่านบทที่ 1</a></div>
+<div class="chc"><span class="tag" style="background:var(--soft-s);color:#0369A1">บทที่ 2 · ตัวชี้วัด ว 2.3 ม.1/7</span><h3>การถ่ายโอนพลังงานความร้อน</h3><ul><li>การนำ การพา และการแผ่รังสีความร้อน</li><li>ตัวนำและฉนวนความร้อน สีและพื้นผิว</li><li>ลมบก ลมทะเล การออกแบบบ้านลดความร้อน</li></ul><a class="btn b-ghost" href="#summary" data-goto="ch2">อ่านบทที่ 2</a></div>
+</div>
+</div>
+</section>
+
+<!-- ================= SUMMARY ================= -->
+<style>
+.sum-head{background:var(--navy);color:#fff;padding:30px 0 26px}
+.sum-head h2{font-size:clamp(28px,4vw,40px);margin:0 0 4px}
+.sum-head p{margin:0;color:#BAE6FD}
+.sbar{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;position:relative}
+.srch{position:relative;flex:1 1 320px}
+.srch svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:20px;height:20px;color:#64748B}
+.srch input{width:100%;min-height:50px;border-radius:14px;border:2px solid transparent;padding:10px 14px 10px 44px;font-size:16px;background:#fff;color:#0F172A}
+.srch input:focus{border-color:var(--sky);outline:none}
+#sres{position:absolute;left:0;right:0;top:calc(100% + 6px);background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:14px;box-shadow:0 16px 36px rgba(0,0,0,.18);max-height:360px;overflow:auto;z-index:30;display:none}
+#sres.on{display:block}
+#sres button{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:12px 16px;min-height:48px}
+#sres button:hover,#sres button:focus{background:var(--soft-b)}
+#sres small{display:block;color:var(--mut);font-size:13.5px;line-height:1.5}
+#sres mark{background:var(--yellow);color:#0F172A;border-radius:3px}
+.chsw{display:flex;gap:8px}
+.chsw button{min-height:50px;border-radius:14px;border:2px solid rgba(255,255,255,.3);background:transparent;color:#fff;padding:8px 16px;font-weight:600}
+.chsw button.on{background:#fff;color:var(--navy);border-color:#fff}
+.sum-grid{display:grid;grid-template-columns:270px minmax(0,1fr);gap:28px;padding-top:26px;padding-bottom:60px}
+.toc{position:sticky;top:84px;align-self:start;max-height:calc(100vh - 100px);overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px}
+.toc h4{font-size:15px;color:var(--mut);margin:6px 8px 8px;font-weight:500}
+.toc a{display:block;text-decoration:none;color:var(--ink);padding:8px 10px;border-radius:10px;font-size:15px;line-height:1.45;border-left:3px solid transparent}
+.toc a:hover{background:var(--panel)}
+.toc a.on{background:var(--soft-b);border-left-color:var(--blue);color:var(--blue);font-weight:600}
+.toc-btn{display:none}
+@media(max-width:1000px){.sum-grid{grid-template-columns:minmax(0,1fr)}.toc{position:static;max-height:none;display:none}.toc.open{display:block}.toc-btn{display:flex}}
+.chap{display:none}.chap.on{display:block}
+.chap-title{display:flex;gap:16px;align-items:center;background:linear-gradient(120deg,var(--soft-o),var(--soft-s));border:1px solid var(--line);border-radius:22px;padding:22px 24px;margin-bottom:22px}
+.chap-title .num{width:64px;height:64px;border-radius:18px;display:grid;place-items:center;font-size:30px;font-weight:700;color:#fff;flex:none}
+.chap-title h2{font-size:clamp(24px,3.4vw,34px);margin:0}
+.chap-title p{margin:0;color:var(--mut);font-size:15.5px}
+.sec{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(18px,3vw,30px);margin-bottom:22px}
+.sec>h3{font-size:clamp(21px,2.6vw,26px);display:flex;gap:10px;align-items:baseline}
+.sec>h3 .n{color:var(--orange);font-weight:700;flex:none}
+.sec h4{font-size:18.5px;margin:22px 0 8px;color:var(--blue)}
+.sec p{margin:0 0 12px}
+.sec ul,.sec ol{margin:0 0 12px;padding-left:24px}
+.sec li{margin:3px 0}
+.k{color:var(--blue);font-weight:600}.h{color:#EA580C;font-weight:600}.c{color:#0284C7;font-weight:600}
+.fig{background:var(--panel);border-radius:18px;padding:14px;margin:14px 0 16px}
+.fig figcaption{font-size:14.5px;color:var(--mut);text-align:center;margin-top:8px}
+.bx{border-radius:16px;padding:14px 18px 12px;margin:14px 0;border:1px solid;font-size:16.5px}
+.bx .bt{display:flex;align-items:center;gap:8px;font-weight:700;font-size:14.5px;letter-spacing:.3px;margin-bottom:6px}
+.bx .bt svg{width:19px;height:19px}
+.bx p:last-child,.bx ul:last-child{margin-bottom:0}
+.must{background:var(--soft-b);border-color:#BFDBFE;border-left:6px solid var(--blue)}.must .bt{color:var(--blue)}
+.rem{background:var(--soft-y);border-color:#FDE68A;border-left:6px solid var(--yellow)}.rem .bt{color:#A16207}
+.tip{background:var(--soft-s);border-color:#BAE6FD;border-left:6px solid var(--sky)}.tip .bt{color:#0369A1}
+.care{background:var(--soft-r);border-color:#FECACA;border-left:6px solid var(--red)}.care .bt{color:var(--red)}
+.life{background:var(--soft-g);border-color:#BBF7D0;border-left:6px solid var(--green)}.life .bt{color:var(--green)}
+.exam{background:var(--soft-o);border-color:#FED7AA;border-left:6px solid var(--orange)}.exam .bt{color:#C2410C}
+@media(prefers-color-scheme:dark){.bx{border-color:var(--line)}}
+:root[data-theme=dark] .bx{border-color:var(--line)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media(max-width:760px){.two,.three{grid-template-columns:minmax(0,1fr)}}
+.mini{background:var(--panel);border-radius:16px;padding:16px}
+.mini h5{font-size:17px;margin:0 0 6px}
+.mini p{font-size:15.5px;margin:0 0 6px}
+table.t{width:100%;border-collapse:separate;border-spacing:0;font-size:15.5px;margin:12px 0;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+table.t th{background:var(--navy);color:#fff;font-weight:600;padding:11px 12px;text-align:left;vertical-align:top}
+table.t td{padding:10px 12px;border-top:1px solid var(--line);vertical-align:top;background:var(--card)}
+table.t tr:nth-child(even) td{background:var(--panel)}
+.up{color:#EA580C;font-weight:600}.down{color:#0284C7;font-weight:600}.same{color:var(--green);font-weight:600}
+.app-card{background:var(--panel);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:6px}
+.app-card h5{font-size:18px;margin:0;display:flex;gap:8px;align-items:center}
+.app-card h5 .dot{width:10px;height:10px;border-radius:50%;background:var(--orange);flex:none}
+.app-card p{margin:0;font-size:15.5px}
+.app-card .why{font-size:15px;color:var(--mut)}
+.chain{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
+.chain span{background:var(--soft-b);color:var(--blue);border-radius:99px;padding:6px 14px;font-weight:600;font-size:15px}
+.chain i{font-style:normal;color:var(--mut)}
+.order{display:grid;gap:8px;margin:12px 0}
+.order div{display:flex;align-items:center;gap:12px;font-size:15.5px}
+.order .bar{height:26px;border-radius:8px;display:flex;align-items:center;padding:0 10px;color:#fff;font-weight:600;font-size:14px;white-space:nowrap}
+.order .lab{width:90px;flex:none;font-weight:600}
+.sec-foot{display:flex;justify-content:flex-end;margin-top:6px}
+.sec-foot a{font-size:14.5px;color:var(--blue);text-decoration:none;font-weight:600;padding:8px}
+@media(max-width:600px){table.t{font-size:15px}table.t.stack thead{display:none}table.t.stack tr{display:grid;padding:8px 0;border-top:1px solid var(--line);background:var(--card)}table.t.stack tr:first-child{border-top:0}table.t.stack tr:nth-child(even){background:var(--panel)}table.t.stack td{display:flow-root;border:0;background:transparent!important;padding:4px 12px 4px 7.6em;text-align:start}table.t.stack td::before{content:attr(data-l);float:inline-start;width:6.8em;margin-inline-start:-7.2em;white-space:normal;font-weight:600;color:var(--mut);font-size:13.5px}table.t.stack td:empty{display:none}}
+</style>
+<section class="view" id="v-summary">
+<div class="sum-head">
+<div class="wrap">
+<h2>สรุปความรู้</h2>
+<p>อ่านทีละหัวข้อ ดูภาพประกอบ แล้วกดไปฝึกทำแนวข้อสอบได้ทันที</p>
+<div class="sbar">
+<div class="srch"><svg><use href="#i-search"/></svg><input id="q" type="search" placeholder="ค้นหาคำศัพท์หรือหัวข้อ เช่น ฉนวน, ลมทะเล, ความหนาแน่น" autocomplete="off" aria-label="ค้นหาคำศัพท์หรือหัวข้อ"><div id="sres" role="listbox"></div></div>
+<div class="chsw" role="tablist"><button data-ch="ch1" class="on" role="tab">บทที่ 1</button><button data-ch="ch2" role="tab">บทที่ 2</button></div>
+</div>
+</div>
+</div>
+<div class="wrap sum-grid">
+<div>
+<button class="btn b-ghost toc-btn" id="tocbtn" style="width:100%;margin-bottom:12px" aria-expanded="false">สารบัญ ▾</button>
+<nav class="toc" id="toc" aria-label="สารบัญ"></nav>
+</div>
+<div id="chaps">
+
+<!-- ========== CHAPTER 1 ========== -->
+<article class="chap on" id="ch1">
+<div class="chap-title"><span class="num" style="background:var(--orange)">1</span><div><h2>การหดและขยายตัวของสสาร</h2><p>ตัวชี้วัด ว 2.3 ม.1/4 · ตระหนักถึงประโยชน์ของความรู้ของการหดและขยายตัวของสสารเนื่องจากความร้อน โดยวิเคราะห์สถานการณ์ปัญหา และเสนอแนะวิธีการนำความรู้มาแก้ปัญหาในชีวิตประจำวัน</p></div></div>
+
+<section class="sec" id="s1-1" data-t="ความหมายของการหดตัวและขยายตัว">
+<h3><span class="n">1.1</span>ความหมายของการหดตัวและขยายตัวของสสาร</h3>
+<p><b class="k">การขยายตัวของสสาร</b> คือ การที่สสารมี <b class="h">ปริมาตรเพิ่มขึ้น</b> เมื่อ <b class="h">ได้รับความร้อน</b></p>
+<p><b class="k">การหดตัวของสสาร</b> คือ การที่สสารมี <b class="c">ปริมาตรลดลง</b> เมื่อ <b class="c">สูญเสียความร้อน</b></p>
+<p>สสารทุกสถานะ (ของแข็ง ของเหลว แก๊ส) หดและขยายตัวได้ โดยไม่ต้องเปลี่ยนสถานะ เช่น แท่งเหล็กร้อนขึ้นก็ยาวขึ้นเล็กน้อยแต่ยังเป็นของแข็งอยู่</p>
+<div class="bx must"><div class="bt"><svg><use href="#i-star"/></svg>MUST KNOW — ความรู้สำคัญ</div><p>ได้รับความร้อน → <b class="h">ขยายตัว</b> (ปริมาตรเพิ่ม) &nbsp;|&nbsp; สูญเสียความร้อน → <b class="c">หดตัว</b> (ปริมาตรลด)</p></div>
+<div class="bx life"><div class="bt"><svg><use href="#i-home"/></svg>REAL LIFE — ตัวอย่างในชีวิตประจำวัน</div><p>ฝาขวดโลหะที่แน่นจะคลายออกเมื่อราดน้ำอุ่น ส่วนลูกโป่งที่พองจะแฟบลงเล็กน้อยเมื่อนำไปไว้ในห้องแอร์เย็น ๆ</p></div>
+<div class="bx care"><div class="bt"><svg><use href="#i-alert"/></svg>BE CAREFUL — จุดที่มักเข้าใจผิด</div><p>การขยายตัว <b>ไม่ใช่</b> การเปลี่ยนสถานะ และ <b>ไม่ใช่</b> การที่สสารมีเนื้อสารเพิ่มขึ้น สสารยังเป็นสารเดิม มีมวลเท่าเดิม แค่ใช้ที่มากขึ้น</p></div>
+</section>
+
+<section class="sec" id="s1-2" data-t="ความร้อนกับการเคลื่อนที่และระยะห่างของอนุภาค แบบจำลองอนุภาค">
+<h3><span class="n">1.2</span>ความร้อนกับอนุภาค: การเคลื่อนที่ ระยะห่าง และปริมาตร</h3>
+<h4>หลักการทางวิทยาศาสตร์</h4>
+<p>สสารประกอบด้วย <b class="k">อนุภาค</b> จำนวนมากที่เคลื่อนที่ (สั่น หมุน หรือเคลื่อนที่ไปมา) ตลอดเวลา</p>
+<ul>
+<li><b class="h">ได้รับความร้อน</b> → อนุภาคมีพลังงานมากขึ้น → <b class="h">เคลื่อนที่/สั่นเร็วขึ้นและแรงขึ้น</b> → ผลักกันให้ <b class="h">ระยะห่างระหว่างอนุภาคเพิ่มขึ้น</b> → <b class="h">ปริมาตรเพิ่มขึ้น</b> (ขยายตัว)</li>
+<li><b class="c">สูญเสียความร้อน</b> → อนุภาคมีพลังงานน้อยลง → <b class="c">เคลื่อนที่ช้าลง</b> → <b class="c">ระยะห่างลดลง</b> → <b class="c">ปริมาตรลดลง</b> (หดตัว)</li>
+</ul>
+<figure class="fig"><div data-fig="heat"></div><figcaption>ภาพที่ 1 แบบจำลองอนุภาคของสสารก่อนและหลังได้รับความร้อน — จำนวนและขนาดอนุภาคเท่าเดิม แต่สั่นแรงขึ้นและอยู่ห่างกันมากขึ้น</figcaption></figure>
+<figure class="fig"><div data-fig="cool"></div><figcaption>ภาพที่ 2 แบบจำลองอนุภาคของสสารก่อนและหลังสูญเสียความร้อน — อนุภาคสั่นช้าลงและเข้ามาชิดกันมากขึ้น</figcaption></figure>
+<p><b>ถ้าให้ความร้อนต่อไปจนเปลี่ยนสถานะ</b> เช่น ต้มน้ำจนกลายเป็นไอ อนุภาคจะ <b class="h">เคลื่อนที่เร็วมากและเป็นอิสระ</b> แยกห่างจากกันมาก (ไม่ใช่เคลื่อนที่ช้าลงหรือจับตัวกันแน่นขึ้น)</p>
+<div class="chain"><span>ความร้อนเพิ่ม</span><i>→</i><span>อนุภาคเคลื่อนที่เร็วขึ้น</span><i>→</i><span>ระยะห่างเพิ่ม</span><i>→</i><span>ปริมาตรเพิ่ม</span></div>
+<div class="bx tip"><div class="bt"><svg><use href="#i-bulb"/></svg>SCIENCE TIP — เทคนิคช่วยจำ</div><p>นึกถึง <b>นักเรียนในห้องตอนพักเที่ยง</b>: ตอนนั่งเรียนเงียบ ๆ (เย็น) ทุกคนนั่งชิดกัน พอได้ยินเสียงออด (ได้รับพลังงาน) ทุกคนวิ่งเล่น ต้องการพื้นที่มากขึ้น แต่ <b>จำนวนคนเท่าเดิม ตัวเท่าเดิม</b></p></div>
+<div class="bx care"><div class="bt"><svg><use href="#i-alert"/></svg>BE CAREFUL — จุดที่มักเข้าใจผิด</div><p>สสารขยายตัว <b>ไม่ใช่เพราะอนุภาคพองตัวใหญ่ขึ้น</b> แต่เพราะ <b>ระยะห่างระหว่างอนุภาคเพิ่มขึ้น</b> ในแบบจำลองจึงต้องวาดอนุภาคขนาดเท่าเดิมและจำนวนเท่าเดิมเสมอ</p></div>
+</section>
+
+<section class="sec" id="s1-3" data-t="ขนาด จำนวนอนุภาค มวล ความหนาแน่น ตารางเปรียบเทียบการได้รับและสูญเสียความร้อน">
+<h3><span class="n">1.3</span>อะไรเปลี่ยน อะไรไม่เปลี่ยน: ขนาด จำนวน มวล และความหนาแน่น</h3>
+<h4>ขนาดและจำนวนอนุภาค</h4>
+<p>ความร้อนไม่ได้สร้างอนุภาคใหม่และไม่ได้ทำให้อนุภาคหายไป จึงมี <b class="k">จำนวนอนุภาคเท่าเดิม</b> และ <b class="k">ขนาดของอนุภาคแต่ละอนุภาคเท่าเดิม</b></p>
+<h4>มวลของสสาร</h4>
+<p><b class="k">มวล</b> คือ ปริมาณเนื้อสาร เมื่อจำนวนอนุภาคเท่าเดิม <b class="same">มวลจึงเท่าเดิม</b> (ถ้าไม่มีการสูญเสียหรือเพิ่มเนื้อสาร) เช่น เหล็ก 500 กรัม ร้อนขึ้นก็ยังมีมวล 500 กรัม</p>
+<h4>ความหนาแน่นของสสาร</h4>
+<p><b class="k">ความหนาแน่น</b> = มวล ÷ ปริมาตร (มวลต่อหนึ่งหน่วยปริมาตร)</p>
+<ul>
+<li>ได้รับความร้อน: มวลเท่าเดิม แต่ปริมาตรเพิ่ม → <b class="h">ความหนาแน่นลดลง</b></li>
+<li>สูญเสียความร้อน: มวลเท่าเดิม แต่ปริมาตรลด → <b class="c">ความหนาแน่นเพิ่มขึ้น</b></li>
+</ul>
+<p><b>ตารางเปรียบเทียบ</b> (เงื่อนไข: สสารหดหรือขยายตัวได้อย่างอิสระ และไม่มีการสูญเสียเนื้อสาร)</p>
+<table class="t stack">
+<thead><tr><th>สิ่งที่พิจารณา</th><th>เมื่อได้รับความร้อน</th><th>เมื่อสูญเสียความร้อน</th><th>สรุป</th></tr></thead>
+<tbody>
+<tr><td>การเคลื่อนที่ของอนุภาค</td><td class="up">เร็วขึ้น / สั่นแรงขึ้น</td><td class="down">ช้าลง / สั่นเบาลง</td><td>เปลี่ยนแปลง</td></tr>
+<tr><td>ระยะห่างระหว่างอนุภาค</td><td class="up">เพิ่มขึ้น</td><td class="down">ลดลง</td><td>เปลี่ยนแปลง</td></tr>
+<tr><td>ปริมาตร</td><td class="up">เพิ่มขึ้น (ขยายตัว)</td><td class="down">ลดลง (หดตัว)</td><td>เปลี่ยนแปลง</td></tr>
+<tr><td>ความหนาแน่น</td><td class="down">ลดลง</td><td class="up">เพิ่มขึ้น</td><td>เปลี่ยนแปลง</td></tr>
+<tr><td>ขนาดของอนุภาค</td><td class="same">เท่าเดิม</td><td class="same">เท่าเดิม</td><td>ไม่เปลี่ยนแปลง</td></tr>
+<tr><td>จำนวนอนุภาค</td><td class="same">เท่าเดิม</td><td class="same">เท่าเดิม</td><td>ไม่เปลี่ยนแปลง</td></tr>
+<tr><td>มวล</td><td class="same">เท่าเดิม</td><td class="same">เท่าเดิม</td><td>ไม่เปลี่ยนแปลง</td></tr>
+</tbody>
+</table>
+<div class="bx rem"><div class="bt"><svg><use href="#i-pin"/></svg>REMEMBER — จำให้แม่น</div><p><b>3 ไม่เปลี่ยน</b>: ขนาดอนุภาค · จำนวนอนุภาค · มวล<br><b>4 เปลี่ยน</b>: การเคลื่อนที่ · ระยะห่าง · ปริมาตร · ความหนาแน่น (ความหนาแน่นเปลี่ยน <b>สวนทาง</b> กับปริมาตร)</p></div>
+<div class="bx tip"><div class="bt"><svg><use href="#i-bulb"/></svg>SCIENCE TIP — เทคนิคช่วยจำ</div><p>“<b>ร้อน–โปร่ง–ลอย</b> / <b>เย็น–แน่น–จม</b>” สสารที่ร้อนกว่าจะหนาแน่นน้อยกว่า จึงลอยขึ้นเหนือสสารชนิดเดียวกันที่เย็นกว่า (ใช้ต่อในเรื่องบอลลูนและการพาความร้อน)</p></div>
+<div class="bx care"><div class="bt"><svg><use href="#i-alert"/></svg>BE CAREFUL — จุดที่มักเข้าใจผิด</div><p>“ร้อนขึ้นแล้วหนักขึ้น” หรือ “ร้อนขึ้นแล้วเบาลง” ผิดทั้งคู่ — <b>มวลเท่าเดิม</b> สิ่งที่ลดลงคือ <b>ความหนาแน่น</b></p></div>
+</section>
+
+<section class="sec" id="s1-4" data-t="การขยายตัวของของแข็ง ของเหลว แก๊ส การเรียงลำดับ">
+<h3><span class="n">1.4</span>การขยายตัวของของแข็ง ของเหลว และแก๊ส</h3>
+<div class="three">
+<div class="mini"><h5>ของแข็ง</h5><p>อนุภาคเรียงชิดกัน มี <b class="k">แรงยึดเหนี่ยวมาก</b> สั่นอยู่กับที่ จึง <b>ขยายตัวได้น้อย</b> และสังเกตได้ยาก</p></div>
+<div class="mini"><h5>ของเหลว</h5><p>อนุภาคอยู่ใกล้กันแต่เลื่อนไถลได้ แรงยึดเหนี่ยวปานกลาง จึง <b>ขยายตัวได้มากกว่าของแข็ง</b></p></div>
+<div class="mini"><h5>แก๊ส</h5><p>อนุภาคอยู่ห่างกันมาก <b class="k">แรงยึดเหนี่ยวน้อยมาก</b> เคลื่อนที่อิสระ จึง <b>ขยายตัวได้มากที่สุด</b></p></div>
+</div>
+<figure class="fig"><div data-fig="states"></div><figcaption>ภาพที่ 3 เมื่อได้รับความร้อนเท่ากัน แก๊สขยายตัวมากที่สุด รองลงมาคือของเหลว และของแข็งขยายตัวน้อยที่สุด</figcaption></figure>
+<p><b>การเรียงลำดับความสามารถในการขยายตัวโดยทั่วไป</b> (เมื่อได้รับความร้อนเท่ากัน)</p>
+<div class="order">
+<div><span class="lab">แก๊ส</span><span class="bar" style="width:100%;background:var(--orange)">มากที่สุด</span></div>
+<div><span class="lab">ของเหลว</span><span class="bar" style="width:62%;background:#FB923C">ปานกลาง</span></div>
+<div><span class="lab">ของแข็ง</span><span class="bar" style="width:28%;background:#FDBA74;color:#7C2D12">น้อยที่สุด</span></div>
+</div>
+<div class="bx rem"><div class="bt"><svg><use href="#i-pin"/></svg>REMEMBER — จำให้แม่น</div><p><b>แก๊ส &gt; ของเหลว &gt; ของแข็ง</b> &nbsp;ยิ่งแรงยึดเหนี่ยวระหว่างอนุภาคน้อย ยิ่งขยายตัวได้มาก</p><p><b>สารต่างชนิดกันขยายตัวได้ไม่เท่ากัน</b> แม้อยู่ในสถานะเดียวกัน เช่น โลหะขยายตัวได้มากกว่าแก้ว ทองเหลืองขยายตัวได้มากกว่าเหล็ก</p></div>
+<div class="bx tip"><div class="bt"><svg><use href="#i-bulb"/></svg>SCIENCE TIP — เทคนิคช่วยจำ</div><p>“<b>แก๊สเก่ง เหลวกลาง แข็งน้อย</b>” — ยิ่งอนุภาคเป็นอิสระ ยิ่งยืดขยายได้ไกล</p></div>
+<div class="bx care"><div class="bt"><svg><use href="#i-alert"/></svg>BE CAREFUL — จุดที่มักเข้าใจผิด</div><p>ของแข็งก็ขยายตัว แม้จะเห็นไม่ชัด รางรถไฟยาวหลายสิบเมตรจึงยืดออกได้หลายมิลลิเมตร ต้องเว้นรอยต่อไว้</p></div>
+</section>
+
+<section class="sec" id="s1-5" data-t="การประยุกต์ใช้ รางรถไฟ สะพาน ถนนคอนกรีต สายไฟฟ้า">
+<h3><span class="n">1.5</span>การนำความรู้ไปใช้ (1): โครงสร้างที่ต้องเผื่อการขยายตัว</h3>
+<p>วิศวกรต้อง <b class="k">เผื่อที่ว่าง</b> ให้วัสดุขยายตัวในวันร้อน และ <b class="k">เผื่อความยาว</b> ให้วัสดุหดตัวในวันเย็น ไม่เช่นนั้นวัสดุจะโก่ง แตก หรือขาด</p>
+<figure class="fig"><div data-fig="rail"></div><figcaption>ภาพที่ 4 รอยต่อรางรถไฟ: วันที่อากาศเย็น รอยต่อกว้าง วันที่อากาศร้อน รางขยายตัวจนรอยต่อแคบลง</figcaption></figure>
+<div class="two">
+<div class="app-card"><h5><span class="dot"></span>การเว้นรอยต่อรางรถไฟ</h5><p><b>หลักการ:</b> เหล็กขยายตัวเมื่อร้อน หดตัวเมื่อเย็น</p><p class="why">เหตุผล: ถ้าไม่เว้นช่องว่าง วันที่แดดร้อนรางจะขยายตัวดันกันจน <b>โก่งงอ</b> ทำให้รถไฟตกรางได้</p></div>
+<div class="app-card"><h5><span class="dot"></span>รอยต่อสะพานและถนนคอนกรีต</h5><p><b>หลักการ:</b> คอนกรีตและเหล็กขยายตัวเมื่อร้อน</p><p class="why">เหตุผล: เว้นร่องรอยต่อ (บางแห่งใส่ยางมะตอยหรือวัสดุยืดหยุ่น หรือทำรอยต่อเหล็กแบบฟันหวี) ให้แผ่นคอนกรีตขยายได้โดย <b>ไม่ดันกันจนแตกร้าว</b></p></div>
+<div class="app-card"><h5><span class="dot"></span>การติดตั้งสายไฟฟ้า</h5><p><b>หลักการ:</b> สายโลหะหดตัวเมื่ออากาศเย็น</p><p class="why">เหตุผล: ขึงสายให้ <b>หย่อน</b> เล็กน้อย เมื่ออากาศเย็นสายจะหดสั้นลงโดยไม่ตึงจน <b>ขาด</b> หรือดึงเสาให้ล้ม</p></div>
+<div class="app-card"><h5><span class="dot"></span>คิดต่อ: ติดตั้งตอนไหนต้องเว้นมาก</h5><p>ถ้าวางรางหรือเทคอนกรีตในวันที่ <b class="c">อากาศเย็น</b> วัสดุกำลังหดอยู่ ต่อไปจะขยายได้อีกมาก จึงต้องเว้นช่องว่าง <b>กว้างกว่า</b> การติดตั้งในวันที่ร้อน</p></div>
+</div>
+<div class="bx exam"><div class="bt"><svg><use href="#i-target"/></svg>EXAM FOCUS — ประเด็นสำคัญสำหรับเตรียมสอบ</div><p>โจทย์มักถามว่า “ทำไม” ให้ตอบเป็น 2 ท่อน: <b>หลักการ</b> (ขยายตัวเมื่อร้อน/หดตัวเมื่อเย็น) + <b>ผลถ้าไม่ทำ</b> (โก่ง แตก ขาด)</p></div>
+</section>
+
+<section class="sec" id="s1-6" data-t="ฝาขวดโลหะ น้ำอุ่น ลูกปิงปอง บอลลูนลมร้อน เทอร์มอมิเตอร์ การบรรจุของเหลว">
+<h3><span class="n">1.6</span>การนำความรู้ไปใช้ (2): ของใช้และอุปกรณ์รอบตัว</h3>
+<div class="two">
+<div class="app-card"><h5><span class="dot"></span>เปิดฝาขวดโลหะด้วยน้ำอุ่น</h5><p><b>หลักการ:</b> โลหะขยายตัวได้มากกว่าแก้วเมื่อได้รับความร้อนเท่ากัน</p><p class="why">เหตุผล: ราดน้ำอุ่นที่ <b>ฝา</b> ฝาโลหะขยายตัวมากกว่าปากขวดแก้ว ช่องว่างระหว่างฝากับขวดกว้างขึ้น ฝาจึงหลวม เปิดง่าย (ถ้านำไปแช่เย็น ฝาจะหดและแน่นกว่าเดิม)</p></div>
+<div class="app-card"><h5><span class="dot"></span>ลูกปิงปองที่ยุบแต่ไม่แตก</h5><p><b>หลักการ:</b> อากาศ (แก๊ส) ภายในขยายตัวได้มากเมื่อได้รับความร้อน</p><p class="why">เหตุผล: แช่ในน้ำร้อน อากาศภายในร้อนขึ้น ขยายตัว <b>ดันผิวลูกปิงปองที่ยุบให้คืนรูป</b> — ถ้าลูกปิงปอง <b>แตก</b> อากาศจะรั่วออก จึงดันผิวไม่ได้</p></div>
+<div class="app-card"><h5><span class="dot"></span>บอลลูนลมร้อน</h5><p><b>หลักการ:</b> อากาศร้อนขยายตัว ความหนาแน่นลดลง</p><p class="why">เหตุผล: หัวพ่นไฟทำให้อากาศในบอลลูนร้อน อากาศขยายตัวจนบางส่วนออกไปทางปากบอลลูน อากาศข้างในจึง <b>หนาแน่นน้อยกว่าอากาศเย็นภายนอก</b> บอลลูนจึงลอยขึ้น ลดไฟให้อากาศเย็นลง บอลลูนจะลดระดับ</p></div>
+<div class="app-card"><h5><span class="dot"></span>เทอร์มอมิเตอร์ชนิดของเหลว</h5><p><b>หลักการ:</b> ของเหลว (ปรอทหรือแอลกอฮอล์ผสมสี) ขยายตัวเมื่อร้อน หดตัวเมื่อเย็น</p><p class="why">เหตุผล: กระเปาะรับความร้อน ของเหลวขยายตัวขึ้นไปใน <b>หลอดแก้วเส้นเล็ก</b> ปริมาตรเปลี่ยนนิดเดียวก็ทำให้ระดับขยับชัดเจน อ่านค่าอุณหภูมิได้ง่าย</p></div>
+<div class="app-card"><h5><span class="dot"></span>การบรรจุของเหลวลงในภาชนะ</h5><p><b>หลักการ:</b> ของเหลวขยายตัวได้มากกว่าภาชนะที่เป็นของแข็ง</p><p class="why">เหตุผล: ต้อง <b>เว้นที่ว่างด้านบน</b> ของขวดหรือถัง เมื่ออากาศร้อน ของเหลวขยายตัวมากกว่าภาชนะ ถ้าเติมจนเต็มอาจ <b>ล้น ดันฝา หรือภาชนะแตก</b> · หม้อน้ำรถยนต์ก็ไม่ควรเติมน้ำจนเต็ม เพราะน้ำร้อนขึ้นขณะเครื่องยนต์ทำงานและขยายตัว</p></div>
+<div class="app-card"><h5><span class="dot"></span>เทอร์โมสแตท (Thermostat)</h5><p><b>หลักการ:</b> สารต่างชนิดกันขยายตัวไม่เท่ากัน</p><p class="why">เหตุผล: ใช้ <b>แผ่นโลหะคู่</b> (โลหะ 2 ชนิดประกบกัน) เมื่อร้อน โลหะที่ขยายตัวมากกว่าทำให้แผ่นโค้งงอ ไปตัดหรือต่อวงจรไฟฟ้า ใช้ควบคุมอุณหภูมิในเตารีด หม้อหุงข้าว ตู้เย็น</p></div>
+<div class="app-card"><h5><span class="dot"></span>โคมลอย</h5><p><b>หลักการ:</b> เหมือนบอลลูนลมร้อน</p><p class="why">เหตุผล: เปลวไฟใต้โคมทำให้อากาศในโคมร้อน ขยายตัว ความหนาแน่นน้อยกว่าอากาศภายนอก โคมจึงลอยขึ้น</p></div>
+<div class="app-card"><h5><span class="dot"></span>สรุปการใช้ประโยชน์</h5><p>ใช้ <b class="h">การขยายตัว</b>: เปิดฝาขวด ลูกปิงปอง บอลลูน โคมลอย เทอร์มอมิเตอร์ เทอร์โมสแตท</p><p>ป้องกันผลเสียจาก <b class="h">ขยาย</b>/<b class="c">หด</b>: รางรถไฟ สะพาน ถนน สายไฟ การบรรจุของเหลว</p></div>
+</div>
+<div class="two">
+<figure class="fig"><div data-fig="balloon"></div><figcaption>ภาพที่ 5 บอลลูนลมร้อน: อากาศร้อนภายในอนุภาคห่างกัน ความหนาแน่นน้อยกว่าอากาศภายนอก</figcaption></figure>
+<figure class="fig"><div data-fig="thermo"></div><figcaption>ภาพที่ 6 เทอร์มอมิเตอร์: ของเหลวหดตัวในน้ำเย็น และขยายตัวในน้ำร้อน</figcaption></figure>
+</div>
+<div class="bx care"><div class="bt"><svg><use href="#i-alert"/></svg>BE CAREFUL — จุดที่มักเข้าใจผิด</div><ul><li>บอลลูนลอยเพราะอากาศข้างใน <b>หนาแน่นน้อยกว่า</b> อากาศรอบ ๆ ไม่ใช่เพราะ “อนุภาคเบาลง”</li><li>เปิดฝาขวดต้องทำให้ <b>ฝาโลหะ</b> ร้อน ไม่ใช่แช่ทั้งขวดในน้ำเย็น</li><li>ของเหลวในเทอร์มอมิเตอร์ไม่ได้ “เพิ่มปริมาณ” แต่ขยายตัว มวลเท่าเดิม</li></ul></div>
+<div class="bx tip"><div class="bt"><svg><use href="#i-bulb"/></svg>SCIENCE TIP — เทคนิคช่วยจำ</div><p>ถ้าโจทย์มีวัสดุ 2 ชนิดประกบกัน (ฝาโลหะ+ขวดแก้ว, ของเหลว+ถัง) ให้ถามตัวเองว่า “<b>ใครขยายตัวมากกว่า</b>” แล้วคิดต่อว่าช่องว่างกว้างขึ้นหรือแคบลง</p></div>
+</section>
+
+<section class="sec" id="s1-7" data-t="สรุปบทที่ 1 ประเด็นสอบ">
+<h3><span class="n">1.7</span>สรุปท้ายบทและประเด็นสอบ</h3>
+<div class="bx exam"><div class="bt"><svg><use href="#i-target"/></svg>EXAM FOCUS — ประเด็นสำคัญสำหรับเตรียมสอบ</div><ul>
+<li>อ่านแบบจำลอง: ภาพที่อนุภาค <b>ห่างกันกว่า</b> = อุณหภูมิสูงกว่า ปริมาตรมากกว่า ความหนาแน่นน้อยกว่า (สารเดียวกัน จำนวนเท่ากัน)</li>
+<li>แบบจำลองที่ถูกต้องต้องมี <b>จำนวนอนุภาคเท่าเดิม ขนาดเท่าเดิม</b></li>
+<li>วิเคราะห์ข้อความหลายข้อ: มองหาคำว่า “มวลเพิ่ม” “อนุภาคใหญ่ขึ้น” “จำนวนอนุภาคเพิ่ม” ซึ่งเป็น <b>ข้อความผิด</b></li>
+<li>เรียงลำดับการขยายตัว: <b>แก๊ส &gt; ของเหลว &gt; ของแข็ง</b></li>
+<li>สถานการณ์ในชีวิตประจำวัน: บอกได้ว่าใช้หลักการ <b>ขยายตัว</b> หรือ <b>หดตัว</b> และของสถานะใด</li>
+<li>โจทย์ “ข้อใดไม่เกี่ยวข้องกับการหด/ขยายตัว”: ระวังตัวเลือกที่เป็นเรื่องอื่น เช่น <b>พืชสังเคราะห์ด้วยแสง</b> (ไม่เกี่ยว) · <b>ด้ามจับพลาสติก</b> (ฉนวนความร้อน) · <b>ช่องระบายความร้อนของบ้าน</b> (การพาความร้อน)</li>
+<li>ลูกปิงปองยุบต้องแช่ <b>น้ำร้อน</b> ไม่ใช่น้ำเย็น · ราดน้ำอุ่นที่ฝาโลหะทำให้ฝา <b>ขยายตัว</b> ไม่ใช่หดตัว</li>
+</ul></div>
+<div class="sec-foot"><a href="#practice" data-practice="ch1">ฝึกแนวข้อสอบบทที่ 1 →</a></div>
+</section>
+</article>
+
+<!-- ========== CHAPTER 2 ========== -->
+<article class="chap" id="ch2">
+<div class="chap-title"><span class="num" style="background:var(--blue)">2</span><div><h2>การถ่ายโอนพลังงานความร้อน</h2><p>ตัวชี้วัด ว 2.3 ม.1/7 · ออกแบบ เลือกใช้ และสร้างอุปกรณ์เพื่อแก้ปัญหาในชีวิตประจำวันโดยใช้ความรู้เกี่ยวกับการถ่ายโอนความร้อน</p></div></div>
+
+<section class="sec" id="s2-1" data-t="ความหมายของการถ่ายโอนพลังงานความร้อน ทิศทาง สมดุลความร้อน">
+<h3><span class="n">2.1</span>ความหมายและทิศทางการถ่ายโอนพลังงานความร้อน</h3>
+<p><b class="k">การถ่ายโอนพลังงานความร้อน</b> คือ การที่พลังงานความร้อนเคลื่อนที่จากที่หนึ่งไปยังอีกที่หนึ่ง</p>
+<p><b class="k">ทิศทาง:</b> ความร้อนถ่ายโอนจาก <b class="h">บริเวณ/วัตถุที่มีอุณหภูมิสูงกว่า</b> ไปยัง <b class="c">บริเวณ/วัตถุที่มีอุณหภูมิต่ำกว่า</b> เสมอ และจะถ่ายโอนไปเรื่อย ๆ จน <b class="k">อุณหภูมิเท่ากัน</b> เรียกว่า <b class="k">สมดุลความร้อน</b></p>
+<p>เมื่อถึงสมดุลความร้อน อุณหภูมิสุดท้ายจะอยู่ <b>ระหว่าง</b> อุณหภูมิของวัตถุร้อนและวัตถุเย็น วัตถุร้อนจะเย็นลง วัตถุเย็นจะร้อนขึ้น</p>
+<div class="bx must"><div class="bt"><svg><use href="#i-star"/></svg>MUST KNOW — ความรู้สำคัญ</div><p>ร้อน <b class="h">→</b> เย็น เสมอ · การถ่ายโอนความร้อนมี 3 แบบ: <b>การนำความร้อน</b> · <b>การพาความร้อน</b> · <b>การแผ่รังสีความร้อน</b></p></div>
+<div class="bx care"><div class="bt"><svg><use href="#i-alert"/></svg>BE CAREFUL — จุดที่มักเข้าใจผิด</div><p>ไม่มี “ความเย็นไหล” จับแก้วน้ำแข็งแล้วมือเย็นเพราะ <b>ความร้อนจากมือถ่ายโอนไปยังแก้ว</b> มือจึงสูญเสียความร้อน ไม่ใช่ความเย็นจากแก้วไหลเข้ามือ</p></div>
+<div class="bx life"><div class="bt"><svg><use href="#i-home"/></svg>REAL LIFE — ตัวอย่างในชีวิตประจำวัน</div><p>นมร้อนที่ตั้งทิ้งไว้จะค่อย ๆ เย็นลงจนเท่าอุณหภูมิห้อง ส่วนน้ำเย็นจากตู้เย็นจะค่อย ๆ อุ่นขึ้นจนเท่าอุณหภูมิห้องเช่นกัน</p></div>
+</section>
+
+<section class="sec" id="s2-2" data-t="การนำความร้อน Conduction กลไก ตัวกลาง ของแข็ง">
+<h3><span class="n">2.2</span>การนำความร้อน (Conduction)</h3>
+<p><b class="k">ความหมาย:</b> การถ่ายโอนความร้อนผ่านตัวกลาง โดย <b class="k">อนุภาคของตัวกลางสั่นและส่งต่อพลังงานให้อนุภาคที่อยู่ติดกัน</b> ทีละต่อ ๆ ไป <b>โดยอนุภาคไม่ได้เคลื่อนที่ตามไปด้วย</b></p>
+<h4>กลไก</h4>
+<ol><li>อนุภาคที่ปลายร้อนได้รับพลังงาน สั่นแรงขึ้น</li><li>ชนและส่งพลังงานให้อนุภาคข้างเคียง</li><li>พลังงานส่งต่อไปเรื่อย ๆ จนถึงปลายเย็น ขณะที่อนุภาคยังสั่นอยู่ตำแหน่งเดิม</li></ol>
+<figure class="fig"><div data-fig="rod"></div><figcaption>ภาพที่ 7 การนำความร้อนผ่านแท่งโลหะ: หมุดที่ติดด้วยขี้ผึ้งใกล้เปลวไฟจะหลุดก่อน เพราะความร้อนถึงก่อน</figcaption></figure>
+<ul><li><b>ต้องอาศัยตัวกลาง</b> · เกิดได้ดีที่สุดใน <b class="k">ของแข็ง</b> โดยเฉพาะโลหะ</li><li>ของเหลวและแก๊สนำความร้อนได้ไม่ดี เพราะอนุภาคอยู่ห่างกันกว่า การส่งต่อพลังงานจึงเกิดได้น้อย</li></ul>
+<div class="bx life"><div class="bt"><svg><use href="#i-home"/></svg>REAL LIFE — ตัวอย่างในชีวิตประจำวัน</div><p>ช้อนโลหะที่แช่ในแกงร้อนจะร้อนถึงด้ามจับ · ทอดไข่ในกระทะ · รีดผ้าด้วยเตารีด · ประคบด้วยถุงน้ำร้อน · จับลวดที่ปลายอีกด้านอยู่เหนือเปลวไฟแล้วร้อนมือ · จับลูกบิดประตูโลหะตอนเช้าแล้วรู้สึกเย็น (ความร้อนจากมือถูกนำออกไป)</p></div>
+<div class="bx tip"><div class="bt"><svg><use href="#i-bulb"/></svg>SCIENCE TIP — เทคนิคช่วยจำ</div><p><b>การนำ = ส่งต่อแบบโซ่มนุษย์ส่งถังน้ำ</b> คนยืนอยู่กับที่ ส่งถังต่อกันไป (คน = อนุภาค, ถัง = พลังงาน)</p></div>
+<div class="bx care"><div class="bt"><svg><use href="#i-alert"/></svg>BE CAREFUL — จุดที่มักเข้าใจผิด</div><p>การนำความร้อน <b>อนุภาคไม่เคลื่อนที่ไปกับความร้อน</b> ถ้าโจทย์บอกว่า “ตัวกลางเคลื่อนที่พาความร้อนไป” นั่นคือ <b>การพา</b> ไม่ใช่การนำ</p></div>
+</section>
+
+<section class="sec" id="s2-3" data-t="การพาความร้อน Convection ของเหลว แก๊ส ต้มน้ำ เครื่องปรับอากาศ หมุนเวียน">
+<h3><span class="n">2.3</span>การพาความร้อน (Convection)</h3>
+<p><b class="k">ความหมาย:</b> การถ่ายโอนความร้อนโดย <b class="k">ตัวกลางที่ได้รับความร้อนเคลื่อนที่ไปพร้อมกับพลังงานความร้อน</b> เกิดใน <b class="k">ของเหลวและแก๊ส</b> (ของไหล) เท่านั้น</p>
+<h4>กลไก</h4>
+<div class="chain"><span>ของไหลส่วนที่ร้อน</span><i>→</i><span>ขยายตัว ความหนาแน่นลดลง</span><i>→</i><span>ลอยขึ้น</span><i>→</i><span>ส่วนที่เย็นกว่า หนาแน่นกว่า จมลงแทนที่</span><i>→</i><span>เกิดการหมุนเวียน</span></div>
+<div class="two">
+<figure class="fig"><div data-fig="water"></div><figcaption>ภาพที่ 8 การพาความร้อนของน้ำขณะต้ม: น้ำร้อนลอยขึ้น น้ำเย็นจมลง เกิดเป็นวงหมุนเวียน</figcaption></figure>
+<figure class="fig"><div data-fig="air"></div><figcaption>ภาพที่ 9 การหมุนเวียนของอากาศในห้องที่ติดเครื่องปรับอากาศไว้ที่สูง</figcaption></figure>
+</div>
+<div class="two">
+<div class="app-card"><h5><span class="dot"></span>การหมุนเวียนของน้ำขณะต้มน้ำ</h5><p>ไฟให้ความร้อนที่ก้นหม้อ (ผ่านเนื้อหม้อด้วย <b>การนำ</b>) น้ำที่ก้นร้อนก่อน ลอยขึ้น น้ำเย็นด้านบนจมลงมารับความร้อนแทน (<b>การพา</b>) น้ำจึงร้อนทั่วทั้งหม้อ</p><p class="why">จึงควรให้ความร้อนที่ <b>ก้นภาชนะ</b> ถ้าให้ความร้อนที่ผิวด้านบน น้ำร้อนจะค้างอยู่ด้านบน น้ำด้านล่างร้อนช้า</p></div>
+<div class="app-card"><h5><span class="dot"></span>การหมุนเวียนของอากาศจากเครื่องปรับอากาศ</h5><p>ติดเครื่องปรับอากาศไว้ <b>ที่สูง</b> อากาศเย็นหนาแน่นมากกว่า <b class="c">จมลง</b> อากาศอุ่นในห้องหนาแน่นน้อยกว่า <b class="h">ลอยขึ้น</b> ไปเข้าเครื่อง ทำให้อากาศหมุนเวียนเย็นทั่วห้อง</p><p class="why">ในทางกลับกัน เครื่องทำความร้อนในห้อง (ประเทศหนาว) ควรวางไว้ <b>ที่ต่ำ</b></p></div>
+</div>
+<div class="bx life"><div class="bt"><svg><use href="#i-home"/></svg>REAL LIFE — ตัวอย่างในชีวิตประจำวัน</div><p>ต้มน้ำ · <b>นึ่งอาหาร</b> (ไอน้ำร้อนพาความร้อนไปยังอาหาร) · ลมบก ลมทะเล · การหมุนเวียนของอากาศจากเครื่องปรับอากาศ · ควันลอยขึ้นเหนือกองไฟ</p></div>
+<div class="bx tip"><div class="bt"><svg><use href="#i-bulb"/></svg>SCIENCE TIP — เทคนิคช่วยจำ</div><p><b>การพา = ขึ้นรถไปด้วยกัน</b> ตัวกลาง (ผู้โดยสาร) เดินทางไปพร้อมกับความร้อน · “<b>ร้อนขึ้น เย็นลง</b>” วนเป็นวงกลม</p></div>
+<div class="bx care"><div class="bt"><svg><use href="#i-alert"/></svg>BE CAREFUL — จุดที่มักเข้าใจผิด</div><p>ของแข็งเกิดการพาความร้อน <b>ไม่ได้</b> เพราะอนุภาคยึดกันแน่น เคลื่อนที่ออกจากตำแหน่งเดิมไม่ได้ · ควันลอยขึ้นเหนือกองไฟ = การพา</p></div>
+</section>
+
+<section class="sec" id="s2-4" data-t="การแผ่รังสีความร้อน Radiation ดวงอาทิตย์ ไม่ต้องอาศัยตัวกลาง">
+<h3><span class="n">2.4</span>การแผ่รังสีความร้อน (Radiation)</h3>
+<p><b class="k">ความหมาย:</b> การถ่ายโอนความร้อนในรูปของ <b class="k">คลื่นแม่เหล็กไฟฟ้า</b> (รังสี) จากแหล่งความร้อนออกไปรอบ ๆ <b class="k">ไม่ต้องอาศัยตัวกลาง</b> จึงผ่านสุญญากาศได้</p>
+<figure class="fig"><div data-fig="sun"></div><figcaption>ภาพที่ 10 ความร้อนจากดวงอาทิตย์เดินทางผ่านอวกาศซึ่งเกือบเป็นสุญญากาศมายังโลกด้วยการแผ่รังสี</figcaption></figure>
+<ul>
+<li>วัตถุทุกชนิดที่มีอุณหภูมิแผ่รังสีความร้อนออกมาได้ ยิ่งร้อนยิ่งแผ่ได้มาก</li>
+<li>เมื่อรังสีตกกระทบวัตถุ อาจถูก <b class="k">ดูดกลืน</b> (ทำให้วัตถุร้อนขึ้น) หรือถูก <b class="k">สะท้อน</b> ออกไป</li>
+</ul>
+<div class="bx life"><div class="bt"><svg><use href="#i-home"/></svg>REAL LIFE — ตัวอย่างในชีวิตประจำวัน</div><p>ยืนกลางแดดแล้วรู้สึกร้อน · <b>ตากผ้า ตากพริก ตากปลาให้แห้งกลางแดด</b> · ผิงไฟ · ปิ้งขนมปังด้วยเครื่องปิ้งที่ขดลวดร้อนแดง · ปิ้งย่างบนเตาถ่าน · <b>ใส่เสื้อสีเข้มในฤดูหนาว</b> เพื่อดูดกลืนรังสีให้อบอุ่น · ห่ออาหารด้วยฟอยล์เพื่อลดการแผ่รังสีออก</p></div>
+<div class="bx tip"><div class="bt"><svg><use href="#i-bulb"/></svg>SCIENCE TIP — เทคนิคช่วยจำ</div><p><b>การแผ่รังสี = ส่งแบบไร้สาย</b> เหมือนแสงไฟฉาย ส่งตรงถึงเป้าหมายโดยไม่ต้องมีสายหรือตัวกลาง</p></div>
+<div class="bx care"><div class="bt"><svg><use href="#i-alert"/></svg>BE CAREFUL — จุดที่มักเข้าใจผิด</div><p>ความร้อนจากดวงอาทิตย์ <b>ไม่ได้</b> มาด้วยการพา เพราะอวกาศไม่มีอากาศให้พา และไม่ได้มาด้วยการนำ เพราะไม่มีตัวกลาง</p></div>
+</section>
+
+<section class="sec" id="s2-5" data-t="ตารางเปรียบเทียบการถ่ายโอนความร้อน 3 รูปแบบ ตัวกลาง การเคลื่อนที่ของอนุภาค">
+<h3><span class="n">2.5</span>ตารางเปรียบเทียบการถ่ายโอนความร้อน 3 รูปแบบ</h3>
+<table class="t stack">
+<thead><tr><th>ประเด็น</th><th>การนำความร้อน</th><th>การพาความร้อน</th><th>การแผ่รังสีความร้อน</th></tr></thead>
+<tbody>
+<tr><td>อาศัยตัวกลาง</td><td>ต้องอาศัย</td><td>ต้องอาศัย</td><td><b>ไม่ต้อง</b>อาศัย</td></tr>
+<tr><td>ตัวกลางที่เกิดได้ดี</td><td>ของแข็ง (โลหะ)</td><td>ของเหลวและแก๊ส</td><td>ไม่ต้องมี (ผ่านสุญญากาศได้)</td></tr>
+<tr><td>การเคลื่อนที่ของอนุภาคตัวกลาง</td><td>สั่นอยู่กับที่ ส่งต่อพลังงาน</td><td>เคลื่อนที่ไปพร้อมความร้อน</td><td>ไม่เกี่ยวกับอนุภาคตัวกลาง</td></tr>
+<tr><td>กลไก</td><td>อนุภาคชนและส่งต่อพลังงานกันเป็นทอด ๆ</td><td>ส่วนร้อนลอยขึ้น ส่วนเย็นจมลง หมุนเวียน</td><td>คลื่นแม่เหล็กไฟฟ้าแผ่ออกจากแหล่งความร้อน</td></tr>
+<tr><td>ตัวอย่าง</td><td>ด้ามช้อนโลหะร้อน</td><td>น้ำหมุนเวียนในหม้อ ลมบก ลมทะเล</td><td>ความร้อนจากดวงอาทิตย์ กองไฟ</td></tr>
+</tbody>
+</table>
+<div class="bx rem"><div class="bt"><svg><use href="#i-pin"/></svg>REMEMBER — จำให้แม่น</div><p>ตัวกลาง <b>อยู่กับที่</b> → นำ · ตัวกลาง <b>เคลื่อนที่</b> → พา · <b>ไม่มี</b>ตัวกลาง → แผ่รังสี</p></div>
+<div class="bx tip"><div class="bt"><svg><use href="#i-bulb"/></svg>SCIENCE TIP — เทคนิคช่วยจำ</div><p>“<b>นำ–แข็ง, พา–ไหล, แผ่–ไม่ต้องใคร</b>”</p></div>
+</section>
+
+<section class="sec" id="s2-6" data-t="ตัวนำความร้อน ฉนวนความร้อน สมบัติวัสดุ โลหะ ไม้ พลาสติก โฟม อากาศ">
+<h3><span class="n">2.6</span>ตัวนำความร้อนและฉนวนความร้อน</h3>
+<div class="two">
+<div class="mini" style="background:var(--soft-o)"><h5 class="h">ตัวนำความร้อน</h5><p>วัสดุที่ <b>ความร้อนผ่านได้ดีและรวดเร็ว</b> ส่วนใหญ่เป็น <b>โลหะ</b> เช่น เงิน ทองแดง อะลูมิเนียม เหล็ก สแตนเลส</p><p><b>ใช้ทำ:</b> ก้นหม้อ กระทะ กาต้มน้ำ แผ่นเตารีด</p></div>
+<div class="mini" style="background:var(--soft-s)"><h5 class="c">ฉนวนความร้อน</h5><p>วัสดุที่ <b>ความร้อนผ่านได้ยากหรือช้า</b> เช่น ไม้ พลาสติก ยาง ผ้า โฟม ใยแก้ว และ <b>อากาศที่ถูกกักไว้นิ่ง ๆ</b></p><p><b>ใช้ทำ:</b> ด้ามหม้อ ถุงมือจับของร้อน กล่องโฟม ฉนวนใต้หลังคา</p></div>
+</div>
+<figure class="fig"><div data-fig="cond"></div><figcaption>ภาพที่ 15 ช้อนโลหะ (ตัวนำ) กับช้อนไม้ (ฉนวน) แช่ในน้ำร้อน: ปลายช้อนโลหะร้อนเร็วกว่ามาก</figcaption></figure>
+<h4>สมบัติของวัสดุและการเลือกใช้</h4>
+<table class="t stack">
+<thead><tr><th>วัสดุ</th><th>สมบัติด้านความร้อน</th><th>การใช้ประโยชน์</th></tr></thead>
+<tbody>
+<tr><td>ทองแดง อะลูมิเนียม</td><td>ตัวนำความร้อนดีมาก</td><td>ก้นหม้อ กระทะ ให้อาหารสุกเร็วและทั่วถึง</td></tr>
+<tr><td>ไม้ พลาสติกทนความร้อน</td><td>ฉนวนความร้อน</td><td>ด้ามจับหม้อ ทัพพี ไม่ร้อนมือ</td></tr>
+<tr><td>แก้ว</td><td>นำความร้อนได้ไม่ดี (ไม่ใช่ตัวนำที่ดี)</td><td>แก้วน้ำ ภาชนะ ระวังอย่าจัดเป็นกลุ่มเดียวกับโลหะ</td></tr>
+<tr><td>โฟม</td><td>ฉนวนดี มีอากาศแทรกอยู่มาก</td><td>กล่องเก็บความเย็น กล่องใส่อาหาร</td></tr>
+<tr><td>ผ้าหนา ขนสัตว์</td><td>ฉนวน กักอากาศไว้</td><td>เสื้อกันหนาว ถุงมือจับของร้อน</td></tr>
+<tr><td>อากาศนิ่ง / สุญญากาศ</td><td>อากาศนิ่งเป็นฉนวนที่ดี สุญญากาศไม่มีตัวกลางให้นำหรือพา</td><td>กระจกสองชั้น แก้วสองชั้น กระติกน้ำร้อน</td></tr>
+</tbody>
+</table>
+<div class="bx life"><div class="bt"><svg><use href="#i-home"/></svg>REAL LIFE — ตัวอย่างในชีวิตประจำวัน</div><p>เดินเท้าเปล่าบนพื้นกระเบื้องรู้สึกเย็นกว่าบนพรม ทั้งที่อุณหภูมิเท่ากัน เพราะกระเบื้องนำความร้อนจากเท้าออกไปได้ <b>เร็วกว่า</b> พรมซึ่งเป็นฉนวน</p></div>
+<div class="bx care"><div class="bt"><svg><use href="#i-alert"/></svg>BE CAREFUL — จุดที่มักเข้าใจผิด</div><p>เสื้อกันหนาวและผ้าห่ม <b>ไม่ได้ผลิตความร้อน</b> แต่เป็นฉนวนที่ลดการถ่ายโอนความร้อน ถ้าใช้ผ้าห่มห่อน้ำแข็ง น้ำแข็งจะละลาย <b>ช้าลง</b> ไม่ใช่เร็วขึ้น</p></div>
+</section>
+
+<section class="sec" id="s2-7" data-t="การดูดกลืนรังสี สีเข้ม สีอ่อน พื้นผิวมันวาว การสะท้อน">
+<h3><span class="n">2.7</span>สีและพื้นผิว: การดูดกลืนและการสะท้อนรังสี</h3>
+<ul>
+<li>พื้นผิว <b class="k">สีเข้ม (เช่น สีดำ) และผิวด้าน</b> → <b class="h">ดูดกลืนรังสีได้ดี</b> ร้อนเร็ว และแผ่รังสีออกได้ดีด้วย</li>
+<li>พื้นผิว <b class="k">สีอ่อน (เช่น สีขาว) และผิวมันวาว</b> → <b class="c">สะท้อนรังสีได้ดี</b> ดูดกลืนน้อย ร้อนช้า</li>
+</ul>
+<figure class="fig"><div data-fig="colors"></div><figcaption>ภาพที่ 13 กระป๋องสีเข้มดูดกลืนรังสีได้มาก อุณหภูมิสูงขึ้นเร็วกว่ากระป๋องสีอ่อนผิวมันวาวซึ่งสะท้อนรังสีออกไป</figcaption></figure>
+<div class="bx life"><div class="bt"><svg><use href="#i-home"/></svg>REAL LIFE — ตัวอย่างในชีวิตประจำวัน</div><p>ใส่เสื้อสีขาวกลางแดดรู้สึกร้อนน้อยกว่าเสื้อสีดำ · ทาสีหลังคาสีอ่อน · ใช้ฟอยล์ผิวมันวาวสะท้อนรังสี · แผงทำน้ำร้อนพลังแสงอาทิตย์ทาสีดำเพื่อดูดกลืนรังสี</p></div>
+<div class="bx tip"><div class="bt"><svg><use href="#i-bulb"/></svg>SCIENCE TIP — เทคนิคช่วยจำ</div><p>“<b>ดำดูด ขาวเด้ง เงาสะท้อน</b>”</p></div>
+<div class="bx care"><div class="bt"><svg><use href="#i-alert"/></svg>BE CAREFUL — จุดที่มักเข้าใจผิด</div><p>สีและผิวมันวาวเกี่ยวกับ <b>การแผ่รังสี</b> เท่านั้น ไม่ได้เปลี่ยนการนำความร้อนของวัสดุ</p></div>
+</section>
+
+<section class="sec" id="s2-8" data-t="ลมบก ลมทะเล การเกิดลม กลางวัน กลางคืน">
+<h3><span class="n">2.8</span>การเกิดลมบกและลมทะเล</h3>
+<p><b>หลักการ:</b> พื้นดินร้อนเร็วและเย็นเร็วกว่าน้ำทะเล ทำให้อากาศเหนือพื้นที่ทั้งสองมีอุณหภูมิต่างกัน อากาศร้อนลอยขึ้น อากาศเย็นกว่าเคลื่อนเข้าแทนที่ (<b>การพาความร้อน</b>)</p>
+<div class="two">
+<figure class="fig"><div data-fig="sea"></div><figcaption>ภาพที่ 12 ลมทะเล (กลางวัน): ลมพัดจากทะเลเข้าหาฝั่ง</figcaption></figure>
+<figure class="fig"><div data-fig="land"></div><figcaption>ภาพที่ 11 ลมบก (กลางคืน): ลมพัดจากฝั่งออกสู่ทะเล</figcaption></figure>
+</div>
+<table class="t stack">
+<thead><tr><th>ประเด็น</th><th>ลมทะเล</th><th>ลมบก</th></tr></thead>
+<tbody>
+<tr><td>เวลา</td><td>กลางวัน</td><td>กลางคืน</td></tr>
+<tr><td>บริเวณที่ร้อนกว่า</td><td>พื้นดิน (ร้อนเร็ว)</td><td>น้ำทะเล (เย็นช้า)</td></tr>
+<tr><td>อากาศลอยตัวขึ้นเหนือ</td><td>พื้นดิน</td><td>ทะเล</td></tr>
+<tr><td>ทิศทางลมใกล้ผิวโลก</td><td>ทะเล → ฝั่ง</td><td>ฝั่ง → ทะเล</td></tr>
+</tbody>
+</table>
+<div class="bx tip"><div class="bt"><svg><use href="#i-bulb"/></svg>SCIENCE TIP — เทคนิคช่วยจำ</div><p><b>ลมตั้งชื่อตามที่มา</b>: ลมทะเล = มาจากทะเล · ลมบก = มาจากบก · และ “<b>ลมพัดจากที่เย็นไปที่ร้อน</b>” เสมอ</p></div>
+<div class="bx life"><div class="bt"><svg><use href="#i-home"/></svg>REAL LIFE — ตัวอย่างในชีวิตประจำวัน</div><p>ชาวประมงเรือใบออกจากฝั่งช่วงกลางคืนถึงเช้ามืดโดยอาศัยลมบก และกลับเข้าฝั่งช่วงกลางวันโดยอาศัยลมทะเล</p></div>
+<div class="bx care"><div class="bt"><svg><use href="#i-alert"/></svg>BE CAREFUL — จุดที่มักเข้าใจผิด</div><p>ลมทะเลไม่ได้แปลว่า “ลมที่พัดไปทะเล” แต่คือลม <b>ที่พัดมาจากทะเล</b> เข้าหาฝั่ง</p></div>
+</section>
+
+<section class="sec" id="s2-9" data-t="การประกอบอาหาร การเก็บรักษาอุณหภูมิอาหาร กระติกน้ำร้อน การเลือกใช้ภาชนะและวัสดุ">
+<h3><span class="n">2.9</span>ความร้อนกับอาหาร: การประกอบอาหาร การเก็บรักษา และการเลือกภาชนะ</h3>
+<div class="two">
+<div class="app-card"><h5><span class="dot"></span>การถ่ายโอนความร้อนในการประกอบอาหาร</h5><p><b>ทอด/ผัดในกระทะ:</b> ความร้อนผ่านเนื้อกระทะถึงอาหาร = การนำ</p><p><b>ต้มน้ำ ต้มแกง:</b> น้ำหมุนเวียนในหม้อ = การพา</p><p><b>ปิ้งย่างบนเตาถ่าน:</b> ถ่านที่ลุกแดงแผ่ความร้อนถึงอาหาร = การแผ่รังสี (ร่วมกับอากาศร้อนที่ลอยขึ้น = การพา)</p><p><b>เตาอบ:</b> อากาศร้อนหมุนเวียนในเตา = การพา และผนังเตาร้อนแผ่รังสี</p></div>
+<div class="app-card"><h5><span class="dot"></span>การเก็บรักษาอุณหภูมิของอาหาร</h5><p><b>กล่องโฟม:</b> เป็นฉนวน ลดความร้อนจากภายนอกเข้าสู่น้ำแข็งหรืออาหารเย็น</p><p><b>กระติกน้ำร้อน/กระติกสุญญากาศ:</b> ผนังสองชั้นมี <b>สุญญากาศ</b> คั่น ลดการนำและการพา · ผิวด้านในเคลือบ <b>มันวาว</b> สะท้อนรังสีกลับ ลดการแผ่รังสี · <b>ฝาเป็นฉนวน</b> ปิดแน่น ลดการพาของไอร้อนออกทางปาก</p><p><b>ห่อด้วยฟอยล์:</b> ผิวมันวาวลดการแผ่รังสี ช่วยเก็บความร้อน</p></div>
+<div class="app-card"><h5><span class="dot"></span>การเลือกใช้ภาชนะและวัสดุ</h5><p>ส่วนที่ต้องรับความร้อนเร็ว (ก้นหม้อ กระทะ) → <b class="h">ตัวนำ</b> เช่น อะลูมิเนียม ทองแดง</p><p>ส่วนที่มือจับ (ด้าม หูหม้อ) → <b class="c">ฉนวน</b> เช่น ไม้ พลาสติกทนความร้อน</p><p>ภาชนะเก็บความร้อน/ความเย็น → ฉนวน หรือผนังสองชั้นมีอากาศ/สุญญากาศคั่น</p></div>
+<div class="app-card"><h5><span class="dot"></span>คิดต่อ: แก้วกาแฟร้อน</h5><p>แก้วกระดาษสองชั้นหรือแก้วมีปลอกกระดาษ มีอากาศคั่นเป็นฉนวน ถือได้ไม่ร้อนมือ และกาแฟเย็นช้าลง</p></div>
+</div>
+<div class="bx exam"><div class="bt"><svg><use href="#i-target"/></svg>EXAM FOCUS — ประเด็นสำคัญสำหรับเตรียมสอบ</div><p>กระติกน้ำร้อนเป็นข้อสอบยอดนิยม: <b>สุญญากาศ → ลดการนำและการพา</b> · <b>ผิวเงา → ลดการแผ่รังสี</b> · <b>ฝาฉนวน → ลดการพาและการนำทางปาก</b></p></div>
+</section>
+
+<section class="sec" id="s2-10" data-t="การออกแบบบ้านเพื่อลดความร้อน หลังคาสีอ่อน ฉนวน ช่องระบายอากาศ ต้นไม้">
+<h3><span class="n">2.10</span>การออกแบบบ้านเพื่อลดความร้อน</h3>
+<figure class="fig"><div data-fig="house"></div><figcaption>ภาพที่ 14 ภาพตัดขวางบ้านที่ออกแบบเพื่อลดความร้อน</figcaption></figure>
+<table class="t stack">
+<thead><tr><th>วิธีการ</th><th>ลดความร้อนจากรูปแบบใด</th><th>เหตุผล</th></tr></thead>
+<tbody>
+<tr><td>ทาหลังคาและผนังสีอ่อน</td><td>การแผ่รังสี</td><td>สะท้อนรังสีจากดวงอาทิตย์ ดูดกลืนน้อย</td></tr>
+<tr><td>ติดแผ่นสะท้อนความร้อน (ฟอยล์) ใต้หลังคา</td><td>การแผ่รังสี</td><td>ผิวมันวาวสะท้อนรังสีความร้อนจากหลังคา</td></tr>
+<tr><td>ติดฉนวนใต้หลังคาหรือฝ้า</td><td>การนำ</td><td>ฉนวนลดความร้อนที่ผ่านเข้าสู่ตัวบ้าน</td></tr>
+<tr><td>ทำช่องระบายอากาศใต้หลังคา/เหนือหน้าต่าง</td><td>การพา</td><td>อากาศร้อนลอยขึ้นและระบายออกด้านบน</td></tr>
+<tr><td>หน้าต่างสองด้านตรงข้าม เพดานสูง</td><td>การพา</td><td>อากาศไหลผ่าน ถ่ายเทความร้อนออก อากาศร้อนลอยสูงพ้นผู้อยู่อาศัย</td></tr>
+<tr><td>ชายคายื่นยาว ติดกันสาดเหนือหน้าต่าง ปลูกต้นไม้ให้ร่มเงา</td><td>การแผ่รังสี</td><td>บังรังสีจากดวงอาทิตย์ไม่ให้ส่องถึงผนังและหน้าต่าง</td></tr>
+</tbody>
+</table>
+<div class="bx care"><div class="bt"><svg><use href="#i-alert"/></svg>BE CAREFUL — จุดที่มักเข้าใจผิด</div><p>สิ่งที่ทำให้บ้าน <b>ร้อนขึ้น</b>: หลังคาสีเข้ม (ดูดกลืนรังสีมาก) · ผนังกระจกใสรอบบ้าน (รังสีจากดวงอาทิตย์ส่องผ่านเข้ามาได้มาก) · ฝ้าเพดานแผ่นเหล็ก (ตัวนำความร้อน ส่งความร้อนจากหลังคาลงมา) · ปิดช่องระบายอากาศ (อากาศร้อนออกไม่ได้)</p></div>
+</section>
+
+<section class="sec" id="s2-11" data-t="หนึ่งสถานการณ์เกิดการถ่ายโอนความร้อนมากกว่าหนึ่งรูปแบบ">
+<h3><span class="n">2.11</span>หนึ่งสถานการณ์ เกิดได้หลายรูปแบบ</h3>
+<p>ในชีวิตจริง การถ่ายโอนความร้อนมักเกิด <b class="k">หลายรูปแบบพร้อมกัน</b> ต้องแยกให้ได้ว่า <b>บริเวณใด</b> เกิด <b>กลไกใด</b></p>
+<table class="t stack">
+<thead><tr><th>สถานการณ์</th><th>บริเวณ</th><th>รูปแบบ</th><th>กลไก</th></tr></thead>
+<tbody>
+<tr><td rowspan="1">ต้มน้ำในหม้อโลหะ</td><td>ความร้อนผ่านเนื้อก้นหม้อไปถึงน้ำ</td><td>การนำ</td><td>อนุภาคโลหะส่งต่อพลังงาน</td></tr>
+<tr><td>ต้มน้ำในหม้อโลหะ</td><td>น้ำในหม้อร้อนทั่วทั้งหม้อ</td><td>การพา</td><td>น้ำร้อนลอยขึ้น น้ำเย็นจมลง</td></tr>
+<tr><td>ต้มน้ำในหม้อโลหะ</td><td>มือที่อยู่ข้างหม้อ (ไม่แตะ) รู้สึกอุ่น</td><td>การแผ่รังสี</td><td>หม้อร้อนแผ่รังสีออกรอบ ๆ</td></tr>
+<tr><td>ต้มน้ำในหม้อโลหะ</td><td>ด้ามหม้อโลหะร้อนขึ้น</td><td>การนำ</td><td>ความร้อนผ่านเนื้อโลหะสู่ด้าม</td></tr>
+<tr><td>นั่งผิงไฟ</td><td>หน้าและมือที่หันเข้ากองไฟร้อน</td><td>การแผ่รังสี</td><td>กองไฟแผ่รังสีความร้อน</td></tr>
+<tr><td>นั่งผิงไฟ</td><td>ควันและอากาศร้อนลอยขึ้นเหนือกองไฟ</td><td>การพา</td><td>อากาศร้อนหนาแน่นน้อยลอยขึ้น</td></tr>
+<tr><td>นั่งผิงไฟ</td><td>เหล็กเขี่ยไฟที่ปลายจุ่มในไฟ ร้อนถึงด้าม</td><td>การนำ</td><td>ความร้อนผ่านเนื้อเหล็ก</td></tr>
+</tbody>
+</table>
+<div class="bx exam"><div class="bt"><svg><use href="#i-target"/></svg>EXAM FOCUS — ประเด็นสำคัญสำหรับเตรียมสอบ</div><p><b>ความร้อนจากกองไฟหรือเตาแก๊สมาถึงตัวเรา</b> (ไม่ได้สัมผัสไฟ) เกิดจาก <b>การแผ่รังสี</b> ร่วมกับ <b>การพา</b> ของอากาศร้อนรอบเปลวไฟ ไม่ใช่การนำ เพราะอากาศนำความร้อนได้ไม่ดี</p><p>ถามตัวเอง 3 ข้อ: <b>(1)</b> ความร้อนผ่านอะไร (ของแข็ง/ของไหล/ไม่มีตัวกลาง) <b>(2)</b> ตัวกลางเคลื่อนที่หรือไม่ <b>(3)</b> มีการลอยขึ้น–จมลงหรือไม่</p></div>
+</section>
+
+<section class="sec" id="s2-12" data-t="สรุปบทที่ 2 ประเด็นสอบ">
+<h3><span class="n">2.12</span>สรุปท้ายบทและประเด็นสอบ</h3>
+<div class="bx exam"><div class="bt"><svg><use href="#i-target"/></svg>EXAM FOCUS — ประเด็นสำคัญสำหรับเตรียมสอบ</div><ul>
+<li>ทิศทาง: ร้อน → เย็น จนถึงสมดุลความร้อน</li>
+<li>จำแนก 3 รูปแบบจาก <b>ตัวกลาง</b> และ <b>การเคลื่อนที่ของอนุภาค</b></li>
+<li>ตัวนำ vs ฉนวน: เลือกวัสดุให้เหมาะกับหน้าที่ของแต่ละส่วน</li>
+<li>สีเข้ม/ผิวด้าน ดูดกลืนดี · สีอ่อน/ผิวมันวาว สะท้อนดี</li>
+<li>ลมทะเล (กลางวัน ทะเล→ฝั่ง) · ลมบก (กลางคืน ฝั่ง→ทะเล)</li>
+<li>สถานการณ์เดียวอาจมีหลายรูปแบบ ระบุ <b>บริเวณ + กลไก</b></li>
+<li>โจทย์ “ข้อใดแตกต่างจากข้ออื่น”: จัดกลุ่มก่อน เช่น ทอดไข่ รีดผ้า ประคบถุงน้ำร้อน = <b>การนำ</b> ส่วนตากของกลางแดด = <b>การแผ่รังสี</b></li>
+<li>ฟอยล์ห่ออาหาร แผ่นสะท้อนความร้อน = ลด <b>การแผ่รังสี</b> · นึ่งอาหาร = <b>การพา</b>ของไอน้ำ</li>
+</ul></div>
+<div class="sec-foot"><a href="#practice" data-practice="ch2">ฝึกแนวข้อสอบบทที่ 2 →</a></div>
+</section>
+</article>
+</div>
+</div>
+</section>
+
+<!-- ================= PRACTICE ================= -->
+<style>
+.pr-head{background:var(--navy);color:#fff;padding:30px 0 26px}
+.pr-head h2{font-size:clamp(28px,4vw,40px);margin:0 0 4px}
+.pr-head p{margin:0;color:#BAE6FD}
+.pr-body{padding-top:24px;padding-bottom:70px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(18px,3vw,28px);margin-bottom:20px}
+.panel>h3{font-size:22px;display:flex;align-items:center;gap:10px}
+.panel>h3 svg{width:24px;height:24px;color:var(--orange)}
+.modes{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.mode{display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;background:var(--panel);border:2px solid transparent;border-radius:18px;padding:16px 18px;min-height:96px;transition:border-color .15s,transform .15s}
+.mode:hover{border-color:var(--sky);transform:translateY(-2px)}
+.mode b{font-size:17.5px}
+.mode span{font-size:14.5px;color:var(--mut);line-height:1.5}
+.mode.hot{background:linear-gradient(135deg,var(--orange),#FB923C);color:#fff}
+.mode.hot span{color:#FFEDD5}
+.mode.blue{background:linear-gradient(135deg,var(--blue),#3B82F6);color:#fff}
+.mode.blue span{color:#DBEAFE}
+.mode .cnt{font-size:13px;font-weight:600;background:rgba(0,0,0,.08);padding:2px 10px;border-radius:99px;margin-top:4px}
+.mode.hot .cnt,.mode.blue .cnt{background:rgba(255,255,255,.2)}
+.note{font-size:14.5px;color:var(--mut);background:var(--panel);border-radius:14px;padding:12px 16px;margin-top:14px}
+.hist{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
+.hist-stats{display:flex;flex-wrap:wrap;gap:10px 22px;font-size:15.5px}
+.hist-stats b{font-size:20px;color:var(--blue)}
+/* quiz runner */
+.qtop{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:14px}
+.qtop h3{margin:0;font-size:19px}
+.pbar{height:10px;background:var(--panel);border-radius:99px;overflow:hidden;margin-bottom:18px}
+.pbar i{display:block;height:100%;background:linear-gradient(90deg,var(--sky),var(--blue));border-radius:99px;transition:width .3s}
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(18px,3vw,30px)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.chip{font-size:13px;font-weight:600;padding:3px 11px;border-radius:99px;background:var(--panel);color:var(--mut)}
+.chip.d1{background:var(--soft-g);color:var(--green)}.chip.d2{background:var(--soft-y);color:#A16207}.chip.d3{background:var(--soft-r);color:var(--red)}
+.qno{font-weight:700;color:var(--orange);margin-right:6px}
+.qtext{font-size:18.5px;line-height:1.75;margin:0 0 14px}
+.qtext .st{display:block;background:var(--panel);border-radius:12px;padding:10px 14px;margin:10px 0;font-size:17px}
+.qfig{background:var(--panel);border-radius:16px;padding:10px;margin:0 0 16px;max-width:620px}
+.opts{display:grid;gap:10px}
+.opt{display:flex;gap:12px;align-items:flex-start;text-align:left;width:100%;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:12px 16px;min-height:56px;font-size:17px;line-height:1.6;transition:border-color .15s,background .15s}
+.opt:hover:not([disabled]){border-color:var(--sky);background:var(--soft-s)}
+.opt .L{flex:none;width:32px;height:32px;border-radius:10px;display:grid;place-items:center;background:var(--panel);font-weight:700}
+.opt.sel{border-color:var(--blue);background:var(--soft-b)}
+.opt.sel .L{background:var(--blue);color:#fff}
+.opt.ok{border-color:var(--green);background:var(--soft-g)}
+.opt.ok .L{background:var(--green);color:#fff}
+.opt.bad{border-color:var(--red);background:var(--soft-r)}
+.opt.bad .L{background:var(--red);color:#fff}
+.opt[disabled]{cursor:default}
+.opt .mk{margin-left:auto;flex:none;width:24px;height:24px}
+.blank{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;padding:10px 0;border-bottom:1px dashed var(--line)}
+.blank:last-child{border-bottom:0}
+.blank label{flex:1 1 260px;font-size:17px}
+.blank select{min-height:48px;border-radius:12px;border:2px solid var(--line);background:var(--card);padding:6px 12px;font-size:16px;flex:0 1 240px}
+.blank select.ok{border-color:var(--green);background:var(--soft-g)}
+.blank select.bad{border-color:var(--red);background:var(--soft-r)}
+.blank .fixed{font-size:14.5px;color:var(--green);font-weight:600;flex-basis:100%}
+.fb{margin-top:16px;border-radius:16px;padding:14px 18px;font-size:16.5px}
+.fb.ok{background:var(--soft-g);border:1px solid #86EFAC}
+.fb.bad{background:var(--soft-r);border:1px solid #FCA5A5}
+.fb h4{margin:0 0 6px;font-size:18px;display:flex;align-items:center;gap:8px}
+.fb.ok h4{color:var(--green)}.fb.bad h4{color:var(--red)}
+.fb h4 svg{width:22px;height:22px}
+.fb p{margin:6px 0}
+.qnav{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;margin-top:18px}
+.qnav .grp{display:flex;gap:10px;flex-wrap:wrap}
+.res-big{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:14px 0}
+.res-big div{background:var(--panel);border-radius:18px;padding:16px;text-align:center}
+.res-big b{display:block;font-size:32px;line-height:1.1}
+.res-big span{font-size:14.5px;color:var(--mut)}
+@media(max-width:640px){.res-big{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ring{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.rev-list{display:grid;gap:10px;margin-top:10px}
+.rev-item{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;background:var(--panel);border-radius:14px;padding:12px 16px}
+.rev-item a{color:var(--blue);font-weight:600;text-decoration:none}
+/* mock exam */
+.exam-bar{position:sticky;top:64px;z-index:20;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:10px 14px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:14px;box-shadow:0 8px 20px rgba(15,23,42,.06)}
+.timer{display:flex;align-items:center;gap:8px;font-size:22px;font-weight:700;font-variant-numeric:tabular-nums;color:var(--blue)}
+.timer svg{width:24px;height:24px}
+.timer.warn{color:var(--red)}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:6px;margin:12px 0 4px}
+.pal button{min-height:44px;border-radius:10px;border:2px solid var(--line);background:var(--card);font-weight:600;font-size:15px}
+.pal button.done{background:var(--soft-b);border-color:#93C5FD;color:var(--blue)}
+.pal button.cur{border-color:var(--orange);box-shadow:0 0 0 2px var(--orange) inset}
+.pal button.ok{background:var(--soft-g);border-color:var(--green);color:var(--green)}
+.pal button.bad{background:var(--soft-r);border-color:var(--red);color:var(--red)}
+.part-h{font-size:15px;font-weight:600;color:var(--mut);margin:10px 0 0}
+.score-tbl td,.score-tbl th{text-align:center}
+.tf{display:flex;gap:8px;flex:0 0 auto}
+.tf button{min-height:46px;min-width:110px;border-radius:12px;border:2px solid var(--line);background:var(--card);font-weight:600;padding:6px 12px}
+.tf button.sel{border-color:var(--blue);background:var(--soft-b);color:var(--blue)}
+.tf button.ok{border-color:var(--green);background:var(--soft-g);color:var(--green)}
+.tf button.bad{border-color:var(--red);background:var(--soft-r);color:var(--red)}
+/* modal */
+#modal{position:fixed;inset:0;background:rgba(15,23,42,.55);display:none;place-items:center;z-index:100;padding:18px}
+#modal.on{display:grid}
+#modal .box{background:var(--card);color:var(--ink);border-radius:22px;padding:24px;max-width:440px;width:100%;box-shadow:0 30px 60px rgba(0,0,0,.3)}
+#modal h3{font-size:21px;margin:0 0 8px}
+#modal p{margin:0 0 18px;color:var(--mut)}
+#modal .acts{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+.b-danger{background:var(--red);color:#fff}
+footer.ft{background:var(--navy);color:#CBD5E1;padding:28px 0;font-size:14.5px}
+footer.ft .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+footer.ft b{color:#fff}
+</style>
+<section class="view" id="v-practice">
+<div class="pr-head"><div class="wrap"><h2>แนวข้อสอบ</h2><p>คลังโจทย์ใหม่ 100 ข้อ ตรวจคำตอบทันที พร้อมเฉลยอธิบายเหตุผล และสนามสอบจำลองจับเวลา</p></div></div>
+<div class="wrap pr-body">
+<div id="pr-menu">
+<div class="panel">
+<h3><svg><use href="#i-target"/></svg>สนามสอบจำลอง</h3>
+<p style="margin:0 0 12px">จำลองโครงสร้างข้อสอบกลางภาค: <b>ปรนัย 40 ข้อ (ข้อละ 0.25 คะแนน = 10 คะแนน)</b> + <b>เติมคำและประยุกต์ใช้ 3 ข้อใหญ่ (2 + 2 + 1 = 5 คะแนน)</b> · ปรนัยแบ่งตามตัวชี้วัด ม.1/4 และ ม.1/7 อย่างละ 20 ข้อ · คะแนนเต็ม <b>15 คะแนน</b> · เวลา <b>60 นาที</b> · เลือกได้ว่าจะให้เฉลยทันทีหรือเฉลยหลังส่งคำตอบ</p>
+<div style="display:flex;flex-wrap:wrap;gap:10px"><button class="btn b-pri" id="start-exam-instant"><svg><use href="#i-check"/></svg>สอบจำลองแบบเฉลยทันที</button><button class="btn b-ghost" id="start-exam"><svg><use href="#i-clock"/></svg>สอบจำลองเหมือนจริง (เฉลยหลังส่ง)</button></div><p style="font-size:14.5px;color:var(--mut);margin:10px 0 0"><b>เฉลยทันที:</b> ตอบแต่ละข้อแล้วเห็นเฉลยและคำอธิบายทันที · <b>เหมือนจริง:</b> ไม่แสดงเฉลยจนกว่าจะส่งคำตอบ</p>
+</div>
+<div class="panel">
+<h3><svg><use href="#i-pen"/></svg>ฝึกแบบสุ่มและทั้งหมด</h3>
+<div class="modes" id="m-rand"></div>
+</div>
+<div class="panel">
+<h3><svg><use href="#i-book"/></svg>ฝึกแยกตามบทเรียน</h3>
+<div class="modes" id="m-ch"></div>
+</div>
+<div class="panel">
+<h3><svg><use href="#i-star"/></svg>ฝึกตามหัวข้อ</h3>
+<div class="modes" id="m-cat"></div>
+<div class="note"><b>วิธีนับจำนวนข้อ:</b> แบบฝึกเติมคำและจำแนกประเภทแต่ละชุดมีหลายช่อง แต่นับเป็น <b>1 ข้อ</b> และนับว่าตอบถูกเมื่อเติมถูก <b>ครบทุกช่อง</b> · โจทย์แบบเลือกหลายคำตอบก็นับเป็น 1 ข้อ และต้องเลือกถูกครบโดยไม่เลือกตัวเลือกที่ผิด · คลังทั้งหมดจึงมี <b>100 ข้อพอดี</b></div>
+</div>
+<div class="panel">
+<h3><svg><use href="#i-check"/></svg>ประวัติการฝึก</h3>
+<div class="hist"><div class="hist-stats" id="hist"></div><button class="btn b-ghost" id="clear-hist">ล้างประวัติการฝึก</button></div>
+</div>
+</div>
+<div id="pr-run" hidden></div>
+</div>
+</section>
+</main>
+<footer class="ft"><div class="wrap"><span><b>SCIENCE REVIEW M.1</b> · สรุปวิทยาศาสตร์ พิชิตสอบกลางภาค · วิทยาศาสตร์พื้นฐาน ว21102</span><span>โรงเรียนสามเสนนอก (ประชาราษฎร์อนุกูล) · ครูอริศรา สอนโยหา · ภาคเรียนที่ 2/2569</span></div></footer>
+<button id="totop" aria-label="กลับขึ้นด้านบน"><svg><use href="#i-up"/></svg></button>
+<div id="modal" role="dialog" aria-modal="true" aria-labelledby="mt"><div class="box"><h3 id="mt"></h3><p id="mp"></p><div class="acts"><button class="btn b-ghost" id="mno">ยกเลิก</button><button class="btn b-pri" id="myes">ยืนยัน</button></div></div></div>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+
+<script>
+/* ================= FIGURES (SVG) ================= */
+const FIG = (() => {
+  const S = (vb, inner, label) => `<svg class="sv" viewBox="${vb}" role="img" aria-label="${label}">${inner}</svg>`;
+  const T = (x, y, s, cls = 'tx', anchor = 'middle', extra = '') => `<text x="${x}" y="${y}" class="${cls}" text-anchor="${anchor}" ${extra}>${s}</text>`;
+  const flame = (x, y, s = 1) => `<g transform="translate(${x} ${y}) scale(${s})"><path class="flick" d="M0 0 q-16 -6 -14 -26 q4 -18 14 -30 q-2 16 8 22 q4 -10 2 -18 q16 14 12 34 q-4 18 -22 18z" fill="#F97316"/><path class="flick" d="M1 -2 q-8 -4 -6 -14 q2 -8 6 -12 q0 8 6 10 q4 10 -6 16z" fill="#FACC15" style="animation-delay:-.2s"/></g>`;
+  const arrow = (x1, y1, x2, y2, col = 'hot', w = 4, anim = false) => `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${col === 'hot' ? '#F97316' : col === 'cold' ? '#0EA5E9' : col === 'yel' ? '#EAB308' : '#64748B'}" stroke-width="${w}" stroke-linecap="round" marker-end="url(#ah-${col})" ${anim ? 'class="flow"' : ''}/>`;
+  const path = (d, col = 'hot', w = 4, anim = true) => `<path d="${d}" fill="none" stroke="${col === 'hot' ? '#F97316' : col === 'cold' ? '#0EA5E9' : col === 'yel' ? '#EAB308' : '#64748B'}" stroke-width="${w}" stroke-linecap="round" marker-end="url(#ah-${col})" ${anim ? 'class="flow"' : ''}/>`;
+  function grid(cx, cy, n, gap, r, fill, cls) {
+    let out = '', k = 0; const off = (n - 1) * gap / 2;
+    for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) {
+      out += `<circle cx="${cx - off + j * gap}" cy="${cy - off + i * gap}" r="${r}" fill="${fill}" class="${cls}" style="animation-delay:-${(k++ * 0.137) % 1}s"/>`;
+    }
+    return out;
+  }
+  function box(cx, cy, n, gap, r, hot, label, sub) {
+    const off = (n - 1) * gap / 2 + r + 6;
+    return `<rect x="${cx - off}" y="${cy - off}" width="${off * 2}" height="${off * 2}" rx="8" fill="none" stroke="${hot ? '#F97316' : '#0EA5E9'}" stroke-width="2" stroke-dasharray="6 5"/>` +
+      grid(cx, cy, n, gap, r, '#2563EB', hot ? 'jg2' : 'jg1') + T(cx, 32, label, 'tb') + (sub ? T(cx, 238, sub, 'tl') : '');
+  }
+  function pmPair(heat) {
+    const L = heat ? box(150, 132, 4, 27, 10, false, 'ก่อนได้รับความร้อน', 'สั่นช้า · ชิดกัน · ปริมาตรน้อย') : box(150, 132, 4, 40, 10, true, 'ก่อนสูญเสียความร้อน', 'สั่นแรง · ห่างกัน · ปริมาตรมาก');
+    const R = heat ? box(490, 132, 4, 40, 10, true, 'หลังได้รับความร้อน', 'สั่นแรง · ห่างกัน · ปริมาตรมาก') : box(490, 132, 4, 27, 10, false, 'หลังสูญเสียความร้อน', 'สั่นช้า · ชิดกัน · ปริมาตรน้อย');
+    const mid = heat ? `${arrow(285, 132, 355, 132, 'hot', 5)}${flame(320, 178, .8)}${T(320, 112, '+ ความร้อน', 'tx th')}`
+                     : `${arrow(285, 132, 355, 132, 'cold', 5)}<use href="#i-snow" x="306" y="150" width="28" height="28" style="color:#0EA5E9"/>${T(320, 112, '− ความร้อน', 'tx tc')}`;
+    return S('0 0 640 250', `<rect x="10" y="8" width="280" height="240" rx="16" class="pnl" fill-opacity="0"/>${L}${mid}${R}${T(320, 246, 'จำนวนอนุภาค 16 เท่าเดิม · ขนาดอนุภาคเท่าเดิม', 'tl')}`,
+      heat ? 'แบบจำลองอนุภาคก่อนและหลังได้รับความร้อน' : 'แบบจำลองอนุภาคก่อนและหลังสูญเสียความร้อน');
+  }
+  const F = {};
+  F.heat = () => pmPair(true);
+  F.cool = () => pmPair(false);
+  F.states = () => S('0 0 660 365', `
+    ${T(110, 28, 'ของแข็ง', 'tb')}${T(330, 28, 'ของเหลว', 'tb')}${T(550, 28, 'แก๊ส', 'tb')}
+    <rect x="40" y="110" width="132" height="34" rx="6" fill="#FDBA74" stroke="#F97316" stroke-width="2" stroke-dasharray="5 4"/>
+    <rect x="46" y="110" width="120" height="34" rx="6" fill="#94A3B8"/>
+    ${T(106, 132, 'แท่งโลหะ', 'tl', 'middle', 'style="fill:#fff"')}
+    ${arrow(150, 170, 176, 170, 'hot', 3)}${T(110, 356, 'ยาวขึ้นเล็กน้อย', 'tl')}
+    ${flame(106, 325, .7)}
+    <path d="M310 60 h40 v80 a46 46 0 1 1 -40 0z" fill="none" stroke="#64748B" stroke-width="3"/>
+    <path d="M314 140 a42 42 0 1 0 32 0 v-46 h-32z" fill="#7DD3FC"/>
+    <rect x="314" y="74" width="32" height="20" fill="#7DD3FC" opacity=".85"><animate attributeName="height" values="0;20;20;0" dur="5s" repeatCount="indefinite"/><animate attributeName="y" values="94;74;74;94" dur="5s" repeatCount="indefinite"/></rect>
+    <line x1="296" y1="94" x2="364" y2="94" stroke="#64748B" stroke-dasharray="4 4"/>${T(372, 98, 'ระดับเดิม', 'tl', 'start')}
+    ${T(330, 356, 'ระดับสูงขึ้นปานกลาง', 'tl')}${flame(330, 325, .7)}
+    <path d="M530 160 h40 v-30 a46 46 0 1 0 -40 0z" fill="none" stroke="none"/>
+    <path d="M532 200 a40 40 0 1 0 36 0 v-60 h-36z" fill="none" stroke="#64748B" stroke-width="3"/>
+    <ellipse cx="550" cy="104" rx="22" ry="26" fill="none" stroke="#94A3B8" stroke-dasharray="5 4" stroke-width="2"/>
+    <ellipse cx="550" cy="84" rx="46" ry="50" fill="#FB923C" fill-opacity=".35" stroke="#F97316" stroke-width="3" class="pulse"/>
+    ${T(550, 90, 'ลูกโป่ง', 'tl')}${T(550, 356, 'ลูกโป่งพองมากที่สุด', 'tl')}${flame(550, 325, .7)}
+  `, 'การขยายตัวของของแข็ง ของเหลว และแก๊ส');
+  F.rail = () => {
+    const rail = (y, gap, lab, hot) => {
+      const w = 290 - gap / 2;
+      let sl = ''; for (let x = 40; x < 620; x += 44) sl += `<rect x="${x}" y="${y + 18}" width="20" height="14" rx="2" fill="#A16207" opacity=".55"/>`;
+      return `${sl}<rect x="30" y="${y}" width="${w}" height="20" rx="3" fill="#64748B"/><rect x="${30 + w + gap}" y="${y}" width="${w}" height="20" rx="3" fill="#64748B"/>
+      <rect x="30" y="${y}" width="${w}" height="6" fill="#CBD5E1" opacity=".6"/><rect x="${30 + w + gap}" y="${y}" width="${w}" height="6" fill="#CBD5E1" opacity=".6"/>
+      ${T(30, y - 14, lab, `tb ${hot ? 'th' : 'tc'}`, 'start')}
+      <circle cx="320" cy="${y + 10}" r="22" fill="none" stroke="${hot ? '#F97316' : '#0EA5E9'}" stroke-width="2.5"/>
+      ${T(352, y - 14, hot ? 'รอยต่อแคบลง (รางขยายตัว)' : 'รอยต่อกว้าง (รางหดตัว)', 'tl', 'start')}`;
+    };
+    return S('0 0 650 250', rail(64, 22, 'วันที่อากาศเย็น', false) + rail(176, 5, 'วันที่อากาศร้อน', true), 'รอยต่อของรางรถไฟในวันที่อากาศเย็นและร้อน');
+  };
+  F.balloon = () => {
+    let inner = '', outer = '';
+    const pts = [[175, 80], [215, 70], [255, 82], [160, 125], [210, 120], [262, 125], [180, 168], [238, 165], [208, 205]];
+    pts.forEach((p, i) => inner += `<circle cx="${p[0]}" cy="${p[1]}" r="7" fill="#F97316" class="jg2" style="animation-delay:-${i * .07}s"/>`);
+    for (let i = 0; i < 6; i++) for (let j = 0; j < 9; j++) { const x = 30 + j * 46, y = 40 + i * 50; if (x > 110 && x < 320 && y < 290) continue; outer += `<circle cx="${x + (i % 2) * 12}" cy="${y}" r="6" fill="#38BDF8" class="jg1" style="animation-delay:-${(i * 9 + j) * .11 % 1}s"/>`; }
+    return S('0 0 420 360', `${outer}
+      <path d="M210 30 C120 30 110 130 140 190 C160 230 185 250 190 262 L230 262 C235 250 260 230 280 190 C310 130 300 30 210 30z" fill="#F97316" fill-opacity=".12" stroke="#EA580C" stroke-width="3"/>
+      ${inner}
+      <line x1="192" y1="262" x2="196" y2="300" stroke="#64748B" stroke-width="2"/><line x1="228" y1="262" x2="224" y2="300" stroke="#64748B" stroke-width="2"/>
+      ${flame(210, 285, .55)}
+      <rect x="186" y="300" width="48" height="34" rx="5" fill="#A16207"/>
+      ${arrow(345, 210, 345, 120, 'hot', 5)}${T(345, 232, 'ลอยขึ้น', 'tx th')}
+      ${T(210, 352, 'อากาศร้อนภายใน: ห่างกัน หนาแน่นน้อย', 'tl')}
+      ${T(66, 352, '', 'tl')}${T(60, 24, 'อากาศภายนอก (เย็นกว่า)', 'tl', 'start')}
+    `, 'บอลลูนลมร้อน');
+  };
+  F.thermo = () => {
+    const th = (x, lvl, hot) => `
+      <rect x="${x - 70}" y="170" width="140" height="130" rx="10" fill="${hot ? '#FED7AA' : '#BAE6FD'}" opacity=".7"/>
+      <rect x="${x - 70}" y="160" width="140" height="140" rx="10" fill="none" stroke="#64748B" stroke-width="2.5"/>
+      <rect x="${x - 12}" y="30" width="24" height="230" rx="12" fill="#fff" stroke="#94A3B8" stroke-width="2"/>
+      <circle cx="${x}" cy="262" r="20" fill="#EF4444" stroke="#94A3B8" stroke-width="2"/>
+      <rect x="${x - 5}" y="${lvl}" width="10" height="${262 - lvl}" fill="#EF4444"/>
+      ${[60, 90, 120, 150, 180, 210].map(y => `<line x1="${x + 12}" y1="${y}" x2="${x + 22}" y2="${y}" stroke="#94A3B8" stroke-width="2"/>`).join('')}
+      ${T(x, 22, hot ? 'น้ำร้อน' : 'น้ำเย็น', `tb ${hot ? 'th' : 'tc'}`)}
+      ${T(x + 30, lvl + 5, hot ? '← ระดับสูงขึ้น' : '← ระดับต่ำ', 'tl', 'start')}`;
+    return S('0 0 420 330', th(105, 200, false) + th(315, 74, true) + T(210, 324, 'ของเหลวในหลอดหดตัว ↔ ขยายตัว', 'tl'), 'เทอร์มอมิเตอร์ในน้ำเย็นและน้ำร้อน');
+  };
+  F.rod = (labels = ['1', '2', '3', '4']) => {
+    const pins = [150, 270, 390, 510].map((x, i) => `<g ${i === 0 ? 'class="drop"' : ''}><ellipse cx="${x}" cy="148" rx="9" ry="6" fill="#FDE68A" stroke="#CA8A04"/><line x1="${x}" y1="152" x2="${x}" y2="186" stroke="#475569" stroke-width="3"/><circle cx="${x}" cy="188" r="3" fill="#475569"/></g>${T(x, 222, labels[i], 'tb')}`).join('');
+    let parts = ''; for (let i = 0; i < 9; i++) parts += `<circle cx="${130 + i * 46}" cy="62" r="11" fill="${i < 3 ? '#F97316' : i < 6 ? '#FDBA74' : '#93C5FD'}" class="${i < 4 ? 'jg2' : 'jg1'}" style="animation-delay:-${i * .1}s"/>`;
+    return S('0 0 660 240', `
+      <rect x="110" y="26" width="440" height="72" rx="12" fill="none" stroke="#94A3B8" stroke-dasharray="5 4"/>${parts}
+      ${path('M140 90 H520', 'hot', 3)}${T(570, 66, 'อนุภาคสั่น', 'tl', 'start')}${T(570, 84, 'ส่งต่อพลังงาน', 'tl', 'start')}
+      <rect x="60" y="128" width="540" height="16" rx="8" fill="url(#g-rod)"/>
+      ${pins}${flame(72, 196, .9)}${T(72, 232, 'เปลวไฟ', 'tl')}
+      ${T(610, 140, 'ปลายเย็น', 'tl', 'start')}
+    `, 'การนำความร้อนผ่านแท่งโลหะ');
+  };
+  F.water = () => S('0 0 420 340', `
+    <path d="M70 40 V280 a20 20 0 0 0 20 20 H330 a20 20 0 0 0 20 -20 V40" fill="none" stroke="#64748B" stroke-width="4"/>
+    <rect x="74" y="80" width="272" height="216" rx="14" fill="#7DD3FC" opacity=".35"/>
+    ${path('M130 260 C120 200 120 150 140 115', 'hot', 5)}
+    ${path('M160 102 C210 92 250 92 285 108', 'yel', 5)}
+    ${path('M300 125 C320 170 320 220 300 262', 'cold', 5)}
+    ${path('M280 276 C230 286 190 286 150 276', 'cold', 5)}
+    ${flame(130, 334, .9)}
+    ${T(140, 160, 'น้ำร้อน', 'tx th', 'start')}${T(140, 180, 'ลอยขึ้น', 'tl', 'start')}
+    ${T(286, 190, 'น้ำเย็น', 'tx tc', 'end')}${T(286, 210, 'จมลง', 'tl', 'end')}
+    ${T(210, 30, 'ให้ความร้อนที่ก้นภาชนะ', 'tl')}
+  `, 'การพาความร้อนของน้ำ');
+  F.air = () => S('0 0 520 320', `
+    <rect x="20" y="20" width="480" height="270" rx="10" fill="none" stroke="#64748B" stroke-width="3"/>
+    <rect x="20" y="290" width="480" height="10" fill="#CBD5E1"/>
+    <rect x="40" y="40" width="130" height="42" rx="10" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2"/><rect x="52" y="70" width="106" height="6" rx="3" fill="#94A3B8"/>
+    ${T(105, 64, 'เครื่องปรับอากาศ', 'tl', 'middle', 'style="fill:#334155"')}
+    ${path('M110 92 C120 170 160 240 260 262', 'cold', 5)}
+    ${path('M280 262 C380 260 440 230 450 170', 'cold', 5)}
+    ${path('M440 150 C430 90 360 60 190 58', 'hot', 5)}
+    ${T(250, 240, 'อากาศเย็น หนาแน่นมาก จมลง', 'tx tc')}
+    ${T(330, 110, 'อากาศอุ่น หนาแน่นน้อย ลอยขึ้น', 'tx th')}
+  `, 'การหมุนเวียนของอากาศในห้องที่ติดเครื่องปรับอากาศ');
+  F.sun = () => S('0 0 660 240', `
+    <rect x="0" y="0" width="660" height="240" rx="16" fill="#0F172A"/>
+    ${[...Array(24)].map((_, i) => `<circle cx="${(i * 97) % 640 + 10}" cy="${(i * 53) % 220 + 10}" r="1.4" fill="#fff" opacity=".7"/>`).join('')}
+    <circle cx="70" cy="120" r="70" fill="url(#g-sun)" class="pulse"/>
+    ${T(70, 126, 'ดวงอาทิตย์', 'tb', 'middle', 'style="fill:#7C2D12"')}
+    ${[80, 120, 160].map((y, i) => `<path d="M160 ${y} q15 -14 30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0" fill="none" stroke="#FACC15" stroke-width="3.5" marker-end="url(#ah-yel)" class="flow" style="animation-delay:-${i * .3}s"/>`).join('')}
+    <circle cx="590" cy="120" r="44" fill="#2563EB"/><path d="M566 96 q16 8 10 26 q-8 14 6 26 M600 84 q-8 18 8 30 q14 8 8 24" fill="none" stroke="#22C55E" stroke-width="8" stroke-linecap="round"/>
+    ${T(590, 192, 'โลก', 'tb', 'middle', 'style="fill:#fff"')}
+    ${T(340, 40, 'อวกาศเกือบเป็นสุญญากาศ — ไม่มีตัวกลาง', 'tx', 'middle', 'style="fill:#BAE6FD"')}
+    ${T(340, 212, 'การแผ่รังสีความร้อน (คลื่นแม่เหล็กไฟฟ้า)', 'tx', 'middle', 'style="fill:#FDE68A"')}
+  `, 'การแผ่รังสีความร้อนจากดวงอาทิตย์มายังโลก');
+  F.breeze = (day, labels = true) => S('0 0 600 320', `
+    <rect x="0" y="0" width="600" height="320" rx="16" fill="${day ? '#E0F2FE' : '#1E293B'}"/>
+    ${day ? `<circle cx="80" cy="56" r="30" fill="url(#g-sun)" class="pulse"/>` : `<circle cx="520" cy="56" r="24" fill="#F8FAFC"/><circle cx="530" cy="48" r="22" fill="#1E293B"/>`}
+    <path d="M0 230 H300 L300 320 H0z" fill="#A16207"/><path d="M0 230 H300" stroke="#65A30D" stroke-width="8"/>
+    <rect x="300" y="244" width="300" height="76" fill="#2563EB"/>
+    <path d="M300 244 q20 -8 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0" fill="none" stroke="#93C5FD" stroke-width="3"/>
+    ${day ? path('M150 215 V100', 'hot', 5) + path('M175 85 H440', 'ink', 4) + path('M460 100 V215', 'cold', 5) + path('M440 228 H180', 'cold', 6)
+          : path('M450 225 V100', 'hot', 5) + path('M425 85 H160', 'ink', 4) + path('M140 100 V205', 'cold', 5) + path('M170 212 H430', 'cold', 6)}
+    ${labels ? (day
+      ? T(150, 280, 'พื้นดินร้อนเร็ว', 'tx', 'middle', 'style="fill:#fff"') + T(450, 296, 'น้ำทะเลร้อนช้า', 'tx', 'middle', 'style="fill:#fff"') + T(150, 150, 'อากาศร้อนลอยขึ้น', 'tx th', 'start', 'dx="12"') + T(310, 204, 'ลมทะเล', 'tb', 'middle', 'style="fill:#0369A1"')
+      : T(150, 280, 'พื้นดินเย็นเร็ว', 'tx', 'middle', 'style="fill:#fff"') + T(450, 296, 'น้ำทะเลยังอุ่นกว่า', 'tx', 'middle', 'style="fill:#fff"') + T(440, 150, 'อากาศอุ่นลอยขึ้น', 'tx', 'end', 'dx="-12" style="fill:#FDBA74;font-weight:600"') + T(300, 196, 'ลมบก', 'tb', 'middle', 'style="fill:#7DD3FC"'))
+      : T(150, 280, 'แผ่นดิน', 'tx', 'middle', 'style="fill:#fff"') + T(450, 296, 'ทะเล', 'tx', 'middle', 'style="fill:#fff"')}
+    ${T(300, 30, day ? 'กลางวัน' : 'กลางคืน', 'tb', 'middle', day ? '' : 'style="fill:#fff"')}
+  `, day ? 'การเกิดลมทะเล' : 'การเกิดลมบก');
+  F.sea = () => F.breeze(true);
+  F.land = () => F.breeze(false);
+  F.colors = () => S('0 0 600 300', `
+    <circle cx="300" cy="46" r="32" fill="url(#g-sun)" class="pulse"/>
+    ${arrow(270, 70, 170, 160, 'yel', 3.5, true)}${arrow(282, 78, 200, 162, 'yel', 3.5, true)}
+    ${arrow(330, 70, 420, 158, 'yel', 3.5, true)}${arrow(440, 160, 530, 90, 'yel', 3, true)}${arrow(318, 78, 400, 160, 'yel', 3.5, true)}${arrow(410, 160, 470, 80, 'yel', 3, true)}
+    <rect x="120" y="160" width="110" height="100" rx="12" fill="#0F172A"/><ellipse cx="175" cy="160" rx="55" ry="10" fill="#1E293B"/>
+    <rect x="380" y="160" width="110" height="100" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/><ellipse cx="435" cy="160" rx="55" ry="10" fill="#E2E8F0"/>
+    <path d="M395 175 v70" stroke="#fff" stroke-width="10" opacity=".9"/>
+    <rect x="238" y="170" width="12" height="80" rx="6" fill="#fff" stroke="#94A3B8"/><rect x="241" y="186" width="6" height="62" fill="#EF4444"/>
+    <rect x="498" y="170" width="12" height="80" rx="6" fill="#fff" stroke="#94A3B8"/><rect x="501" y="222" width="6" height="26" fill="#EF4444"/>
+    ${T(175, 286, 'สีเข้ม ผิวด้าน: ดูดกลืนรังสีดี ร้อนเร็ว', 'tx th')}
+    ${T(435, 286, 'สีอ่อน ผิวมันวาว: สะท้อนรังสี ร้อนช้า', 'tx tc')}
+  `, 'การเปรียบเทียบพื้นผิวสีเข้มและสีอ่อน');
+  F.house = () => S('0 0 660 400', `
+    <circle cx="70" cy="60" r="34" fill="url(#g-sun)" class="pulse"/>
+    ${arrow(110, 80, 238, 128, 'yel', 3.5, true)}${arrow(248, 132, 300, 40, 'yel', 3, true)}${T(300, 30, 'หลังคาสีอ่อน สะท้อนรังสี', 'tl', 'start')}
+    <path d="M150 190 L330 90 L510 190z" fill="#F8FAFC" stroke="#94A3B8" stroke-width="3"/>
+    <path d="M196 186 L330 112 L464 186z" fill="#FDE68A" opacity=".75"/>
+    <path d="M196 186 L330 112 L464 186" fill="none" stroke="#CA8A04" stroke-width="2" stroke-dasharray="6 5"/>
+    ${T(330, 172, 'ฉนวนใต้หลังคา', 'tl', 'middle', 'style="fill:#713F12"')}
+    <rect x="316" y="118" width="28" height="16" rx="3" fill="#475569"/>
+    ${path('M330 116 V64', 'hot', 4)}${T(350, 76, 'ช่องระบายอากาศร้อนออก', 'tl', 'start')}
+    <rect x="180" y="190" width="300" height="160" fill="var(--card)" stroke="#64748B" stroke-width="3"/>
+    <line x1="150" y1="190" x2="510" y2="190" stroke="#64748B" stroke-width="5"/>
+    <rect x="196" y="230" width="56" height="60" fill="#BAE6FD" stroke="#64748B" stroke-width="2"/><rect x="408" y="230" width="56" height="60" fill="#BAE6FD" stroke="#64748B" stroke-width="2"/>
+    ${path('M120 262 H190', 'cold', 4)}${path('M260 262 H400', 'cold', 4)}${path('M470 262 H560', 'cold', 4)}
+    ${T(322, 308, 'ลมพัดผ่านหน้าต่าง 2 ด้าน', 'tl', 'end')}
+    ${path('M330 330 V216', 'hot', 3)}${T(338, 330, 'อากาศร้อนลอยขึ้น', 'tl', 'start')}${T(250, 214, 'เพดานสูง', 'tl')}
+    <rect x="300" y="300" width="0" height="0"/>
+    <rect x="560" y="250" width="16" height="100" fill="#92400E"/><circle cx="568" cy="220" r="52" fill="#22C55E" opacity=".9"/><circle cx="540" cy="244" r="30" fill="#16A34A"/>
+    ${T(568, 376, 'ต้นไม้ให้ร่มเงา', 'tl')}
+    ${T(150, 210, 'ชายคายื่น', 'tl', 'end', 'dx="-4"')}
+    <rect x="20" y="350" width="620" height="12" rx="4" fill="#A16207" opacity=".5"/>
+  `, 'ภาพตัดขวางบ้านที่ออกแบบเพื่อลดความร้อน');
+  F.cond = () => S('0 0 620 290', `
+    <path d="M200 120 L220 270 H400 L420 120" fill="#F97316" fill-opacity=".18" stroke="#64748B" stroke-width="3"/>
+    <rect x="204" y="150" width="212" height="6" fill="#F97316" opacity=".5"/>
+    ${[0, 1, 2].map(i => `<path d="M${270 + i * 40} 112 q-8 -14 0 -28 q8 -14 0 -28" fill="none" stroke="#FB923C" stroke-width="3" opacity=".7" class="flow"/>`).join('')}
+    <line x1="250" y1="230" x2="150" y2="30" stroke="#94A3B8" stroke-width="12" stroke-linecap="round"/>
+    <line x1="250" y1="230" x2="150" y2="30" stroke="#F97316" stroke-width="12" stroke-linecap="round" stroke-dasharray="230" stroke-dashoffset="230"><animate attributeName="stroke-dashoffset" values="230;0;0" dur="4s" repeatCount="indefinite"/></line>
+    <line x1="370" y1="230" x2="470" y2="30" stroke="#A16207" stroke-width="14" stroke-linecap="round"/>
+    ${T(130, 22, 'ช้อนโลหะ: ร้อนถึงด้าม!', 'tx th', 'middle')}
+    ${T(490, 22, 'ช้อนไม้: ด้ามไม่ร้อน', 'tx tc', 'middle')}
+    ${T(120, 150, 'ตัวนำความร้อน', 'tb', 'middle')}${T(120, 172, 'ทองแดง อะลูมิเนียม', 'tl')}${T(120, 192, 'เหล็ก เงิน', 'tl')}
+    ${T(510, 150, 'ฉนวนความร้อน', 'tb', 'middle')}${T(510, 172, 'ไม้ พลาสติก โฟม', 'tl')}${T(510, 192, 'ผ้า อากาศนิ่ง', 'tl')}
+    ${T(310, 290, 'น้ำร้อน', 'tl')}
+  `, 'การเปรียบเทียบตัวนำและฉนวนความร้อน');
+  /* ---- figures used in quiz items (no answer labels) ---- */
+  const qbox = (cx, gap, lab) => { const off = gap + 16; let o = ''; for (let i = -1; i <= 1; i++) for (let j = -1; j <= 1; j++) o += `<circle cx="${cx + j * gap}" cy="${100 + i * gap}" r="10" fill="#2563EB"/>`; return `<rect x="${cx - off}" y="${100 - off}" width="${off * 2}" height="${off * 2}" rx="8" fill="none" stroke="#64748B" stroke-width="2"/>${o}${T(cx, 200, lab, 'tb')}`; };
+  F.qpm1 = () => S('0 0 460 210', qbox(130, 26, 'กล่อง A') + qbox(330, 44, 'กล่อง B'), 'แบบจำลองอนุภาค A และ B');
+  F.qpm2 = () => S('0 0 600 210', qbox(110, 40, 'P') + qbox(300, 24, 'Q') + qbox(490, 32, 'R'), 'แบบจำลองอนุภาค P Q R');
+  F.qrod = () => S('0 0 660 240', `<rect x="60" y="128" width="540" height="16" rx="8" fill="#94A3B8"/>${[150, 270, 390, 510].map((x, i) => `<ellipse cx="${x}" cy="148" rx="9" ry="6" fill="#FDE68A" stroke="#CA8A04"/><line x1="${x}" y1="152" x2="${x}" y2="186" stroke="#475569" stroke-width="3"/>${T(x, 222, ['A', 'B', 'C', 'D'][i], 'tb')}`).join('')}${flame(72, 196, .9)}${T(330, 60, 'หมุดติดด้วยขี้ผึ้งใต้แท่งโลหะ ให้ความร้อนที่ปลายซ้าย', 'tl')}`, 'แท่งโลหะติดหมุด A B C D');
+  F.qbeaker = () => S('0 0 420 330', `<path d="M70 40 V280 a20 20 0 0 0 20 20 H330 a20 20 0 0 0 20 -20 V40" fill="none" stroke="#64748B" stroke-width="4"/><rect x="74" y="80" width="272" height="216" rx="14" fill="#7DD3FC" opacity=".35"/>
+    <circle cx="120" cy="270" r="16" fill="#7C3AED" opacity=".8"/>${T(120, 276, 'A', 'tb', 'middle', 'style="fill:#fff"')}
+    <circle cx="210" cy="104" r="16" fill="#fff" stroke="#64748B"/>${T(210, 110, 'B', 'tb')}
+    <circle cx="310" cy="190" r="16" fill="#fff" stroke="#64748B"/>${T(310, 196, 'C', 'tb')}
+    <circle cx="210" cy="276" r="16" fill="#fff" stroke="#64748B"/>${T(210, 282, 'D', 'tb')}
+    ${flame(120, 328, .8)}`, 'บีกเกอร์ที่มีตำแหน่ง A B C D');
+  F.qwind = () => F.breeze(true, false);
+  F.qwindN = () => F.breeze(false, false);
+  return F;
+})();
+function renderFigs(root = document) {
+  root.querySelectorAll('[data-fig]').forEach(el => { if (!el.dataset.done) { const f = FIG[el.dataset.fig]; if (f) { el.innerHTML = f(); el.dataset.done = 1; } } });
+}
+</script>
+
+<script>
+/* ================= QUESTION BANK (100 items, newly written) =================
+ c: 1 การหดและขยายตัว(25) 2 ประยุกต์หด-ขยาย(15) 3 การถ่ายโอนความร้อน(25)
+    4 ตัวนำและฉนวน(10) 5 ประยุกต์การถ่ายโอน(15) 6 เติมคำและจำแนก(10)
+ d: 1 ง่าย 2 ปานกลาง 3 ยาก   s: หัวข้อในสรุปความรู้ที่เกี่ยวข้อง          */
+const QB = [
+/* ---------- หมวด 1 ---------- */
+{id:1,c:1,s:'s1-2',d:1,q:'ข้อใด “ไม่” เกิดขึ้นกับอนุภาคของสสารเมื่อสสารได้รับความร้อน',o:['อนุภาคมีพลังงานมากขึ้น','อนุภาคเคลื่อนที่หรือสั่นเร็วขึ้น','อนุภาคอยู่ห่างกันมากขึ้น','อนุภาคมีจำนวนเพิ่มขึ้น'],a:3,e:'ความร้อนทำให้อนุภาคมีพลังงานมากขึ้น เคลื่อนที่เร็วขึ้น และอยู่ห่างกันมากขึ้น แต่ไม่ได้สร้างอนุภาคใหม่ จำนวนอนุภาคจึงเท่าเดิม'},
+{id:2,c:1,s:'s1-1',d:1,q:'นักเรียนเผาแท่งทองเหลืองโดยไม่ให้หลอมเหลว ผลการสังเกตข้อใดเป็นหลักฐานว่าแท่งทองเหลืองเกิดการขยายตัว',o:['แท่งทองเหลืองยาวขึ้นเล็กน้อย','แท่งทองเหลืองเปลี่ยนเป็นของเหลว','แท่งทองเหลืองมีมวลมากขึ้น','แท่งทองเหลืองมีสีเข้มขึ้น'],a:0,e:'การขยายตัว คือ การที่สสารมีขนาดหรือปริมาตรเพิ่มขึ้นเมื่อได้รับความร้อน ความยาวที่เพิ่มขึ้นจึงเป็นหลักฐาน ส่วนมวลเท่าเดิม และการกลายเป็นของเหลวคือการเปลี่ยนสถานะ'},
+{id:3,c:1,s:'s1-2',d:1,q:'เมื่อนำน้ำอุ่นไปแช่ตู้เย็นจนเย็นลง (ยังเป็นของเหลว) ระยะห่างระหว่างอนุภาคของน้ำเปลี่ยนไปอย่างไร',o:['เพิ่มขึ้น','เท่าเดิม','ลดลง','เพิ่มขึ้นแล้วลดลง'],a:2,e:'เมื่อสูญเสียความร้อน อนุภาคเคลื่อนที่ช้าลงและเข้ามาใกล้กันมากขึ้น ระยะห่างระหว่างอนุภาคจึงลดลง ทำให้ปริมาตรลดลง'},
+{id:4,c:1,s:'s1-3',d:1,q:'ชั่งแท่งเหล็กก่อนเผาได้ 300 กรัม เมื่อเผาจนร้อนและขยายตัว (ไม่มีเนื้อเหล็กหลุดหายไป) แล้วชั่งอีกครั้ง จะได้ผลอย่างไร',o:['มากกว่า 300 กรัม เพราะเหล็กขยายตัว','300 กรัมเท่าเดิม เพราะจำนวนอนุภาคเท่าเดิม','น้อยกว่า 300 กรัม เพราะอนุภาคอยู่ห่างกัน','มากกว่า 300 กรัม เพราะได้รับพลังงานความร้อน'],a:1,e:'การขยายตัวไม่ได้เพิ่มหรือลดเนื้อสาร จำนวนอนุภาคเท่าเดิม มวลจึงยังเป็น 300 กรัม สิ่งที่เปลี่ยนคือปริมาตรและความหนาแน่น'},
+{id:5,c:1,s:'s1-4',d:1,q:'เมื่อได้รับความร้อนเท่ากัน สสารในสถานะใดโดยทั่วไปขยายตัวได้มากที่สุด',o:['แก๊ส','ของเหลว','ของแข็ง','ทุกสถานะขยายตัวเท่ากัน'],a:0,e:'อนุภาคของแก๊สมีแรงยึดเหนี่ยวต่อกันน้อยมาก จึงเคลื่อนที่ออกห่างกันได้ง่าย ขยายตัวได้มากที่สุด รองลงมาคือของเหลวและของแข็ง'},
+{id:6,c:1,s:'s1-1',d:1,q:'การหดตัวของสสารเกิดขึ้นในกรณีใด',o:['สสารได้รับความร้อน ทำให้ปริมาตรเพิ่มขึ้น','สสารสูญเสียความร้อน ทำให้ปริมาตรลดลง','สสารสูญเสียความร้อน ทำให้มวลลดลง','สสารได้รับความร้อน ทำให้มวลลดลง'],a:1,e:'การหดตัว คือ การที่สสารมีปริมาตรลดลงเมื่อสูญเสียความร้อน ส่วนมวลยังคงเท่าเดิม'},
+{id:7,c:1,s:'s1-3',d:1,q:'เมื่อทองแดงได้รับความร้อน ขนาดของอนุภาคทองแดงแต่ละอนุภาคเป็นอย่างไร',o:['ใหญ่ขึ้น','เล็กลง','เท่าเดิม','บางอนุภาคใหญ่ขึ้น บางอนุภาคเล็กลง'],a:2,e:'ความร้อนไม่ได้ทำให้อนุภาคพองหรือหด ขนาดของอนุภาคเท่าเดิม สสารขยายตัวเพราะระยะห่างระหว่างอนุภาคเพิ่มขึ้น'},
+{id:8,c:1,s:'s1-4',d:1,q:'ให้ความร้อนเท่ากันแก่ อากาศ น้ำ และแท่งทองแดง ที่มีปริมาตรเริ่มต้นเท่ากัน ข้อใดเรียงปริมาตรที่เพิ่มขึ้นจาก “น้อยไปมาก” ได้ถูกต้อง',o:['อากาศ น้ำ แท่งทองแดง','น้ำ แท่งทองแดง อากาศ','แท่งทองแดง อากาศ น้ำ','แท่งทองแดง น้ำ อากาศ'],a:3,e:'ของแข็ง (ทองแดง) ขยายตัวน้อยที่สุด รองลงมาคือของเหลว (น้ำ) และแก๊ส (อากาศ) ขยายตัวมากที่สุด เพราะแรงยึดเหนี่ยวระหว่างอนุภาคน้อยลงตามลำดับ'},
+{id:9,c:1,s:'s1-3',d:2,q:'ก้อนโลหะมวล 200 กรัม ได้รับความร้อนจนขยายตัวโดยไม่หลอมเหลว ข้อใดถูกต้อง',o:['มวล 200 กรัม ปริมาตรเพิ่มขึ้น ความหนาแน่นลดลง','มวลมากกว่า 200 กรัม ปริมาตรเพิ่มขึ้น ความหนาแน่นเท่าเดิม','มวล 200 กรัม ปริมาตรเพิ่มขึ้น ความหนาแน่นเพิ่มขึ้น','มวลน้อยกว่า 200 กรัม ปริมาตรเท่าเดิม ความหนาแน่นลดลง'],a:0,e:'มวลเท่าเดิมเพราะไม่มีการเพิ่มหรือสูญเสียเนื้อสาร ปริมาตรเพิ่มขึ้นจากการขยายตัว เมื่อมวลเท่าเดิมแต่ปริมาตรเพิ่ม ความหนาแน่น (มวล ÷ ปริมาตร) จึงลดลง'},
+{id:10,c:1,s:'s1-3',d:2,q:'ลูกโป่งที่มัดปากแน่นถูกนำไปตากแดดจนอากาศภายในร้อนขึ้นและลูกโป่งพองขึ้นเล็กน้อย ความหนาแน่นของอากาศในลูกโป่งเปลี่ยนไปอย่างไร',o:['เพิ่มขึ้น เพราะอนุภาคเคลื่อนที่เร็วขึ้น','ลดลง เพราะมวลเท่าเดิมแต่ปริมาตรเพิ่มขึ้น','เท่าเดิม เพราะลูกโป่งมัดปากไว้','ลดลง เพราะอากาศมีมวลลดลง'],a:1,e:'ลูกโป่งมัดปากไว้ อากาศภายในจึงมีมวลเท่าเดิม แต่ขยายตัวทำให้ปริมาตรเพิ่ม ความหนาแน่นจึงลดลง'},
+{id:11,c:1,s:'s1-3',d:2,q:'พิจารณาข้อความต่อไปนี้ เมื่อสสารได้รับความร้อนและขยายตัวได้อย่างอิสระ<span class="st">1) อนุภาคมีพลังงานและเคลื่อนที่มากขึ้น<br>2) จำนวนอนุภาคเพิ่มขึ้น<br>3) ระยะห่างระหว่างอนุภาคเพิ่มขึ้น<br>4) มวลของสสารเพิ่มขึ้น</span>ข้อความใดถูกต้อง',o:['1 และ 2','2 และ 4','1 และ 3','3 และ 4'],a:2,e:'ข้อ 1 และ 3 ถูก: อนุภาคเคลื่อนที่มากขึ้นและอยู่ห่างกันมากขึ้น ส่วนข้อ 2 และ 4 ผิด เพราะจำนวนอนุภาคและมวลเท่าเดิม'},
+{id:12,c:1,s:'s1-2',d:2,fig:'qpm1',q:'กล่อง A และ B เป็นแบบจำลองอนุภาคของสารชนิดเดียวกัน มีจำนวนอนุภาคเท่ากัน ข้อสรุปใดถูกต้อง',o:['A มีอุณหภูมิสูงกว่า B เพราะอนุภาคอยู่ชิดกัน','A และ B มีอุณหภูมิเท่ากัน เพราะจำนวนอนุภาคเท่ากัน','B มีมวลมากกว่า A เพราะใช้พื้นที่มากกว่า','B มีอุณหภูมิสูงกว่า A เพราะอนุภาคอยู่ห่างกันมากกว่า'],a:3,e:'สารเดียวกัน จำนวนอนุภาคเท่ากัน แบบจำลองที่อนุภาคอยู่ห่างกันมากกว่า (B) แสดงว่าได้รับความร้อนมากกว่า อุณหภูมิสูงกว่า ส่วนมวลของ A และ B เท่ากัน'},
+{id:13,c:1,s:'s1-4',d:2,q:'ลูกเหล็กลอดผ่านห่วงเหล็กได้พอดีที่อุณหภูมิห้อง ถ้านำเฉพาะลูกเหล็กไปเผาให้ร้อน แล้วลองลอดห่วงเดิม ผลจะเป็นอย่างไร',o:['ลอดได้ง่ายขึ้น เพราะลูกเหล็กหดตัว','ลอดไม่ได้ เพราะลูกเหล็กขยายตัว','ลอดได้เหมือนเดิม เพราะเหล็กไม่ขยายตัว','ลอดได้ง่ายขึ้น เพราะลูกเหล็กมีมวลลดลง'],a:1,e:'ลูกเหล็กที่ร้อนขยายตัว มีขนาดใหญ่กว่าเดิมเล็กน้อย จึงลอดห่วงที่ยังเย็นอยู่ไม่ได้ แสดงว่าของแข็งก็ขยายตัวได้'},
+{id:14,c:1,s:'s1-4',d:2,q:'จากการทดลองลูกเหล็กกับห่วง ถ้าเปลี่ยนเป็นเผา “ห่วงเหล็ก” ให้ร้อน ส่วนลูกเหล็กยังเย็นอยู่ ผลจะเป็นอย่างไร',o:['ลูกเหล็กลอดได้ง่ายขึ้น เพราะเนื้อห่วงขยายตัวทำให้รูกว้างขึ้น','ลูกเหล็กลอดไม่ได้ เพราะเนื้อห่วงขยายเข้าไปในรู','ลอดได้เหมือนเดิม เพราะรูไม่ใช่เนื้อสาร','ลูกเหล็กลอดไม่ได้ เพราะห่วงหดตัว'],a:0,e:'เมื่อห่วงร้อน เนื้อโลหะทุกส่วนขยายตัวออก ทั้งเส้นรอบวงด้านนอกและด้านใน รูของห่วงจึงกว้างขึ้นเหมือนภาพที่ถูกขยาย ลูกเหล็กเย็นจึงลอดได้ง่ายขึ้น'},
+{id:15,c:1,s:'s1-3',d:2,q:'น้ำ 1 ลิตร ถูกทำให้เย็นลงจาก 60 °C เป็น 20 °C โดยยังเป็นของเหลว ความหนาแน่นของน้ำเปลี่ยนไปอย่างไร',o:['ลดลง เพราะปริมาตรลดลง','เท่าเดิม เพราะยังเป็นน้ำชนิดเดิม','เพิ่มขึ้น เพราะมวลเพิ่มขึ้น','เพิ่มขึ้น เพราะมวลเท่าเดิมแต่ปริมาตรลดลง'],a:3,e:'น้ำเย็นลงจึงหดตัว ปริมาตรลดลง แต่มวลเท่าเดิม ความหนาแน่นจึงเพิ่มขึ้น'},
+{id:16,c:1,s:'s1-4',d:2,q:'เหตุผลใดอธิบายได้ดีที่สุดว่าทำไมแก๊สจึงขยายตัวได้มากกว่าของแข็ง',o:['อนุภาคแก๊สมีขนาดใหญ่กว่าอนุภาคของแข็ง','อนุภาคแก๊สมีแรงยึดเหนี่ยวต่อกันน้อยมาก จึงเคลื่อนที่ออกห่างกันได้ง่าย','แก๊สมีจำนวนอนุภาคมากกว่าของแข็ง','แก๊สมีมวลน้อยกว่าของแข็งเสมอ'],a:1,e:'อนุภาคแก๊สอยู่ห่างกันและแทบไม่มีแรงยึดเหนี่ยว เมื่อได้รับความร้อนจึงเคลื่อนที่ออกห่างกันได้มาก ส่วนอนุภาคของแข็งยึดกันแน่นจึงขยายได้น้อย'},
+{id:17,c:1,s:'s1-2',d:2,q:'นำลูกโป่งที่ยังไม่เป่าสวมไว้ที่ปากขวดแก้วเปล่า แล้วตั้งขวดในอ่างน้ำร้อน พบว่าลูกโป่งค่อย ๆ พองขึ้น สาเหตุคือข้อใด',o:['ไอน้ำจากอ่างแทรกผ่านขวดเข้าไปในลูกโป่ง','ขวดแก้วขยายตัวจนดันลูกโป่ง','อากาศในขวดได้รับความร้อน อนุภาคเคลื่อนที่เร็วและห่างกันมากขึ้น อากาศจึงขยายตัวเข้าไปในลูกโป่ง','อากาศในขวดมีจำนวนอนุภาคเพิ่มขึ้น'],a:2,e:'อากาศในขวดได้รับความร้อน อนุภาคเคลื่อนที่เร็วขึ้นและห่างกันมากขึ้น อากาศจึงขยายตัวและดันเข้าไปในลูกโป่ง จำนวนอนุภาคไม่ได้เพิ่ม'},
+{id:18,c:1,s:'s1-2',d:2,q:'จากการทดลองข้อที่แล้ว เมื่อย้ายขวดที่ลูกโป่งพองแล้วไปตั้งในอ่างน้ำเย็นจัด จะสังเกตเห็นอะไร',o:['ลูกโป่งแฟบลง เพราะอากาศในขวดหดตัว','ลูกโป่งพองมากขึ้น เพราะความเย็นดันอากาศ','ลูกโป่งไม่เปลี่ยนแปลง เพราะอากาศมีมวลเท่าเดิม','ลูกโป่งแตก เพราะอากาศหดตัวอย่างรวดเร็ว'],a:0,e:'อากาศในขวดสูญเสียความร้อน อนุภาคเคลื่อนที่ช้าลงและเข้ามาใกล้กัน ปริมาตรลดลง ลูกโป่งจึงแฟบลง'},
+{id:19,c:1,s:'s1-6',d:2,q:'แผ่นโลหะคู่ทำจากทองเหลืองประกบกับเหล็ก เมื่อได้รับความร้อนแผ่นโลหะจะโค้งงอ (หลักการที่ใช้ในเทอร์โมสแตท) เพราะเหตุใด',o:['โลหะทั้งสองหดตัวเท่ากัน','ทองเหลืองและเหล็กขยายตัวได้ไม่เท่ากัน','เหล็กละลายก่อนทองเหลือง','มวลของทองเหลืองเพิ่มขึ้น'],a:1,e:'สารต่างชนิดกันขยายตัวได้ไม่เท่ากัน ทองเหลืองขยายตัวมากกว่าเหล็ก ด้านที่ยาวขึ้นมากกว่าจึงดันให้แผ่นโค้งงอไปทางเหล็ก ใช้ตัดหรือต่อวงจรไฟฟ้าในเทอร์โมสแตท'},
+{id:20,c:1,s:'s1-2',d:2,q:'นักเรียนวาดแบบจำลองของแข็ง “หลังได้รับความร้อน” โดยวาดวงกลมแทนอนุภาคให้ใหญ่ขึ้น แต่ระยะห่างระหว่างวงกลมเท่าเดิม ควรแก้ไขแบบจำลองนี้อย่างไร',o:['วาดวงกลมให้ใหญ่ขึ้นอีก','วาดวงกลมให้มีจำนวนมากขึ้น','วาดวงกลมขนาดเท่าเดิม แต่ให้อยู่ห่างกันมากขึ้น','วาดวงกลมให้เล็กลงและอยู่ชิดกันมากขึ้น'],a:2,e:'เมื่อได้รับความร้อน ขนาดและจำนวนอนุภาคเท่าเดิม แต่ระยะห่างระหว่างอนุภาคเพิ่มขึ้น แบบจำลองที่ถูกต้องจึงต้องวาดอนุภาคขนาดเท่าเดิมให้ห่างกันมากขึ้น'},
+{id:21,c:1,s:'s1-3',d:3,fig:'qpm2',q:'P, Q และ R เป็นแบบจำลองอนุภาคของสารชนิดเดียวกัน จำนวนอนุภาคเท่ากัน ข้อใดเรียงลำดับ “ความหนาแน่น” จากมากไปน้อยได้ถูกต้อง',o:['P > R > Q','Q > R > P','R > Q > P','Q > P > R'],a:1,e:'มวลเท่ากันทั้งสามกล่อง กล่องที่อนุภาคชิดกันที่สุด (Q) มีปริมาตรน้อยที่สุดจึงหนาแน่นที่สุด รองลงมาคือ R และ P ซึ่งอนุภาคห่างกันที่สุดหนาแน่นน้อยที่สุด'},
+{id:22,c:1,s:'s1-3',d:3,q:'พิจารณาข้อความเกี่ยวกับสสารที่ได้รับความร้อน (สสารขยายตัวได้อย่างอิสระและไม่มีการสูญเสียเนื้อสาร)<span class="st">1) ปริมาตรเพิ่มขึ้น<br>2) ความหนาแน่นเพิ่มขึ้น<br>3) มวลคงที่<br>4) ระยะห่างระหว่างอนุภาคเพิ่มขึ้น<br>5) อนุภาคเคลื่อนที่ช้าลง</span>ข้อใดถูกต้องทั้งหมด',o:['1, 3 และ 4','1, 2 และ 3','2, 4 และ 5','3, 4 และ 5'],a:0,e:'ถูกต้อง: ปริมาตรเพิ่ม มวลคงที่ ระยะห่างเพิ่ม ส่วนข้อ 2 ผิดเพราะความหนาแน่นลดลง และข้อ 5 ผิดเพราะอนุภาคเคลื่อนที่เร็วขึ้น'},
+{id:23,c:1,s:'s1-3',d:3,q:'ก้อนเหล็กมวล 500 กรัม มีปริมาตร 64 ลูกบาศก์เซนติเมตร เมื่อได้รับความร้อนปริมาตรเพิ่มเป็น 65 ลูกบาศก์เซนติเมตร ข้อใดถูกต้อง',o:['มวลเพิ่มขึ้นตามปริมาตร ความหนาแน่นเท่าเดิม','มวลยังเป็น 500 กรัม และความหนาแน่นลดลงเล็กน้อย','มวลยังเป็น 500 กรัม และความหนาแน่นเพิ่มขึ้น','มวลลดลงเล็กน้อย ความหนาแน่นเท่าเดิม'],a:1,e:'ไม่มีการเพิ่มหรือสูญเสียเนื้อเหล็ก มวลจึงยังเป็น 500 กรัม เมื่อปริมาตรเพิ่มจาก 64 เป็น 65 ลูกบาศก์เซนติเมตร ความหนาแน่นจึงลดลงเล็กน้อย (จากประมาณ 7.81 เป็นประมาณ 7.69 กรัมต่อลูกบาศก์เซนติเมตร)'},
+{id:24,c:1,s:'s1-4',d:3,q:'ของเหลว X และแก๊ส Y มีปริมาตรเริ่มต้นเท่ากัน บรรจุในภาชนะที่ยืดขยายได้ แล้วทำให้อุณหภูมิเพิ่มขึ้นเท่ากัน ข้อใดสรุปได้ถูกต้อง',o:['X มีปริมาตรเพิ่มมากกว่า Y เพราะของเหลวมีอนุภาคชิดกันกว่า','ทั้งสองมีปริมาตรเพิ่มเท่ากัน เพราะได้รับความร้อนเท่ากัน','Y มีปริมาตรเพิ่มมากกว่า X เพราะอนุภาคแก๊สมีแรงยึดเหนี่ยวน้อยกว่า','Y มีมวลเพิ่มขึ้นมากกว่า X เพราะแก๊สขยายตัวได้มาก'],a:2,e:'แก๊สขยายตัวได้มากกว่าของเหลวเมื่ออุณหภูมิเพิ่มเท่ากัน เพราะอนุภาคแก๊สมีแรงยึดเหนี่ยวต่อกันน้อยกว่า ส่วนมวลของทั้งสองไม่เปลี่ยน'},
+{id:25,c:1,s:'s1-2',d:3,q:'ของแข็งก้อนหนึ่งมี 12 อนุภาคในแบบจำลอง เมื่อนำไปแช่น้ำเย็นจนสูญเสียความร้อน แบบจำลองหลังสูญเสียความร้อนข้อใดถูกต้องที่สุด',o:['12 อนุภาค ขนาดเท่าเดิม ระยะห่างเท่าเดิม แต่สั่นช้าลง','12 อนุภาค ขนาดเล็กลง ระยะห่างเท่าเดิม','9 อนุภาค ขนาดเท่าเดิม ระยะห่างลดลง','12 อนุภาค ขนาดเท่าเดิม ระยะห่างลดลง และสั่นช้าลง'],a:3,e:'เมื่อสูญเสียความร้อน จำนวนและขนาดอนุภาคเท่าเดิม อนุภาคสั่นช้าลงและเข้ามาชิดกันมากขึ้น ระยะห่างจึงลดลง แบบจำลองที่ระยะห่างไม่เปลี่ยนยังไม่แสดงการหดตัว'},
+/* ---------- หมวด 2 ---------- */
+{id:26,c:2,s:'s1-5',d:1,q:'เปรียบเทียบช่องว่างที่รอยต่อรางรถไฟในตอนเช้ามืดกับตอนเที่ยงวันที่แดดร้อนจัด ข้อใดถูกต้อง',o:['ตอนเที่ยงช่องว่างแคบลง เพราะรางขยายตัว','ตอนเที่ยงช่องว่างกว้างขึ้น เพราะรางหดตัว','ช่องว่างเท่ากัน เพราะเหล็กไม่ขยายตัว','ตอนเช้าช่องว่างแคบกว่า เพราะรางขยายตัว'],a:0,e:'ตอนเที่ยงรางร้อนจึงขยายตัวยาวขึ้น ช่องว่างที่รอยต่อจึงแคบลง ช่องว่างนี้ถูกเว้นไว้เพื่อไม่ให้รางดันกันจนโก่งงอ'},
+{id:27,c:2,s:'s1-6',d:1,q:'เทอร์มอมิเตอร์ชนิดของเหลวใช้หลักการใดในการวัดอุณหภูมิ',o:['ของเหลวเปลี่ยนสีเมื่อร้อน','ของเหลวขยายตัวเมื่อได้รับความร้อน และหดตัวเมื่อสูญเสียความร้อน','หลอดแก้วขยายตัวมากกว่าของเหลว','ของเหลวระเหยเป็นแก๊สเมื่อร้อน'],a:1,e:'ของเหลวในกระเปาะขยายตัวขึ้นไปในหลอดเมื่อร้อน และหดตัวลงเมื่อเย็น ระดับของเหลวจึงบอกอุณหภูมิได้'},
+{id:28,c:2,s:'s1-6',d:1,q:'โรงงานบรรจุน้ำผลไม้ลงขวดโดยเว้นที่ว่างด้านบนไว้เล็กน้อย เพราะเหตุใด',o:['เผื่อให้น้ำผลไม้ขยายตัวเมื่ออากาศร้อน ไม่ให้ดันฝาหรือล้น','เพื่อประหยัดน้ำผลไม้','เพื่อให้ขวดเบาขึ้น','เพื่อให้น้ำผลไม้เย็นเร็วขึ้น'],a:0,e:'ของเหลวขยายตัวได้มากกว่าขวดเมื่ออากาศร้อน จึงต้องเว้นที่ว่างไว้ ไม่ให้ของเหลวดันฝาหรือทำให้ภาชนะเสียหาย'},
+{id:29,c:2,s:'s1-5',d:1,q:'ช่างขึงสายไฟฟ้าระหว่างเสาในวันที่ร้อนจัดให้ตึงพอดี เมื่อถึงคืนที่อากาศหนาวจัดอาจเกิดปัญหาใด',o:['สายไฟหย่อนลงมาจนถึงพื้น','สายไฟหลอมละลาย','สายไฟหดตัวจนตึงมาก อาจขาดหรือดึงเสาให้เอียง','สายไฟมีมวลลดลง'],a:2,e:'อากาศหนาวทำให้สายโลหะหดตัวสั้นลง ถ้าขึงตึงไว้ตั้งแต่ตอนร้อน สายจะตึงมากจนอาจขาด จึงต้องขึงให้หย่อนเล็กน้อย'},
+{id:30,c:2,s:'s1-6',d:2,q:'ฝาขวดแยมที่เป็นโลหะปิดแน่นมาก วิธีราดน้ำอุ่นที่ฝาช่วยให้เปิดง่ายขึ้นเพราะเหตุใด',o:['น้ำอุ่นทำให้ฝาลื่น','ฝาโลหะขยายตัวได้มากกว่าปากขวดแก้ว ฝาจึงหลวมขึ้น','ปากขวดแก้วหดตัวเมื่อโดนน้ำอุ่น','อากาศในขวดหดตัวดึงฝาออก'],a:1,e:'เมื่อได้รับความร้อนเท่ากัน โลหะขยายตัวได้มากกว่าแก้ว ฝาโลหะจึงขยายออกมากกว่าปากขวด ช่องว่างระหว่างกันกว้างขึ้น ฝาหลวมและเปิดง่าย'},
+{id:31,c:2,s:'s1-6',d:2,q:'ลูกปิงปองที่บุบแต่ไม่แตก เมื่อแช่ในน้ำร้อนจะคืนรูปได้ เพราะเหตุใด',o:['พลาสติกของลูกปิงปองหดตัว','น้ำร้อนซึมเข้าไปดันผิวลูกปิงปอง','อากาศภายในลูกปิงปองได้รับความร้อนและขยายตัว ดันผิวที่บุบออก','ลูกปิงปองมีมวลเพิ่มขึ้น'],a:2,e:'อากาศ (แก๊ส) ภายในได้รับความร้อน ขยายตัวได้มาก จึงดันผิวลูกปิงปองที่บุบให้กลับคืนรูป'},
+{id:32,c:2,s:'s1-6',d:2,q:'ลูกปิงปองที่บุบและมีรอยแตกร้าว เมื่อแช่น้ำร้อนกลับไม่คืนรูป ข้อใดอธิบายได้ถูกต้อง',o:['อากาศที่ขยายตัวรั่วออกทางรอยแตก จึงไม่มีแรงดันผิวที่บุบออก','อากาศในลูกปิงปองไม่ขยายตัวเมื่อมีรอยแตก','น้ำร้อนทำให้พลาสติกหดตัว','รอยแตกทำให้ลูกปิงปองนำความร้อนไม่ได้'],a:0,e:'อากาศภายในยังขยายตัวได้ แต่รั่วออกไปทางรอยแตก แรงดันภายในจึงไม่เพิ่มขึ้นพอจะดันผิวที่บุบให้คืนรูป'},
+{id:33,c:2,s:'s1-6',d:2,q:'บอลลูนลมร้อนลอยขึ้นได้เพราะเหตุใด',o:['อากาศร้อนในบอลลูนมีอนุภาคที่เบาลง','หัวพ่นไฟดันบอลลูนขึ้นโดยตรง','อากาศร้อนในบอลลูนมีมวลเพิ่มขึ้น','อากาศในบอลลูนร้อนและขยายตัว มีความหนาแน่นน้อยกว่าอากาศภายนอก'],a:3,e:'อากาศในบอลลูนได้รับความร้อน ขยายตัวจนบางส่วนออกไป อากาศภายในจึงหนาแน่นน้อยกว่าอากาศเย็นภายนอก บอลลูนจึงลอยขึ้น ส่วนอนุภาคแต่ละตัวไม่ได้เบาลง'},
+{id:34,c:2,s:'s1-6',d:2,q:'นักบินบอลลูนลมร้อนต้องการให้บอลลูนค่อย ๆ ลดระดับลง ควรทำอย่างไร',o:['เพิ่มไฟให้อากาศในบอลลูนร้อนขึ้น','ลดไฟเพื่อให้อากาศในบอลลูนเย็นลง ความหนาแน่นเพิ่มขึ้น','เป่าอากาศร้อนเพิ่มเข้าไปในบอลลูน','ทาสีบอลลูนให้เข้มขึ้น'],a:1,e:'เมื่ออากาศในบอลลูนเย็นลงจะหดตัว ความหนาแน่นเพิ่มขึ้นใกล้เคียงอากาศภายนอก บอลลูนจึงลดระดับลง'},
+{id:35,c:2,s:'s1-5',d:2,q:'ถนนคอนกรีตเว้นร่องเป็นช่วง ๆ แล้วเติมวัสดุยืดหยุ่น เช่น ยางมะตอย ไว้ในร่อง มีประโยชน์อย่างไร',o:['ทำให้ถนนร้อนช้าลง','ให้แผ่นคอนกรีตขยายตัวได้โดยไม่ดันกันจนแตกร้าว','ทำให้รถเบรกได้ดีขึ้น','ช่วยให้คอนกรีตหดตัวน้อยลง'],a:1,e:'คอนกรีตขยายตัวเมื่ออากาศร้อน ร่องรอยต่อที่มีวัสดุยืดหยุ่นยอมให้แผ่นคอนกรีตขยายเข้าไปได้ จึงไม่ดันกันจนแตก'},
+{id:36,c:2,s:'s1-6',d:2,q:'ข้อใด “ไม่ใช่” การนำความรู้เรื่องการหดและขยายตัวของสสารไปใช้',o:['การเว้นรอยต่อของสะพาน','การใช้ด้ามไม้กับหม้อหุงต้ม','การบรรจุของเหลวโดยเว้นที่ว่างด้านบนขวด','การเปิดฝาขวดโลหะด้วยน้ำอุ่น'],a:1,e:'ด้ามไม้ใช้หลักการฉนวนความร้อน ซึ่งเป็นเรื่องการถ่ายโอนความร้อน ส่วนตัวเลือกอื่นใช้หลักการหดและขยายตัว'},
+{id:37,c:2,s:'s1-6',d:2,q:'เทอร์มอมิเตอร์มีหลอดแก้วด้านในเป็นรูเล็กมากเหนือกระเปาะ เพราะเหตุใด',o:['ปริมาตรของเหลวเปลี่ยนเพียงเล็กน้อยก็ทำให้ระดับขยับได้ชัดเจน อ่านค่าได้ง่าย','เพื่อไม่ให้ของเหลวขยายตัว','เพื่อให้ของเหลวมีมวลน้อยลง','เพื่อให้หลอดแก้วขยายตัวได้มาก'],a:0,e:'ของเหลวในกระเปาะขยายตัวเพียงเล็กน้อย ถ้าหลอดแคบ ปริมาตรที่เพิ่มขึ้นเล็กน้อยจะดันให้ระดับสูงขึ้นได้มาก จึงเห็นการเปลี่ยนแปลงชัดเจน'},
+{id:38,c:2,s:'s1-5',d:3,q:'ช่างวางรางรถไฟ 2 ช่วง ช่วงแรกวางในเช้ามืดที่อากาศเย็น ช่วงที่สองวางตอนเที่ยงที่แดดร้อนจัด ช่วงใดควรเว้นช่องว่างรอยต่อกว้างกว่า',o:['ช่วงที่วางตอนเที่ยง เพราะรางกำลังร้อนจะขยายได้อีกมาก','เว้นเท่ากัน เพราะเป็นเหล็กชนิดเดียวกัน','ช่วงที่วางตอนเช้ามืด เพราะรางกำลังหดตัว ต่อไปจะขยายได้อีกมากเมื่ออากาศร้อน','ไม่ต้องเว้นทั้งสองช่วง เพราะรางยาวมาก'],a:2,e:'รางที่วางตอนอากาศเย็นกำลังหดตัวอยู่ เมื่อถึงวันร้อนจะขยายตัวได้อีกมาก จึงต้องเว้นช่องว่างกว้างกว่ารางที่วางตอนร้อนซึ่งขยายตัวไปมากแล้ว'},
+{id:39,c:2,s:'s1-6',d:3,q:'ตอนเช้าเติมน้ำมันลงถังโลหะจนเต็มปริ่มขอบ ตอนบ่ายแดดร้อนจัด พบว่าน้ำมันล้นออกมา ทั้งที่ถังโลหะก็ขยายตัวด้วย ข้อใดอธิบายได้ดีที่สุด',o:['ถังโลหะหดตัวเมื่อโดนแดด','น้ำมันมีมวลเพิ่มขึ้นเมื่อร้อน','ถังโลหะขยายตัวมากกว่าน้ำมัน','น้ำมันซึ่งเป็นของเหลวขยายตัวมากกว่าถังโลหะซึ่งเป็นของแข็ง'],a:3,e:'ทั้งน้ำมันและถังขยายตัว แต่ของเหลวขยายตัวได้มากกว่าของแข็ง ปริมาตรของน้ำมันที่เพิ่มขึ้นจึงมากกว่าความจุที่เพิ่มขึ้นของถัง น้ำมันจึงล้น'},
+{id:40,c:2,s:'s1-6',d:3,type:'multi',q:'ขวดแก้วที่มีฝาเกลียวโลหะปิดแน่นมาก วิธีใดสอดคล้องกับหลักการหดและขยายตัวที่ช่วยให้เปิดฝาง่ายขึ้น (เลือกได้มากกว่า 1 ข้อ)',o:['ราดน้ำร้อนพอประมาณที่ฝาโลหะ','จุ่มเฉพาะส่วนฝาลงในน้ำอุ่น','นำทั้งขวดไปแช่ในช่องแช่แข็ง','ราดน้ำเย็นจัดที่ฝาโลหะ'],a:[0,1],e:'ต้องทำให้ฝาโลหะร้อนเพื่อให้ขยายตัวมากกว่าปากขวดแก้ว ฝาจึงหลวม การทำให้เย็นจะทำให้ฝาโลหะหดตัวมากกว่าแก้ว ฝาจะยิ่งแน่น'},
+/* ---------- หมวด 3 ---------- */
+{id:41,c:3,s:'s2-1',d:1,q:'พลังงานความร้อนถ่ายโอนในทิศทางใด',o:['จากวัตถุที่มีอุณหภูมิสูงไปยังวัตถุที่มีอุณหภูมิต่ำ','จากวัตถุที่มีอุณหภูมิต่ำไปยังวัตถุที่มีอุณหภูมิสูง','จากวัตถุที่มีมวลมากไปยังวัตถุที่มีมวลน้อย','จากวัตถุขนาดใหญ่ไปยังวัตถุขนาดเล็ก'],a:0,e:'ความร้อนถ่ายโอนจากที่มีอุณหภูมิสูงกว่าไปยังที่มีอุณหภูมิต่ำกว่าเสมอ ไม่ขึ้นกับมวลหรือขนาด'},
+{id:42,c:3,s:'s2-2',d:1,q:'การนำความร้อนเกิดขึ้นได้ดีที่สุดในตัวกลางสถานะใด',o:['แก๊ส','ของเหลว','ของแข็ง','สุญญากาศ'],a:2,e:'อนุภาคของแข็งอยู่ชิดกัน จึงส่งต่อพลังงานให้กันได้ดี การนำความร้อนจึงเกิดได้ดีที่สุดในของแข็ง โดยเฉพาะโลหะ'},
+{id:43,c:3,s:'s2-3',d:1,q:'การพาความร้อนเกิดขึ้นได้ในตัวกลางใด',o:['ของแข็งเท่านั้น','ของเหลวและแก๊ส','ของแข็งและของเหลว','สุญญากาศ'],a:1,e:'การพาความร้อนต้องอาศัยตัวกลางที่เคลื่อนที่ได้ ซึ่งได้แก่ของเหลวและแก๊ส ของแข็งเกิดการพาไม่ได้'},
+{id:44,c:3,s:'s2-4',d:1,q:'การถ่ายโอนความร้อนแบบใดไม่ต้องอาศัยตัวกลาง',o:['การนำความร้อน','การพาความร้อน','การนำและการพาความร้อน','การแผ่รังสีความร้อน'],a:3,e:'การแผ่รังสีความร้อนถ่ายโอนในรูปคลื่นแม่เหล็กไฟฟ้า จึงผ่านสุญญากาศได้โดยไม่ต้องมีตัวกลาง'},
+{id:45,c:3,s:'s2-4',d:1,q:'อวกาศระหว่างดวงอาทิตย์กับโลกเกือบไม่มีอากาศ แต่ความร้อนจากดวงอาทิตย์ยังมาถึงโลกได้ เพราะเหตุใด',o:['อากาศในอวกาศพาความร้อนมา','อนุภาคในอวกาศนำความร้อนต่อกันมา','ความร้อนเดินทางด้วยการแผ่รังสี ซึ่งไม่ต้องอาศัยตัวกลาง','ความร้อนเดินทางด้วยการนำและการพาพร้อมกัน'],a:2,e:'การแผ่รังสีถ่ายโอนความร้อนในรูปคลื่นแม่เหล็กไฟฟ้า ผ่านสุญญากาศได้ ส่วนการนำและการพาต้องอาศัยตัวกลาง จึงเกิดในอวกาศไม่ได้'},
+{id:46,c:3,s:'s2-1',d:1,q:'เมื่อวางก้อนโลหะร้อนแช่ในน้ำเย็น การถ่ายโอนความร้อนจะหยุดเมื่อใด',o:['เมื่อโลหะเย็นกว่าน้ำ','เมื่อน้ำเดือด','เมื่อโลหะและน้ำมีอุณหภูมิเท่ากัน','เมื่อโลหะสูญเสียความร้อนจนหมด'],a:2,e:'ความร้อนถ่ายโอนจนทั้งสองมีอุณหภูมิเท่ากัน เรียกว่าสมดุลความร้อน หลังจากนั้นไม่มีการถ่ายโอนสุทธิ'},
+{id:47,c:3,s:'s2-3',d:1,q:'ในการพาความร้อน ของไหลส่วนที่ได้รับความร้อนจะเคลื่อนที่อย่างไร',o:['จมลง เพราะหนักขึ้น','ลอยขึ้น เพราะขยายตัวและความหนาแน่นลดลง','อยู่กับที่ เพราะส่งต่อพลังงานให้อนุภาคข้างเคียง','จมลง เพราะความหนาแน่นลดลง'],a:1,e:'ของไหลที่ร้อนขยายตัว ความหนาแน่นลดลง จึงลอยขึ้น ส่วนของไหลที่เย็นกว่าและหนาแน่นกว่าจะจมลงแทนที่'},
+{id:48,c:3,s:'s2-1',d:1,q:'เมื่อถือแก้วใส่น้ำแข็งแล้วรู้สึกว่ามือเย็น ข้อใดอธิบายได้ถูกต้อง',o:['ความเย็นจากแก้วไหลเข้าสู่มือ','ความร้อนจากแก้วถ่ายโอนเข้าสู่มือ','น้ำแข็งดูดความเย็นจากมือ','ความร้อนจากมือถ่ายโอนไปยังแก้ว มือจึงสูญเสียความร้อน'],a:3,e:'มือมีอุณหภูมิสูงกว่าแก้ว ความร้อนจึงถ่ายโอนจากมือไปยังแก้ว มือสูญเสียความร้อนจึงรู้สึกเย็น ไม่มีสิ่งที่เรียกว่าความเย็นไหล'},
+{id:49,c:3,s:'s2-2',d:2,q:'ข้อใดอธิบายกลไกของการนำความร้อนได้ถูกต้อง',o:['อนุภาคที่ร้อนเคลื่อนที่ไปยังบริเวณที่เย็นพร้อมกับพลังงาน','อนุภาคสั่นและส่งต่อพลังงานให้อนุภาคข้างเคียง โดยอนุภาคไม่ได้เคลื่อนที่ตามไปด้วย','ความร้อนแผ่ออกไปเป็นคลื่นโดยไม่ต้องมีอนุภาค','อนุภาคที่ร้อนลอยขึ้นและอนุภาคที่เย็นจมลง'],a:1,e:'การนำความร้อนเกิดจากอนุภาคที่ได้รับพลังงานสั่นแรงขึ้นและชนส่งต่อพลังงานให้อนุภาคถัดไป โดยอนุภาคยังอยู่ตำแหน่งเดิม'},
+{id:50,c:3,s:'s2-5',d:2,q:'ข้อใดเป็นความแตกต่างที่สำคัญระหว่างการนำความร้อนกับการพาความร้อน',o:['การนำต้องมีตัวกลาง ส่วนการพาไม่ต้องมีตัวกลาง','การนำเกิดในแก๊ส ส่วนการพาเกิดในของแข็ง','การพา ตัวกลางเคลื่อนที่ไปพร้อมความร้อน ส่วนการนำ อนุภาคตัวกลางสั่นอยู่กับที่','การนำเกิดเร็วกว่าการพาเสมอ'],a:2,e:'ทั้งสองแบบต้องอาศัยตัวกลาง แต่การพา ตัวกลางเคลื่อนที่พาความร้อนไป ส่วนการนำ อนุภาคเพียงสั่นและส่งต่อพลังงาน'},
+{id:51,c:3,s:'s2-5',d:2,q:'พิจารณาข้อความต่อไปนี้<span class="st">1) การแผ่รังสีความร้อนเกิดในสุญญากาศได้<br>2) การนำความร้อน ตัวกลางเคลื่อนที่ไปพร้อมกับความร้อน<br>3) การพาความร้อนเกิดได้ในของเหลวและแก๊ส<br>4) การนำความร้อนเกิดได้ดีที่สุดในแก๊ส</span>ข้อความใดถูกต้อง',o:['1 และ 3','1 และ 2','2 และ 4','3 และ 4'],a:0,e:'ข้อ 1 และ 3 ถูก ข้อ 2 ผิดเพราะการนำ อนุภาคไม่เคลื่อนที่ตามความร้อน ข้อ 4 ผิดเพราะการนำเกิดได้ดีที่สุดในของแข็ง'},
+{id:52,c:3,s:'s2-2',d:2,fig:'qrod',q:'ติดหมุดด้วยขี้ผึ้งใต้แท่งโลหะที่ตำแหน่ง A B C D แล้วให้ความร้อนที่ปลายซ้าย หมุดที่ตำแหน่งใดจะหลุดเป็นอันดับแรก และเพราะเหตุใด',o:['D เพราะอยู่ไกลเปลวไฟ ขี้ผึ้งเย็นจึงหลุดง่าย','A เพราะอยู่ใกล้ปลายที่ได้รับความร้อน ความร้อนนำมาถึงก่อน','หลุดพร้อมกันทุกตัว เพราะเป็นโลหะชิ้นเดียวกัน','B เพราะอยู่กลางแท่ง'],a:1,e:'ความร้อนถูกนำผ่านเนื้อโลหะจากปลายร้อนไปยังปลายเย็นทีละช่วง ขี้ผึ้งที่ A ใกล้เปลวไฟที่สุดจึงละลายและหมุดหลุดก่อน ตามด้วย B C D'},
+{id:53,c:3,s:'s2-3',d:2,fig:'qbeaker',q:'หยดสีลงที่ก้นบีกเกอร์ตำแหน่ง A ซึ่งอยู่เหนือเปลวไฟพอดี สีจะเคลื่อนที่ผ่านตำแหน่งต่าง ๆ ตามลำดับใด',o:['A → D → C → B','A → C → D → B','A → B → C → D','สีอยู่ที่ A ไม่เคลื่อนที่'],a:2,e:'น้ำที่ A ร้อน ขยายตัว หนาแน่นน้อยลงจึงลอยขึ้นไปที่ B แล้วเคลื่อนไปด้านที่เย็นกว่าและจมลงที่ C จากนั้นไหลกลับตามก้นผ่าน D เกิดเป็นการพาความร้อน'},
+{id:54,c:3,s:'s2-4',d:2,q:'นั่งผิงกองไฟโดยมีลมเย็นพัดจากด้านหลังผู้นั่งเข้าหากองไฟ แต่ยังรู้สึกร้อนที่ใบหน้า ความร้อนที่ใบหน้ามาจากการถ่ายโอนแบบใดเป็นหลัก',o:['การนำความร้อนผ่านอากาศ','การพาความร้อนของอากาศร้อน','การแผ่รังสีความร้อนจากกองไฟ','การนำความร้อนผ่านพื้นดิน'],a:2,e:'ลมพัดอากาศร้อนออกไปจากผู้นั่ง จึงไม่ใช่การพาเข้าหาหน้า อากาศก็นำความร้อนได้ไม่ดี ความร้อนที่หน้าจึงมาจากการแผ่รังสีของกองไฟ'},
+{id:55,c:3,s:'s2-3',d:2,q:'การนึ่งซาลาเปาในซึ้งที่วางเหนือน้ำเดือด ความร้อนส่งไปถึงซาลาเปาด้วยวิธีใดเป็นหลัก',o:['การนำความร้อนผ่านน้ำ','การพาความร้อนของไอน้ำร้อนที่ลอยขึ้นมา','การแผ่รังสีจากเปลวไฟโดยตรง','การนำความร้อนผ่านอากาศ'],a:1,e:'ไอน้ำร้อนลอยขึ้นและเคลื่อนที่ผ่านซาลาเปา พาพลังงานความร้อนไปด้วย จึงเป็นการพาความร้อน'},
+{id:56,c:3,s:'s2-11',d:2,q:'ขณะต้มแกงในหม้อโลหะบนเตา ข้อใดจับคู่ “บริเวณ” กับ “รูปแบบการถ่ายโอนความร้อน” ได้ถูกต้อง',o:['หูหม้อโลหะร้อนขึ้น — การพาความร้อน','น้ำแกงหมุนเวียนจนร้อนทั่วหม้อ — การพาความร้อน','ความร้อนผ่านเนื้อก้นหม้อ — การแผ่รังสีความร้อน','ไอร้อนลอยขึ้นเหนือหม้อ — การนำความร้อน'],a:1,e:'น้ำแกงที่ร้อนลอยขึ้นและส่วนที่เย็นจมลง เกิดการหมุนเวียน = การพา ส่วนหูหม้อและก้นหม้อเป็นการนำ และไอร้อนลอยขึ้นเป็นการพา'},
+{id:57,c:3,s:'s2-3',d:2,q:'ข้อใดเป็นตัวอย่างของการพาความร้อน “ทั้งหมด”',o:['ช้อนในแกงร้อนถึงด้าม และควันลอยขึ้นจากกองไฟ','ควันลอยขึ้นเหนือกองไฟ และน้ำหมุนเวียนในหม้อต้ม','แดดส่องทำให้ผิวร้อน และน้ำหมุนเวียนในหม้อต้ม','เตารีดทำให้ผ้าร้อน และลมทะเล'],a:1,e:'ควันและอากาศร้อนลอยขึ้น และน้ำหมุนเวียนในหม้อ เป็นการพาความร้อนทั้งคู่ ส่วนช้อนร้อนและเตารีดเป็นการนำ แดดเป็นการแผ่รังสี'},
+{id:58,c:3,s:'s2-2',d:2,q:'เหตุใดแก๊สจึงนำความร้อนได้ไม่ดี',o:['อนุภาคของแก๊สอยู่ห่างกันมาก การชนและส่งต่อพลังงานจึงเกิดได้น้อย','แก๊สไม่มีอนุภาค','อนุภาคของแก๊สไม่เคลื่อนที่','แก๊สมีอุณหภูมิต่ำเสมอ'],a:0,e:'การนำความร้อนต้องอาศัยอนุภาคส่งต่อพลังงานให้กัน อนุภาคแก๊สอยู่ห่างกันมากจึงส่งต่อพลังงานได้น้อย อากาศนิ่งจึงเป็นฉนวนที่ดี'},
+{id:59,c:3,s:'s2-1',d:2,q:'เทน้ำร้อน 80 °C ใส่แก้วโลหะ แล้ววางแก้วในอ่างน้ำ 25 °C ข้อใดอธิบายการถ่ายโอนความร้อนได้ถูกต้อง',o:['ความร้อนจากน้ำในอ่างถ่ายโอนเข้าสู่น้ำร้อน','ความเย็นจากน้ำในอ่างถ่ายโอนผ่านแก้วเข้าสู่น้ำร้อน','ความร้อนถ่ายโอนจากน้ำร้อนผ่านแก้วไปยังน้ำในอ่าง จนอุณหภูมิเท่ากัน','ไม่มีการถ่ายโอนความร้อน เพราะมีแก้วกั้น'],a:2,e:'ความร้อนถ่ายโอนจากน้ำร้อนไปยังแก้วโลหะด้วยการนำ แล้วไปยังน้ำในอ่าง จนทุกส่วนมีอุณหภูมิเท่ากัน'},
+{id:60,c:3,s:'s2-11',d:2,q:'เปิดหลอดไฟไส้ที่ร้อนจัด เมื่อยื่นมือไว้ “ข้าง” หลอดโดยไม่แตะ รู้สึกร้อน แต่เมื่อยื่นมือไว้ “เหนือ” หลอดรู้สึกร้อนกว่า ข้อใดอธิบายได้ดีที่สุด',o:['ข้างหลอดได้รับการนำความร้อน เหนือหลอดได้รับการแผ่รังสี','ข้างหลอดได้รับการแผ่รังสีเป็นหลัก เหนือหลอดได้รับทั้งการแผ่รังสีและการพาของอากาศร้อนที่ลอยขึ้น','ทั้งสองตำแหน่งได้รับการนำความร้อนผ่านอากาศ','ข้างหลอดได้รับการพา เหนือหลอดได้รับการนำ'],a:1,e:'ด้านข้างได้รับรังสีความร้อนจากหลอด ส่วนด้านบนได้รับทั้งรังสีและอากาศร้อนที่ลอยขึ้นมาจากการพา จึงร้อนกว่า'},
+{id:61,c:3,s:'s2-1',d:3,q:'ก้อนโลหะ A อุณหภูมิ 90 °C วางสัมผัสก้อนโลหะ B อุณหภูมิ 30 °C ในกล่องฉนวนปิดสนิท ข้อใดถูกต้องเมื่อเวลาผ่านไปนาน',o:['ทั้งสองก้อนจะมีอุณหภูมิ 90 °C','B ถ่ายโอนความเย็นให้ A จน A มีอุณหภูมิ 30 °C','ความร้อนถ่ายโอนจาก A ไป B จนทั้งสองมีอุณหภูมิเท่ากันที่ค่าระหว่าง 30–90 °C','ความร้อนถ่ายโอนไปมาระหว่าง A และ B ตลอดเวลาโดยอุณหภูมิไม่เปลี่ยน'],a:2,e:'ความร้อนถ่ายโอนจาก A (ร้อนกว่า) ไป B (เย็นกว่า) A เย็นลง B ร้อนขึ้น จนเท่ากันที่อุณหภูมิระหว่าง 30–90 °C เรียกว่าสมดุลความร้อน'},
+{id:62,c:3,s:'s2-3',d:3,q:'เหตุใดการพาความร้อนจึงเกิดขึ้นในของแข็งไม่ได้',o:['ของแข็งไม่มีอนุภาค','ของแข็งมีอุณหภูมิต่ำเกินไป','ของแข็งไม่สามารถรับความร้อนได้','อนุภาคของแข็งยึดกันแน่น เคลื่อนที่ออกจากตำแหน่งเดิมไปพร้อมความร้อนไม่ได้'],a:3,e:'การพาความร้อนต้องให้ตัวกลางส่วนที่ร้อนเคลื่อนที่ไปทั้งก้อน อนุภาคของแข็งทำได้เพียงสั่นอยู่กับที่ จึงถ่ายโอนความร้อนได้ด้วยการนำเท่านั้น'},
+{id:63,c:3,s:'s2-4',d:3,q:'นักบินอวกาศที่ออกไปนอกยานในอวกาศรู้สึกว่าชุดด้านที่หันเข้าหาดวงอาทิตย์ร้อนกว่าอีกด้านมาก ข้อใดอธิบายได้ถูกต้อง',o:['ชุดได้รับความร้อนด้วยการแผ่รังสี ซึ่งไม่ต้องอาศัยตัวกลาง ส่วนการนำและการพาเกิดในอวกาศไม่ได้','ชุดได้รับความร้อนจากอากาศร้อนในอวกาศที่พามา','ชุดได้รับความร้อนด้วยการนำผ่านอวกาศ','ด้านที่ไม่หันเข้าดวงอาทิตย์ได้รับความเย็นจากอวกาศ'],a:0,e:'อวกาศเกือบเป็นสุญญากาศ ไม่มีตัวกลางให้นำหรือพา ความร้อนจากดวงอาทิตย์จึงมาถึงด้วยการแผ่รังสี ด้านที่หันเข้าหาจึงได้รับรังสีมากกว่า'},
+{id:64,c:3,s:'s2-3',d:3,q:'ถ้าให้ความร้อนกับน้ำในหลอดทดลองที่ “ผิวน้ำด้านบน” แทนการให้ที่ก้นหลอด ผลจะเป็นอย่างไร',o:['น้ำทั้งหลอดร้อนเร็วกว่าเดิม เพราะน้ำร้อนจมลงด้านล่าง','น้ำด้านล่างร้อนช้ามาก เพราะน้ำร้อนลอยค้างอยู่ด้านบน จึงไม่เกิดการหมุนเวียนลงไปด้านล่าง','น้ำทั้งหลอดร้อนเท่ากันพร้อมกัน','น้ำด้านล่างเดือดก่อน'],a:1,e:'น้ำที่ร้อนหนาแน่นน้อยจึงลอยอยู่ด้านบนอยู่แล้ว ไม่จมลงไปหมุนเวียน การพาความร้อนลงด้านล่างจึงเกิดได้น้อย น้ำด้านล่างร้อนช้า จึงควรให้ความร้อนที่ก้นภาชนะ'},
+{id:65,c:3,s:'s2-5',d:3,q:'นักเรียนเขียนลักษณะการถ่ายโอนความร้อน 3 แบบ ดังนี้<span class="st">แบบ X: อนุภาคตัวกลางสั่นอยู่กับที่และส่งต่อพลังงาน<br>แบบ Y: ตัวกลางเคลื่อนที่ไปพร้อมกับพลังงานความร้อน<br>แบบ Z: ถ่ายโอนได้แม้ไม่มีตัวกลาง</span>X, Y และ Z คือข้อใดตามลำดับ',o:['การพา การนำ การแผ่รังสี','การนำ การแผ่รังสี การพา','การแผ่รังสี การพา การนำ','การนำ การพา การแผ่รังสี'],a:3,e:'อนุภาคสั่นอยู่กับที่ = การนำ ตัวกลางเคลื่อนที่ไปด้วย = การพา ไม่ต้องมีตัวกลาง = การแผ่รังสี'},
+/* ---------- หมวด 4 ---------- */
+{id:66,c:4,s:'s2-6',d:1,q:'นักเรียนจัดกลุ่มวัสดุตามสมบัติการนำความร้อน ข้อใดจัดกลุ่ม “ผิด”',o:['ตัวนำความร้อน: เงิน ทองแดง','ฉนวนความร้อน: ไม้ ยาง','ตัวนำความร้อน: แก้ว สแตนเลส','ฉนวนความร้อน: โฟม ผ้า'],a:2,e:'แก้วนำความร้อนได้ไม่ดี จึงไม่ควรจัดเป็นตัวนำความร้อนร่วมกับโลหะ ส่วนเงิน ทองแดง และสแตนเลสเป็นโลหะซึ่งเป็นตัวนำ ไม้ ยาง โฟม และผ้าเป็นฉนวน'},
+{id:67,c:4,s:'s2-6',d:1,q:'ข้อใดเป็น “ฉนวนความร้อน” ทั้งหมด',o:['ไม้ พลาสติก โฟม','ทองแดง เงิน ไม้','อะลูมิเนียม พลาสติก ผ้า','สแตนเลส โฟม ยาง'],a:0,e:'ไม้ พลาสติก และโฟม ความร้อนผ่านได้ยากและช้า จึงเป็นฉนวนความร้อน'},
+{id:68,c:4,s:'s2-9',d:1,q:'แม่ต้องการซื้อกระทะใบใหม่ที่อาหารสุกเร็วและจับได้ไม่ร้อนมือ ควรเลือกแบบใด',o:['ตัวกระทะอะลูมิเนียม ด้ามจับไม้','ตัวกระทะไม้ ด้ามจับอะลูมิเนียม','ตัวกระทะและด้ามจับเป็นเหล็กทั้งหมด','ตัวกระทะและด้ามจับเป็นพลาสติกทั้งหมด'],a:0,e:'ตัวกระทะควรเป็นตัวนำความร้อน (อะลูมิเนียม) ให้อาหารสุกเร็ว ส่วนด้ามจับควรเป็นฉนวน (ไม้) ไม่ให้ร้อนมือ'},
+{id:69,c:4,s:'s2-6',d:2,q:'ในห้องเดียวกัน พื้นกระเบื้องและพรมมีอุณหภูมิเท่ากัน แต่เมื่อเหยียบเท้าเปล่า รู้สึกว่ากระเบื้องเย็นกว่า เพราะเหตุใด',o:['กระเบื้องมีอุณหภูมิต่ำกว่าพรมเสมอ','พรมผลิตความร้อนได้','กระเบื้องปล่อยความเย็นออกมามากกว่า','กระเบื้องนำความร้อนจากเท้าออกไปได้เร็วกว่าพรมซึ่งเป็นฉนวน'],a:3,e:'อุณหภูมิเท่ากัน แต่กระเบื้องนำความร้อนได้ดีกว่า จึงดึงความร้อนจากเท้าออกไปเร็ว เท้าจึงรู้สึกเย็นกว่า'},
+{id:70,c:4,s:'s2-9',d:2,q:'เหตุใดก้นหม้อจึงนิยมทำจากอะลูมิเนียมหรือทองแดง',o:['เป็นตัวนำความร้อนที่ดี ความร้อนผ่านถึงอาหารได้เร็วและทั่วถึง','เป็นฉนวนความร้อน ช่วยเก็บความร้อน','ไม่ขยายตัวเมื่อได้รับความร้อน','สะท้อนความร้อนกลับไปที่เตา'],a:0,e:'อะลูมิเนียมและทองแดงเป็นตัวนำความร้อนที่ดี ความร้อนจากเตาจึงผ่านไปถึงอาหารได้เร็ว ประหยัดเวลาและเชื้อเพลิง'},
+{id:71,c:4,s:'s2-9',d:2,q:'น้ำแข็งในกล่องโฟมละลายช้ากว่าน้ำแข็งที่วางในถาดโลหะ เพราะเหตุใด',o:['โฟมผลิตความเย็นได้','โฟมเป็นฉนวนที่มีอากาศแทรกอยู่มาก ลดความร้อนจากภายนอกที่จะเข้าถึงน้ำแข็ง','โฟมนำความร้อนได้ดีกว่าโลหะ','โลหะทำให้น้ำแข็งหดตัว'],a:1,e:'โฟมมีอากาศแทรกอยู่มากและเป็นฉนวน ความร้อนจากภายนอกผ่านเข้าไปได้ช้า น้ำแข็งจึงได้รับความร้อนช้าและละลายช้า ส่วนโลหะนำความร้อนเข้ามาได้เร็ว'},
+{id:72,c:4,s:'s2-6',d:2,q:'แช่ช้อนโลหะ ช้อนไม้ และช้อนพลาสติกที่ยาวเท่ากันลงในน้ำร้อนพร้อมกัน ปลายด้ามช้อนใดจะร้อนเร็วที่สุด',o:['ช้อนไม้','ช้อนพลาสติก','ช้อนโลหะ','ร้อนพร้อมกันทั้งสามคัน'],a:2,e:'โลหะเป็นตัวนำความร้อนที่ดี ความร้อนจึงถูกนำไปถึงปลายด้ามได้เร็วที่สุด ส่วนไม้และพลาสติกเป็นฉนวน'},
+{id:73,c:4,s:'s2-6',d:2,q:'การสวมเสื้อกันหนาวช่วยให้ร่างกายอบอุ่นในวันที่อากาศหนาว เพราะเหตุใด',o:['เสื้อกันหนาวผลิตความร้อนให้ร่างกาย','เสื้อกันหนาวเป็นตัวนำความร้อนจากอากาศเข้าสู่ร่างกาย','เสื้อกันหนาวทำให้อากาศรอบตัวร้อนขึ้น','เสื้อกันหนาวเป็นฉนวน ลดการสูญเสียความร้อนจากร่างกายออกสู่อากาศ'],a:3,e:'เสื้อกันหนาวไม่ได้ผลิตความร้อน แต่เป็นฉนวนที่กักอากาศไว้ ลดการถ่ายโอนความร้อนจากร่างกายออกไปสู่อากาศเย็นภายนอก'},
+{id:74,c:4,s:'s2-6',d:3,q:'เพื่อนคนหนึ่งกล่าวว่า “ถ้าห่อน้ำแข็งด้วยผ้าห่ม น้ำแข็งจะละลายเร็วขึ้น เพราะผ้าห่มให้ความอบอุ่น” ข้อความนี้เป็นอย่างไร',o:['ถูกต้อง เพราะผ้าห่มผลิตความร้อน','ไม่ถูกต้อง เพราะผ้าห่มเป็นฉนวน ลดความร้อนจากภายนอกเข้าสู่น้ำแข็ง น้ำแข็งจึงละลายช้าลง','ถูกต้อง เพราะผ้าห่มเป็นตัวนำความร้อน','ไม่ถูกต้อง เพราะผ้าห่มทำให้น้ำแข็งเย็นลงกว่าเดิม'],a:1,e:'ผ้าห่มไม่ได้ผลิตความร้อน แต่เป็นฉนวนที่ลดการถ่ายโอนความร้อน ความร้อนจากอากาศรอบ ๆ จึงเข้าถึงน้ำแข็งได้ช้าลง น้ำแข็งละลายช้าลง'},
+{id:75,c:4,s:'s2-9',d:3,q:'ร้านกาแฟต้องการเลือกแก้วสำหรับกาแฟร้อนที่ลูกค้าถือได้ไม่ร้อนมือ และกาแฟเย็นช้า ควรเลือกแบบใด',o:['แก้วอะลูมิเนียมชั้นเดียวผนังบาง','แก้วโลหะสีดำชั้นเดียว','แก้วกระดาษชั้นเดียวบางมาก','แก้วสองชั้นที่มีอากาศคั่นกลาง'],a:3,e:'อากาศที่ถูกกักไว้ระหว่างผนังสองชั้นเป็นฉนวน ลดการนำความร้อนจากกาแฟสู่มือและสู่ภายนอก ทั้งถือได้และกาแฟเย็นช้า ส่วนโลหะเป็นตัวนำ'},
+/* ---------- หมวด 5 ---------- */
+{id:76,c:5,s:'s2-3',d:1,q:'เครื่องปรับอากาศนิยมติดตั้งไว้ในตำแหน่งที่สูงของห้อง เพราะเหตุใด',o:['อากาศเย็นหนาแน่นมากจะจมลง ทำให้อากาศหมุนเวียนเย็นทั่วห้อง','อากาศเย็นลอยขึ้นด้านบนเสมอ','เพื่อไม่ให้เด็กเล่นเครื่อง','เพื่อให้เครื่องรับแสงแดด'],a:0,e:'อากาศเย็นจากเครื่องหนาแน่นกว่าจึงจมลง อากาศอุ่นลอยขึ้นไปที่เครื่อง เกิดการหมุนเวียนด้วยการพาความร้อน ห้องจึงเย็นทั่วถึง'},
+{id:77,c:5,s:'s2-8',d:1,q:'ลมทะเลเกิดขึ้นในช่วงเวลาใด และพัดไปในทิศทางใด',o:['กลางคืน พัดจากฝั่งออกสู่ทะเล','กลางวัน พัดจากฝั่งออกสู่ทะเล','กลางวัน พัดจากทะเลเข้าหาฝั่ง','กลางคืน พัดจากทะเลเข้าหาฝั่ง'],a:2,e:'กลางวันพื้นดินร้อนเร็วกว่าน้ำทะเล อากาศเหนือพื้นดินลอยขึ้น อากาศเย็นจากทะเลเคลื่อนเข้าแทนที่ จึงเกิดลมทะเลพัดจากทะเลเข้าหาฝั่ง'},
+{id:78,c:5,s:'s2-4',d:1,q:'ชาวบ้านนำพริกมาตากบนลานกลางแดดจนแห้ง พริกได้รับความร้อนด้วยวิธีใดเป็นหลัก',o:['การแผ่รังสีความร้อนจากดวงอาทิตย์','การนำความร้อนจากอากาศ','การพาความร้อนของน้ำ','การนำความร้อนจากพริกเม็ดอื่น'],a:0,e:'ความร้อนจากดวงอาทิตย์มาถึงพริกด้วยการแผ่รังสี เช่นเดียวกับการตากผ้าและการตากปลาให้แห้ง'},
+{id:79,c:5,s:'s2-7',d:1,q:'ในวันที่แดดจัด การสวมเสื้อสีขาวรู้สึกร้อนน้อยกว่าสวมเสื้อสีดำ เพราะเหตุใด',o:['สีขาวเป็นฉนวนความร้อน','สีดำสะท้อนรังสีได้ดีกว่า','สีขาวนำความร้อนออกจากร่างกายได้ดี','สีขาวสะท้อนรังสีได้ดี ส่วนสีดำดูดกลืนรังสีได้ดี'],a:3,e:'สีดำดูดกลืนรังสีจากดวงอาทิตย์ได้ดีจึงร้อนเร็ว ส่วนสีขาวสะท้อนรังสีออกไป จึงรู้สึกร้อนน้อยกว่า'},
+{id:80,c:5,s:'s2-8',d:2,fig:'qwind',q:'จากภาพ ลูกศรแสดงการเคลื่อนที่ของอากาศบริเวณชายฝั่ง ลมที่พัดใกล้ผิวโลกคือลมชนิดใด และเกิดจากสาเหตุใด',o:['ลมทะเล เพราะพื้นดินร้อนกว่าน้ำทะเล อากาศเหนือพื้นดินลอยตัวขึ้น','ลมบก เพราะพื้นดินเย็นกว่าน้ำทะเล','ลมทะเล เพราะน้ำทะเลร้อนกว่าพื้นดิน','ลมบก เพราะอากาศเหนือทะเลลอยตัวขึ้น'],a:0,e:'ภาพเป็นกลางวัน อากาศลอยขึ้นเหนือพื้นดินและลมใกล้ผิวโลกพัดจากทะเลเข้าหาฝั่ง จึงเป็นลมทะเล เกิดเพราะพื้นดินร้อนเร็วกว่าน้ำทะเล'},
+{id:81,c:5,s:'s2-8',d:2,q:'ชาวประมงที่ใช้เรือใบมักแล่นเรือออกจากฝั่งในช่วงเวลาใด เพราะเหตุใด',o:['ช่วงบ่าย เพราะมีลมทะเลพัดออกสู่ทะเล','ช่วงกลางคืนถึงเช้ามืด เพราะมีลมบกพัดจากฝั่งออกสู่ทะเล','ช่วงเที่ยง เพราะทะเลร้อนกว่าพื้นดิน','ช่วงกลางคืน เพราะมีลมทะเลพัดเข้าหาฝั่ง'],a:1,e:'กลางคืนพื้นดินเย็นเร็วกว่าน้ำทะเล อากาศเหนือทะเลที่อุ่นกว่าลอยขึ้น อากาศจากฝั่งเคลื่อนออกไปแทนที่ เกิดลมบก ช่วยพาเรือออกจากฝั่ง'},
+{id:82,c:5,s:'s2-9',d:2,q:'กระติกน้ำร้อนมีผนังสองชั้นและทำให้ช่องว่างระหว่างผนังเป็นสุญญากาศ ส่วนที่เป็นสุญญากาศช่วยลดการถ่ายโอนความร้อนแบบใด',o:['การแผ่รังสีเท่านั้น','การนำเท่านั้น','การนำและการพา','การพาและการแผ่รังสี'],a:2,e:'สุญญากาศไม่มีตัวกลาง จึงตัดการนำและการพาความร้อน แต่รังสียังผ่านสุญญากาศได้ จึงต้องเคลือบผิวมันวาวช่วยลดการแผ่รังสีอีกชั้น'},
+{id:83,c:5,s:'s2-9',d:2,q:'ผิวด้านในของกระติกน้ำร้อนเคลือบให้เป็นผิวมันวาวคล้ายกระจกเงา เพื่อช่วยลดการถ่ายโอนความร้อนแบบใด',o:['การแผ่รังสี','การนำ','การพา','การนำและการพา'],a:0,e:'ผิวมันวาวสะท้อนรังสีความร้อนกลับเข้าไปด้านใน จึงลดการสูญเสียความร้อนด้วยการแผ่รังสี'},
+{id:84,c:5,s:'s2-9',d:2,q:'ย่างไก่บนตะแกรงเหนือเตาถ่านที่ลุกแดง ไก่ด้านที่หันลงหาถ่านได้รับความร้อนด้วยวิธีใดเป็นหลัก',o:['การนำความร้อนผ่านอากาศเท่านั้น','การแผ่รังสีจากถ่านเป็นหลัก ร่วมกับการพาของอากาศร้อนที่ลอยขึ้น','การพาความร้อนของน้ำ','การนำความร้อนผ่านตะแกรงเท่านั้น'],a:1,e:'ถ่านที่ลุกแดงแผ่รังสีความร้อนถึงไก่โดยตรง และอากาศร้อนก็ลอยขึ้นพาความร้อนมาด้วย ส่วนตะแกรงนำความร้อนได้เฉพาะจุดที่สัมผัส'},
+{id:85,c:5,s:'s2-9',d:2,q:'ทอดไข่ดาวในกระทะเหล็กบนเตาไฟฟ้า ความร้อนที่ผ่านเนื้อกระทะไปทำให้ไข่สุก เป็นการถ่ายโอนความร้อนแบบใด',o:['การแผ่รังสี','การพา','การนำ','ไม่มีการถ่ายโอนความร้อน'],a:2,e:'ความร้อนผ่านเนื้อโลหะของกระทะซึ่งเป็นของแข็ง โดยอนุภาคส่งต่อพลังงานกัน จึงเป็นการนำความร้อน'},
+{id:86,c:5,s:'s2-10',d:2,q:'บ้านที่มีช่องระบายอากาศบริเวณใต้หลังคาหรือเหนือหน้าต่าง ช่วยให้บ้านเย็นลงด้วยหลักการใด',o:['การแผ่รังสีความร้อนออกทางช่อง','การนำความร้อนผ่านผนัง','อากาศเย็นลอยขึ้นออกทางช่องด้านบน','อากาศร้อนลอยขึ้นและระบายออกทางช่องด้านบน (การพาความร้อน)'],a:3,e:'อากาศร้อนในบ้านหนาแน่นน้อยจึงลอยขึ้นสู่ด้านบน ช่องระบายอากาศด้านบนช่วยให้อากาศร้อนออกไป อากาศเย็นกว่าเข้ามาแทนที่'},
+{id:87,c:5,s:'s2-3',d:2,q:'ในประเทศที่อากาศหนาว เครื่องทำความร้อนภายในห้องควรวางไว้ที่ใดจึงทำให้ห้องอุ่นทั่วถึงที่สุด',o:['ใกล้เพดาน เพราะความร้อนจะจมลง','ด้านล่างของห้อง เพราะอากาศร้อนลอยขึ้นและอากาศเย็นจมลงมาแทนที่ เกิดการหมุนเวียน','นอกหน้าต่าง','ตำแหน่งใดก็ได้ ผลเหมือนกัน'],a:1,e:'อากาศที่ได้รับความร้อนจากเครื่องที่วางด้านล่างจะลอยขึ้น อากาศเย็นด้านบนจมลงมารับความร้อน เกิดการพาความร้อนหมุนเวียนทั่วห้อง'},
+{id:88,c:5,s:'s2-9',d:3,q:'พิจารณาข้อความเกี่ยวกับกระติกน้ำร้อน<span class="st">1) สุญญากาศระหว่างผนังลดการนำและการพาความร้อน<br>2) ผิวมันวาวลดการแผ่รังสีความร้อน<br>3) ฝาจุกที่เป็นฉนวนช่วยลดการพาความร้อนของไอร้อนออกทางปาก<br>4) สุญญากาศช่วยป้องกันการแผ่รังสีความร้อนได้ทั้งหมด</span>ข้อความใดถูกต้อง',o:['1 และ 4','2 และ 4','1, 2 และ 3','1, 3 และ 4'],a:2,e:'ข้อ 1, 2, 3 ถูก ข้อ 4 ผิดเพราะรังสีความร้อนผ่านสุญญากาศได้ จึงต้องใช้ผิวมันวาวช่วยสะท้อน'},
+{id:89,c:5,s:'s2-10',d:3,type:'multi',q:'โรงเรียนจะสร้างศาลาที่นั่งรอผู้ปกครองกลางแจ้งให้นั่งได้สบายในตอนบ่าย วิธีใดช่วยลดความร้อนได้ตามหลักการถ่ายโอนความร้อน (เลือกได้มากกว่า 1 ข้อ)',o:['ใช้หลังคาสีอ่อนหรือติดแผ่นสะท้อนความร้อนใต้หลังคา','ทำหลังคาสูงโปร่ง มีช่องให้อากาศร้อนระบายออกด้านบน','ปลูกไม้ยืนต้นทางทิศที่แดดส่อง','ใช้ม้านั่งไม้แทนม้านั่งเหล็ก','ใช้หลังคาแผ่นโลหะสีเข้มและทำหลังคาเตี้ย','ล้อมศาลาด้วยผนังกระจกใสปิดทึบ'],a:[0,1,2,3],e:'สีอ่อน/แผ่นสะท้อนลดการดูดกลืนรังสี หลังคาสูงมีช่องระบายให้อากาศร้อนออกโดยการพา ต้นไม้บังรังสี ม้านั่งไม้เป็นฉนวนจึงไม่ร้อนก้นเหมือนเหล็กที่นำความร้อน ส่วนหลังคาโลหะสีเข้มดูดกลืนรังสีมาก และผนังกระจกปิดทึบให้รังสีผ่านเข้ามาแต่อากาศร้อนระบายออกไม่ได้'},
+{id:90,c:5,s:'s2-8',d:3,q:'เหตุการณ์ต่อไปนี้เกี่ยวกับการเกิดลมทะเล<span class="st">1) อากาศเหนือแผ่นดินร้อน ขยายตัว และลอยตัวขึ้น<br>2) พื้นดินร้อนเร็วกว่าน้ำทะเลเมื่อได้รับแสงอาทิตย์<br>3) อากาศที่เย็นกว่าเหนือทะเลเคลื่อนเข้ามาแทนที่</span>ข้อใดเรียงลำดับได้ถูกต้อง',o:['1 → 2 → 3','3 → 1 → 2','2 → 3 → 1','2 → 1 → 3'],a:3,e:'เริ่มจากพื้นดินร้อนเร็วกว่าน้ำทะเล (2) อากาศเหนือแผ่นดินจึงร้อนและลอยขึ้น (1) แล้วอากาศเย็นจากทะเลเคลื่อนเข้ามาแทนที่ เกิดลมทะเล (3)'},
+/* ---------- หมวด 6 (หลายช่อง นับ 1 ข้อ ถูกเมื่อถูกครบทุกช่อง) ---------- */
+{id:91,c:6,s:'s1-2',d:1,type:'fill',q:'เลือกคำให้ถูกต้องเพื่อเติมข้อความให้สมบูรณ์',b:[
+ {t:'เมื่อสสารได้รับความร้อน อนุภาคจะเคลื่อนที่ ____',o:['เร็วขึ้น','ช้าลง','เท่าเดิม'],a:0},
+ {t:'อนุภาคจะอยู่ ____',o:['ชิดกันมากขึ้น','ห่างกันมากขึ้น','ห่างเท่าเดิม'],a:1},
+ {t:'ทำให้ปริมาตรของสสาร ____',o:['ลดลง','เท่าเดิม','เพิ่มขึ้น'],a:2},
+ {t:'เราเรียกการเปลี่ยนแปลงนี้ว่า ____',o:['การหดตัว','การขยายตัว','การเปลี่ยนสถานะ'],a:1}],e:'ได้รับความร้อน → อนุภาคเคลื่อนที่เร็วขึ้น → อยู่ห่างกันมากขึ้น → ปริมาตรเพิ่มขึ้น = การขยายตัวของสสาร'},
+{id:92,c:6,s:'s2-5',d:1,type:'fill',q:'จำแนกสถานการณ์ต่อไปนี้ว่าเป็นการถ่ายโอนความร้อนแบบใด',b:[
+ {t:'ด้ามทัพพีโลหะที่แช่อยู่ในหม้อแกงร้อนขึ้น',o:['การนำความร้อน','การพาความร้อน','การแผ่รังสีความร้อน'],a:0},
+ {t:'ควันและอากาศร้อนลอยขึ้นเหนือเตาถ่าน',o:['การนำความร้อน','การพาความร้อน','การแผ่รังสีความร้อน'],a:1},
+ {t:'ผิวหนังร้อนเมื่อยืนกลางแดดตอนเที่ยง',o:['การนำความร้อน','การพาความร้อน','การแผ่รังสีความร้อน'],a:2},
+ {t:'จับราวบันไดเหล็กตอนเช้าแล้วรู้สึกเย็นมือ',o:['การนำความร้อน','การพาความร้อน','การแผ่รังสีความร้อน'],a:0}],e:'ความร้อนผ่านเนื้อโลหะ = การนำ (ทั้งทัพพีและราวบันไดที่นำความร้อนออกจากมือ) · อากาศร้อนลอยขึ้น = การพา · ความร้อนจากดวงอาทิตย์ = การแผ่รังสี'},
+{id:93,c:6,s:'s2-6',d:1,type:'fill',q:'เลือกคำศัพท์ทางวิทยาศาสตร์ให้ถูกต้อง',b:[
+ {t:'วัสดุที่ความร้อนผ่านได้ดีและรวดเร็ว เรียกว่า ____',o:['ตัวนำความร้อน','ฉนวนความร้อน','สมดุลความร้อน'],a:0},
+ {t:'วัสดุที่ความร้อนผ่านได้ยาก เรียกว่า ____',o:['ตัวนำความร้อน','ฉนวนความร้อน','สมดุลความร้อน'],a:1},
+ {t:'สภาพที่วัตถุสองชิ้นมีอุณหภูมิเท่ากันและไม่มีการถ่ายโอนความร้อนสุทธิ เรียกว่า ____',o:['ตัวนำความร้อน','ฉนวนความร้อน','สมดุลความร้อน'],a:2}],e:'ตัวนำความร้อน = ความร้อนผ่านได้ดี · ฉนวนความร้อน = ความร้อนผ่านได้ยาก · สมดุลความร้อน = อุณหภูมิเท่ากัน หยุดการถ่ายโอนสุทธิ'},
+{id:94,c:6,s:'s1-3',d:2,type:'fill',q:'เติมผลการเปลี่ยนแปลงเมื่อแท่งอะลูมิเนียมได้รับความร้อนและขยายตัว (ไม่มีการสูญเสียเนื้อสาร)',b:[
+ {t:'มวลของแท่งอะลูมิเนียม',o:['เพิ่มขึ้น','ลดลง','คงที่'],a:2},
+ {t:'ความหนาแน่น',o:['เพิ่มขึ้น','ลดลง','คงที่'],a:1},
+ {t:'จำนวนอนุภาค',o:['เพิ่มขึ้น','ลดลง','คงที่'],a:2},
+ {t:'ขนาดของอนุภาคแต่ละอนุภาค',o:['เพิ่มขึ้น','ลดลง','คงที่'],a:2},
+ {t:'ปริมาตร',o:['เพิ่มขึ้น','ลดลง','คงที่'],a:0}],e:'ขยายตัว: ปริมาตรเพิ่มขึ้น มวลคงที่ จำนวนและขนาดอนุภาคคงที่ ความหนาแน่นจึงลดลง'},
+{id:95,c:6,s:'s2-6',d:2,type:'fill',q:'จำแนกวัสดุต่อไปนี้ว่าเป็นตัวนำความร้อนหรือฉนวนความร้อน',b:[
+ {t:'อะลูมิเนียม',o:['ตัวนำความร้อน','ฉนวนความร้อน'],a:0},
+ {t:'ไม้',o:['ตัวนำความร้อน','ฉนวนความร้อน'],a:1},
+ {t:'เงิน (โลหะ)',o:['ตัวนำความร้อน','ฉนวนความร้อน'],a:0},
+ {t:'ผ้าฝ้ายหนา',o:['ตัวนำความร้อน','ฉนวนความร้อน'],a:1},
+ {t:'โฟม',o:['ตัวนำความร้อน','ฉนวนความร้อน'],a:1}],e:'โลหะ (อะลูมิเนียม เงิน) เป็นตัวนำความร้อน ส่วนไม้ ผ้า และโฟมเป็นฉนวนความร้อน'},
+{id:96,c:6,s:'s2-9',d:2,type:'fill',q:'ระบุรูปแบบการถ่ายโอนความร้อนในการประกอบอาหารแต่ละสถานการณ์',b:[
+ {t:'น้ำซุปในหม้อหมุนเวียนจนร้อนทั่วทั้งหม้อ',o:['การนำความร้อน','การพาความร้อน','การแผ่รังสีความร้อน'],a:1},
+ {t:'ถ่านที่ลุกแดงทำให้หมูปิ้งที่อยู่เหนือขึ้นไปสุก',o:['การนำความร้อน','การพาความร้อน','การแผ่รังสีความร้อน'],a:2},
+ {t:'ความร้อนผ่านเนื้อโลหะของกระทะไปถึงผักที่ผัด',o:['การนำความร้อน','การพาความร้อน','การแผ่รังสีความร้อน'],a:0},
+ {t:'อากาศร้อนหมุนเวียนในเตาอบลมร้อนทำให้ขนมสุก',o:['การนำความร้อน','การพาความร้อน','การแผ่รังสีความร้อน'],a:1}],e:'ของไหลหมุนเวียน (น้ำซุป อากาศในเตาอบ) = การพา · ถ่านลุกแดงส่งความร้อนถึงอาหาร = การแผ่รังสี · ผ่านเนื้อโลหะ = การนำ'},
+{id:97,c:6,s:'s2-8',d:2,type:'fill',q:'เติมข้อความอธิบายการเกิดลมทะเลให้ถูกต้อง',b:[
+ {t:'ในเวลากลางวัน พื้นดินร้อน ____ น้ำทะเล',o:['เร็วกว่า','ช้ากว่า','เท่ากับ'],a:0},
+ {t:'อากาศเหนือ ____ จึงร้อน ขยายตัว และลอยขึ้น',o:['พื้นดิน','ทะเล'],a:0},
+ {t:'อากาศที่เย็นกว่าจาก ____ เคลื่อนเข้ามาแทนที่',o:['พื้นดิน','ทะเล'],a:1},
+ {t:'การถ่ายโอนความร้อนที่ทำให้เกิดลมนี้คือ ____',o:['การนำความร้อน','การพาความร้อน','การแผ่รังสีความร้อน'],a:1}],e:'กลางวันพื้นดินร้อนเร็วกว่า อากาศเหนือพื้นดินลอยขึ้น อากาศเย็นจากทะเลเข้ามาแทนที่ เกิดลมทะเล ซึ่งเป็นการพาความร้อนของอากาศ'},
+{id:98,c:6,s:'s1-6',d:2,type:'fill',q:'ระบุว่าสถานการณ์ต่อไปนี้เกี่ยวข้องกับการขยายตัวหรือการหดตัวของสสารเป็นหลัก',b:[
+ {t:'ราดน้ำอุ่นที่ฝาขวดโลหะแล้วเปิดได้ง่าย',o:['การขยายตัว','การหดตัว'],a:0},
+ {t:'สายไฟที่ขึงหย่อนไว้ไม่ขาดในคืนที่อากาศเย็นจัด',o:['การขยายตัว','การหดตัว'],a:1},
+ {t:'ลูกปิงปองที่บุบกลับคืนรูปเมื่อแช่น้ำร้อน',o:['การขยายตัว','การหดตัว'],a:0},
+ {t:'ระดับของเหลวในเทอร์มอมิเตอร์ลดลงเมื่อจุ่มในน้ำแข็ง',o:['การขยายตัว','การหดตัว'],a:1}],e:'ฝาขวดและอากาศในลูกปิงปองได้รับความร้อนจึงขยายตัว ส่วนสายไฟในคืนเย็นและของเหลวในน้ำแข็งสูญเสียความร้อนจึงหดตัว'},
+{id:99,c:6,s:'s2-10',d:3,type:'fill',q:'เติมข้อความเกี่ยวกับการออกแบบบ้านเพื่อลดความร้อนให้ถูกต้อง',b:[
+ {t:'ทาหลังคาด้วยสี ____',o:['เข้ม','อ่อน'],a:1},
+ {t:'เพื่อให้หลังคา ____ รังสีความร้อนได้ดี',o:['ดูดกลืน','สะท้อน'],a:1},
+ {t:'ติดวัสดุที่เป็น ____ ใต้หลังคาเพื่อลดความร้อนที่ผ่านเข้าบ้าน',o:['ตัวนำความร้อน','ฉนวนความร้อน'],a:1},
+ {t:'ทำช่องระบายอากาศไว้ ____ ของตัวบ้าน',o:['ด้านบน','ด้านล่างสุด'],a:0},
+ {t:'เพื่อให้อากาศร้อนออกไปด้วย ____',o:['การนำความร้อน','การพาความร้อน','การแผ่รังสีความร้อน'],a:1}],e:'สีอ่อนสะท้อนรังสี ฉนวนลดการนำความร้อนเข้าสู่บ้าน และอากาศร้อนที่ลอยขึ้นระบายออกทางช่องด้านบนด้วยการพาความร้อน'},
+{id:100,c:6,s:'s2-11',d:3,type:'fill',q:'ต้มน้ำในหม้อโลหะบนเตาแก๊ส ระบุรูปแบบการถ่ายโอนความร้อนที่เกิดขึ้นในแต่ละบริเวณ',b:[
+ {t:'ความร้อนผ่านเนื้อโลหะก้นหม้อไปถึงน้ำ',o:['การนำความร้อน','การพาความร้อน','การแผ่รังสีความร้อน'],a:0},
+ {t:'น้ำที่ก้นหม้อร้อนแล้วลอยขึ้น น้ำด้านบนจมลง',o:['การนำความร้อน','การพาความร้อน','การแผ่รังสีความร้อน'],a:1},
+ {t:'มือที่อยู่ข้างหม้อห่าง ๆ (ไม่ได้แตะ) รู้สึกอุ่น',o:['การนำความร้อน','การพาความร้อน','การแผ่รังสีความร้อน'],a:2},
+ {t:'หูหม้อที่เป็นโลหะค่อย ๆ ร้อนขึ้น',o:['การนำความร้อน','การพาความร้อน','การแผ่รังสีความร้อน'],a:0},
+ {t:'ไอน้ำร้อนลอยขึ้นเหนือหม้อ',o:['การนำความร้อน','การพาความร้อน','การแผ่รังสีความร้อน'],a:1}],e:'สถานการณ์เดียวเกิดได้หลายรูปแบบ: ผ่านเนื้อโลหะ = การนำ · ของไหลเคลื่อนที่หมุนเวียน/ลอยขึ้น = การพา · ส่งความร้อนถึงมือโดยไม่ผ่านตัวกลางที่สัมผัส = การแผ่รังสี'}
+];
+
+/* ================= MOCK EXAM PART 2 (written separately, 5 points) ================= */
+const MOCK2 = [
+{id:'M1',title:'ข้อใหญ่ที่ 1 · เติมคำ: การหดและขยายตัวของสสาร (8 ช่อง × 0.25 = 2 คะแนน)',q:'แม่ค้าวางขวดน้ำหวานที่เติมไว้เกือบเต็มขวดตากแดดหน้าร้าน และมีรางเหล็กของประตูม้วนติดตั้งไว้ด้านหน้า เลือกคำให้ถูกต้อง',b:[
+ {t:'เมื่อน้ำหวานร้อนขึ้น อนุภาคของน้ำหวานเคลื่อนที่ ____',o:['เร็วขึ้น','ช้าลง'],a:0},
+ {t:'ระยะห่างระหว่างอนุภาคของน้ำหวาน ____',o:['เพิ่มขึ้น','ลดลง','เท่าเดิม'],a:0},
+ {t:'มวลของน้ำหวานในขวด ____',o:['เพิ่มขึ้น','ลดลง','คงที่'],a:2},
+ {t:'ความหนาแน่นของน้ำหวาน ____',o:['เพิ่มขึ้น','ลดลง','คงที่'],a:1},
+ {t:'ถ้าเติมน้ำหวานจนเต็มปริ่ม อาจล้นเพราะของเหลวขยายตัว ____ ขวด',o:['มากกว่า','น้อยกว่า'],a:0},
+ {t:'โดยทั่วไป สถานะที่ขยายตัวได้น้อยที่สุดคือ ____',o:['แก๊ส','ของเหลว','ของแข็ง'],a:2},
+ {t:'การติดตั้งรางเหล็กยาวต่อกันหลายท่อนควร ____ ที่รอยต่อ',o:['เว้นช่องว่างเล็กน้อย','เชื่อมให้ติดแน่นไม่มีช่อง'],a:0},
+ {t:'เพราะในวันที่ร้อนจัด รางเหล็กจะ ____',o:['หดตัวสั้นลง','ขยายตัวยาวขึ้น'],a:1}],
+ e:'น้ำหวานร้อน → อนุภาคเร็วขึ้น ห่างกันมากขึ้น มวลคงที่ ความหนาแน่นลดลง ของเหลวขยายตัวมากกว่าขวดจึงอาจล้น ของแข็งขยายตัวน้อยที่สุดแต่ก็ยังขยาย รางเหล็กจึงต้องเว้นรอยต่อ เพราะวันร้อนจะขยายตัวยาวขึ้น'},
+{id:'M2',title:'ข้อใหญ่ที่ 2 · จำแนกการถ่ายโอนความร้อน (8 เหตุการณ์ × 0.25 = 2 คะแนน)',q:'ในการเข้าค่ายลูกเสือ ระบุรูปแบบการถ่ายโอนความร้อนหลักของแต่ละเหตุการณ์ว่าเป็นการนำความร้อน การพาความร้อน หรือการแผ่รังสีความร้อน',b:[
+ {t:'แสงแดดยามเช้าทำให้เต็นท์อุ่นขึ้น',o:['การนำความร้อน','การพาความร้อน','การแผ่รังสีความร้อน'],a:2},
+ {t:'ประกายไฟและควันลอยขึ้นเหนือกองไฟ',o:['การนำความร้อน','การพาความร้อน','การแผ่รังสีความร้อน'],a:1},
+ {t:'เหล็กเสียบลูกชิ้นที่ปลายอยู่ในไฟ ร้อนจนถึงด้ามจับ',o:['การนำความร้อน','การพาความร้อน','การแผ่รังสีความร้อน'],a:0},
+ {t:'ไอน้ำจากหม้อนึ่งลอยขึ้นทำให้ข้าวเหนียวสุก',o:['การนำความร้อน','การพาความร้อน','การแผ่รังสีความร้อน'],a:1},
+ {t:'ตอนกลางวัน เต็นท์สีเข้มร้อนกว่าเต็นท์สีอ่อน',o:['การนำความร้อน','การพาความร้อน','การแผ่รังสีความร้อน'],a:2},
+ {t:'นั่งบนก้อนหินที่ตากแดดมาทั้งวันแล้วรู้สึกร้อน',o:['การนำความร้อน','การพาความร้อน','การแผ่รังสีความร้อน'],a:0},
+ {t:'กำแก้วโกโก้ร้อนแล้วมืออุ่นขึ้น',o:['การนำความร้อน','การพาความร้อน','การแผ่รังสีความร้อน'],a:0},
+ {t:'ผิวด้านที่หันเข้าหาถ่านที่ลุกแดงรู้สึกร้อน ทั้งที่ลมพัดสวนทางจากด้านหลัง',o:['การนำความร้อน','การพาความร้อน','การแผ่รังสีความร้อน'],a:2}],
+ e:'แสงแดดและถ่านลุกแดงส่งความร้อนถึงเรา รวมถึงเต็นท์สีเข้มที่ดูดกลืนรังสี = การแผ่รังสี · ควันลอยขึ้นและไอน้ำจากหม้อนึ่ง = การพา · ความร้อนผ่านเหล็ก หิน และแก้วที่สัมผัสกับร่างกาย = การนำ'},
+{id:'M3',title:'ข้อใหญ่ที่ 3 · ประยุกต์ใช้: เลือก 4 วิธี (ข้อละ 0.25 = 1 คะแนน)',q:'นักเรียนต้องออกแบบกล่องเก็บไอศกรีมสำหรับขายในงานกีฬาสีกลางแจ้ง ให้ไอศกรีมละลายช้าที่สุด จงเลือกวิธีที่เหมาะสม 4 วิธี (เลือกได้ไม่เกิน 4 ข้อ ได้ข้อละ 0.25 คะแนนเมื่อเลือกถูก)',pick:4,
+ o:['ทำผนังกล่องด้วยโฟมหนา','ทาด้านนอกกล่องเป็นสีดำ','บุด้านในกล่องด้วยแผ่นฟอยล์ผิวมันวาว','ใช้กล่องสแตนเลสผนังบางชั้นเดียว','ทาด้านนอกกล่องเป็นสีขาว','เปิดฝากล่องทิ้งไว้ให้หยิบง่าย','วางกล่องไว้ใต้ร่มเงา','วางกล่องบนพื้นปูนกลางแดด'],a:[0,2,4,6],
+ e:'โฟมเป็นฉนวนลดการนำความร้อน ฟอยล์ผิวมันวาวสะท้อนรังสี สีขาวสะท้อนรังสีจากดวงอาทิตย์ และร่มเงาบังรังสี ส่วนสีดำดูดกลืนรังสีมาก สแตนเลสบางนำความร้อนดี เปิดฝาทำให้อากาศร้อนพาความร้อนเข้ามา และพื้นปูนกลางแดดร้อนจัดนำความร้อนเข้าสู่กล่อง'}
+];
+</script>
+
+<style>
+.flash{animation:flash 1.6s ease}
+@keyframes flash{0%,40%{box-shadow:0 0 0 4px var(--orange)}100%{box-shadow:0 0 0 0 transparent}}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--navy);color:#fff;padding:12px 20px;border-radius:14px;z-index:90;font-size:15.5px;box-shadow:0 10px 26px rgba(0,0,0,.25)}
+</style>
+<script>
+{
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const CATS = {1:{n:'การหดและขยายตัวของสสาร',ch:1,s:'s1-2'},2:{n:'การประยุกต์ใช้การหดและขยายตัว',ch:1,s:'s1-5'},3:{n:'การถ่ายโอนความร้อน',ch:2,s:'s2-2'},4:{n:'ตัวนำและฉนวนความร้อน',ch:2,s:'s2-6'},5:{n:'การประยุกต์ใช้การถ่ายโอนความร้อน',ch:2,s:'s2-9'},6:{n:'แบบฝึกเติมคำและจำแนกประเภท',ch:0,s:'s2-5'}};
+const DN = {1:'ง่าย',2:'ปานกลาง',3:'ยาก'};
+const LET = ['ก','ข','ค','ง','จ','ฉ'];
+const byId = {}; QB.forEach(q => byId[q.id] = q);
+const chOf = q => q.s.startsWith('s1') ? 1 : 2;
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const range = n => [...Array(n).keys()];
+const typeLabel = q => q.type === 'multi' ? 'เลือกหลายคำตอบ' : q.type === 'fill' ? 'เติมคำ/จำแนก (หลายช่อง นับ 1 ข้อ)' : 'ปรนัย 4 ตัวเลือก';
+
+/* ---------- storage ---------- */
+const KEY = 'science-review-m1-v1';
+let store = {};
+try { store = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { store = {}; }
+store.wrong = store.wrong || []; store.stats = store.stats || {}; store.hist = store.hist || [];
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} };
+function record(id, ok) {
+  const st = store.stats[id] || [0, 0]; st[0]++; if (ok) st[1]++; store.stats[id] = st;
+  const w = new Set(store.wrong); ok ? w.delete(id) : w.add(id); store.wrong = [...w];
+  save();
+}
+function toast(msg) { const t = document.createElement('div'); t.className = 'toast'; t.textContent = msg; document.body.appendChild(t); setTimeout(() => t.remove(), 2200); }
+
+/* ---------- modal ---------- */
+function ask(title, msg, yes = 'ยืนยัน', danger = false) {
+  return new Promise(res => {
+    const m = $('#modal'); $('#mt').textContent = title; $('#mp').textContent = msg;
+    const y = $('#myes'), n = $('#mno'); y.textContent = yes; y.className = 'btn ' + (danger ? 'b-danger' : 'b-pri');
+    m.classList.add('on'); y.focus();
+    const done = v => { m.classList.remove('on'); y.onclick = n.onclick = null; m.onclick = null; res(v); };
+    y.onclick = () => done(true); n.onclick = () => done(false);
+    m.onclick = e => { if (e.target === m) done(false); };
+  });
+}
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && $('#modal').classList.contains('on')) $('#mno').click(); });
+
+/* ---------- router ---------- */
+const ROUTES = ['home', 'summary', 'practice'];
+let pendingSec = null;
+function show() {
+  let h = location.hash.slice(1);
+  if (h && document.getElementById(h) && document.getElementById(h).classList.contains('sec')) { pendingSec = h; h = 'summary'; }
+  if (!ROUTES.includes(h)) h = 'home';
+  $$('.view').forEach(v => v.classList.toggle('on', v.id === 'v-' + h));
+  $$('.nav a').forEach(a => a.classList.toggle('on', a.dataset.route === h));
+  if (pendingSec) { const id = pendingSec; pendingSec = null; curCh = ''; setTimeout(() => gotoSec(id), 30); }
+  else window.scrollTo(0, 0);
+  if (h === 'practice' && !sess && !exam) renderMenu();
+  onScroll();
+}
+addEventListener('hashchange', show);
+function nav(r) { if (location.hash === '#' + r) show(); else location.hash = r; }
+
+/* ---------- summary: chapters, toc, search ---------- */
+let curCh = 'ch1';
+function setCh(ch) {
+  curCh = ch;
+  $$('.chap').forEach(c => c.classList.toggle('on', c.id === ch));
+  $$('.chsw button').forEach(b => b.classList.toggle('on', b.dataset.ch === ch));
+  const secs = $$('#' + ch + ' .sec');
+  $('#toc').innerHTML = `<h4>${ch === 'ch1' ? 'บทที่ 1 การหดและขยายตัวของสสาร' : 'บทที่ 2 การถ่ายโอนพลังงานความร้อน'}</h4>` +
+    secs.map(s => `<a href="#${s.id}" data-sec="${s.id}">${s.querySelector('h3').textContent.replace(/^(\d+\.\d+)/, '$1 ')}</a>`).join('');
+  renderFigs($('#' + ch));
+}
+function gotoSec(id) {
+  const el = document.getElementById(id); if (!el) return;
+  const ch = el.closest('.chap').id, jump = ch !== curCh; if (jump) setCh(ch);
+  if (!$('#v-summary').classList.contains('on')) { pendingSec = id; nav('summary'); return; }
+  requestAnimationFrame(() => { el.scrollIntoView({behavior: jump ? 'auto' : 'smooth', block: 'start'}); el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash'); });
+  $('#toc').classList.remove('open'); $('#tocbtn').setAttribute('aria-expanded', 'false');
+}
+$$('.chsw button').forEach(b => b.onclick = () => { setCh(b.dataset.ch); $('#' + b.dataset.ch).scrollIntoView({behavior: 'smooth'}); });
+$('#tocbtn').onclick = () => { const o = $('#toc').classList.toggle('open'); $('#tocbtn').setAttribute('aria-expanded', o); };
+const spy = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) $$('#toc a').forEach(a => a.classList.toggle('on', a.dataset.sec === e.target.id)); }), {rootMargin: '-90px 0px -65% 0px'});
+$$('.sec').forEach(s => spy.observe(s));
+
+const IDX = $$('.sec').map(s => ({id: s.id, ch: s.closest('.chap').id, title: s.querySelector('h3').textContent, kw: s.dataset.t || '', text: s.textContent.replace(/\s+/g, ' ')}));
+const escH = s => s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function doSearch() {
+  const q = $('#q').value.trim().toLowerCase(), box = $('#sres');
+  if (!q) { box.classList.remove('on'); box.innerHTML = ''; return; }
+  const hits = IDX.map(x => { const t = (x.title + ' ' + x.kw).toLowerCase(), b = x.text.toLowerCase(); const sc = t.includes(q) ? 2 : b.includes(q) ? 1 : 0; return {x, sc, pos: b.indexOf(q)}; }).filter(h => h.sc).sort((a, b) => b.sc - a.sc).slice(0, 8);
+  if (!hits.length) { box.innerHTML = `<button disabled>ไม่พบ “${escH(q)}” ลองใช้คำอื่น เช่น การนำ ฉนวน บอลลูน</button>`; box.classList.add('on'); return; }
+  box.innerHTML = hits.map(h => {
+    let snip = ''; if (h.pos >= 0) { const st = Math.max(0, h.pos - 36); const raw = h.x.text.slice(st, h.pos + q.length + 50); const i = raw.toLowerCase().indexOf(q); snip = (st ? '…' : '') + escH(raw.slice(0, i)) + '<mark>' + escH(raw.slice(i, i + q.length)) + '</mark>' + escH(raw.slice(i + q.length)) + '…'; }
+    return `<button data-go="${h.x.id}"><b>${escH(h.x.title)}</b> <small>${h.x.ch === 'ch1' ? 'บทที่ 1' : 'บทที่ 2'}${snip ? ' · ' + snip : ''}</small></button>`;
+  }).join('');
+  box.classList.add('on');
+}
+$('#q').addEventListener('input', doSearch);
+$('#q').addEventListener('keydown', e => { if (e.key === 'Enter') { const f = $('#sres button[data-go]'); if (f) f.click(); } if (e.key === 'Escape') { $('#q').value = ''; doSearch(); } });
+$('#sres').addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (b) { $('#sres').classList.remove('on'); gotoSec(b.dataset.go); } });
+document.addEventListener('click', e => { if (!e.target.closest('.srch')) $('#sres').classList.remove('on'); });
+
+/* ---------- scroll: progress & to top ---------- */
+function onScroll() {
+  const y = scrollY, h = document.documentElement.scrollHeight - innerHeight;
+  $('#prog').style.width = ($('#v-summary').classList.contains('on') && h > 0 ? Math.min(100, y / h * 100) : 0) + '%';
+  $('#totop').classList.toggle('show', y > 500);
+}
+addEventListener('scroll', onScroll, {passive: true});
+$('#totop').onclick = () => scrollTo({top: 0, behavior: 'smooth'});
+
+/* ---------- global link handlers ---------- */
+document.addEventListener('click', e => {
+  const g = e.target.closest('[data-goto]'); if (g) { e.preventDefault(); setCh(g.dataset.goto); nav('summary'); return; }
+  const s = e.target.closest('#toc [data-sec]'); if (s) { e.preventDefault(); gotoSec(s.dataset.sec); return; }
+  const p = e.target.closest('[data-practice]'); if (p) { e.preventDefault(); startMode(p.dataset.practice); nav('practice'); return; }
+  const r = e.target.closest('[data-read]'); if (r) { e.preventDefault(); gotoSec(r.dataset.read); return; }
+});
+
+/* ---------- practice menu ---------- */
+const poolCh = ch => QB.filter(q => chOf(q) === ch).map(q => q.id);
+const poolCat = c => QB.filter(q => q.c === c).map(q => q.id);
+function modeBtn(key, title, sub, cnt, cls = '') { return `<button class="mode ${cls}" data-mode="${key}"><b>${title}</b><span>${sub}</span><span class="cnt">${cnt}</span></button>`; }
+function renderMenu() {
+  $('#pr-run').hidden = true; $('#pr-menu').hidden = false;
+  const w = store.wrong.filter(id => byId[id]).length;
+  $('#m-rand').innerHTML = modeBtn('r10', 'สุ่มแนวข้อสอบ 10 ข้อ', 'อุ่นเครื่องเร็ว ๆ คละทุกหัวข้อ', '10 ข้อ', 'blue') + modeBtn('r20', 'สุ่มแนวข้อสอบ 20 ข้อ', 'ทบทวนคละทั้งสองบท', '20 ข้อ') + modeBtn('r40', 'สุ่มแนวข้อสอบ 40 ข้อ', 'เท่าจำนวนปรนัยในข้อสอบจริง', '40 ข้อ') + modeBtn('all', 'ฝึกทำทุกข้อ', 'ครบทั้งคลัง สลับลำดับให้ใหม่ทุกครั้ง', '100 ข้อ') + modeBtn('wrong', 'ทบทวนเฉพาะข้อที่ตอบผิด', w ? 'ตอบถูกแล้วจะถูกนำออกจากรายการ' : 'ยังไม่มีข้อที่ตอบผิด ลองฝึกก่อน', w + ' ข้อ', w ? 'hot' : '');
+  $('#m-ch').innerHTML = modeBtn('ch1', 'บทที่ 1 การหดและขยายตัวของสสาร', 'ตัวชี้วัด ว 2.3 ม.1/4 (รวมแบบฝึกเติมคำที่เกี่ยวข้อง)', poolCh(1).length + ' ข้อ') + modeBtn('ch2', 'บทที่ 2 การถ่ายโอนพลังงานความร้อน', 'ตัวชี้วัด ว 2.3 ม.1/7 (รวมแบบฝึกเติมคำที่เกี่ยวข้อง)', poolCh(2).length + ' ข้อ');
+  $('#m-cat').innerHTML = [1, 2, 3, 4, 5, 6].map(c => modeBtn('c' + c, CATS[c].n, c === 6 ? 'เติมคำศัพท์และจำแนกประเภท ข้อละหลายช่อง' : (CATS[c].ch === 1 ? 'บทที่ 1' : 'บทที่ 2'), poolCat(c).length + ' ข้อ')).join('');
+  const ids = Object.keys(store.stats), tot = ids.reduce((s, k) => s + store.stats[k][0], 0), ok = ids.reduce((s, k) => s + store.stats[k][1], 0);
+  const lastMock = store.hist.filter(h => h.mock).slice(-1)[0];
+  $('#hist').innerHTML = `<span>เคยทำแล้ว <b>${ids.length}</b>/100 ข้อ</span><span>ตอบถูกสะสม <b>${tot ? Math.round(ok / tot * 100) : 0}%</b></span><span>รอทบทวน <b>${w}</b> ข้อ</span><span>สอบจำลองล่าสุด <b>${lastMock ? lastMock.score + '/15' : '–'}</b></span>`;
+}
+$('#pr-menu').addEventListener('click', e => { const b = e.target.closest('[data-mode]'); if (b) startMode(b.dataset.mode); });
+$('#clear-hist').onclick = async () => { if (await ask('ล้างประวัติการฝึก?', 'ความคืบหน้า สถิติ และรายการข้อที่ตอบผิดทั้งหมดในเครื่องนี้จะถูกลบ และกู้คืนไม่ได้', 'ล้างประวัติ', true)) { store = {wrong: [], stats: {}, hist: []}; save(); renderMenu(); toast('ล้างประวัติเรียบร้อยแล้ว'); } };
+$('#start-exam').onclick = () => startExam(false);
+$('#start-exam-instant').onclick = () => startExam(true);
+
+/* ---------- practice session ---------- */
+let sess = null;
+function startMode(m) {
+  let ids, title;
+  if (m === 'r10' || m === 'r20' || m === 'r40') { const n = +m.slice(1); ids = shuffle(QB.map(q => q.id)).slice(0, n); title = `สุ่มแนวข้อสอบ ${n} ข้อ`; }
+  else if (m === 'all') { ids = QB.map(q => q.id); title = 'ฝึกทำทุกข้อ (100 ข้อ)'; }
+  else if (m === 'wrong') { ids = store.wrong.filter(id => byId[id]); title = 'ทบทวนเฉพาะข้อที่ตอบผิด'; if (!ids.length) { toast('ยังไม่มีข้อที่ตอบผิด เก่งมาก!'); return; } }
+  else if (m === 'ch1' || m === 'ch2') { ids = poolCh(+m[2]); title = m === 'ch1' ? 'บทที่ 1 การหดและขยายตัวของสสาร' : 'บทที่ 2 การถ่ายโอนพลังงานความร้อน'; }
+  else if (m[0] === 'c') { const c = +m.slice(1); ids = poolCat(c); title = CATS[c].n; }
+  else if (Array.isArray(m)) { ids = m; title = 'ฝึกซ้ำข้อที่ผิดในชุดที่แล้ว'; }
+  startSession(title, ids);
+}
+function startSession(title, ids) {
+  exam = null; clearInterval(timerId);
+  const order = shuffle(ids), perm = {};
+  order.forEach(id => { const q = byId[id]; if (q.type !== 'fill') perm[id] = shuffle(range(q.o.length)); });
+  sess = {title, ids: order, idx: 0, ans: {}, perm, tmp: {}, finished: false};
+  $('#pr-menu').hidden = true; $('#pr-run').hidden = false; renderQ(); scrollTo(0, 0);
+}
+function optBtn(q, oi, pos, cls, disabled, mark) {
+  return `<button class="opt ${cls}" data-o="${oi}" ${disabled ? 'disabled' : ''}><span class="L">${LET[pos]}</span><span>${q.o[oi]}</span>${mark ? `<svg class="mk"><use href="#i-${mark}"/></svg>` : ''}</button>`;
+}
+function qBody(q, st, perm, tmp, reveal) {
+  let h = '';
+  if (q.type === 'fill') {
+    const picks = st ? st.pick : (tmp || []);
+    h += `<div class="fill">` + q.b.map((b, i) => {
+      const p = picks[i]; const cls = reveal ? (p === b.a ? 'ok' : 'bad') : '';
+      return `<div class="blank"><label for="b${q.id}_${i}">${i + 1}) ${b.t}</label><select id="b${q.id}_${i}" data-b="${i}" class="${cls}" ${reveal ? 'disabled' : ''}><option value="">— เลือก —</option>${b.o.map((o, j) => `<option value="${j}" ${p === j ? 'selected' : ''}>${o}</option>`).join('')}</select>${reveal && p !== b.a ? `<span class="fixed">คำตอบที่ถูก: ${b.o[b.a]}</span>` : ''}</div>`;
+    }).join('') + `</div>`;
+  } else if (q.type === 'multi') {
+    const picks = st ? st.pick : (tmp || []);
+    h += `<div class="opts">` + perm.map((oi, pos) => {
+      const isA = q.a.includes(oi), isP = picks.includes(oi);
+      let cls = isP ? 'sel' : '', mk = '';
+      if (reveal) { cls = isA ? 'ok' : (isP ? 'bad' : ''); mk = isA ? 'check' : (isP ? 'x' : ''); }
+      return optBtn(q, oi, pos, cls, reveal, mk);
+    }).join('') + `</div>`;
+  } else {
+    const p = st ? st.pick : tmp;
+    h += `<div class="opts">` + perm.map((oi, pos) => {
+      let cls = '', mk = '';
+      if (reveal) { if (oi === q.a) { cls = 'ok'; mk = 'check'; } else if (oi === p) { cls = 'bad'; mk = 'x'; } }
+      else if (oi === p) cls = 'sel';
+      return optBtn(q, oi, pos, cls, reveal, mk);
+    }).join('') + `</div>`;
+  }
+  return h;
+}
+function correctText(q, perm) {
+  if (q.type === 'fill') return '';
+  if (q.type === 'multi') return perm.map((oi, pos) => q.a.includes(oi) ? `${LET[pos]}. ${q.o[oi]}` : '').filter(Boolean).join(' · ');
+  const pos = perm.indexOf(q.a); return `${LET[pos]}. ${q.o[q.a]}`;
+}
+function fbBox(q, st, perm, withRead = true) {
+  const ok = st.correct;
+  let extra = '';
+  if (!ok && q.type !== 'fill') extra = `<p><b>คำตอบที่ถูกต้อง:</b> ${correctText(q, perm)}</p>`;
+  if (q.type === 'fill') { const n = q.b.filter((b, i) => st.pick[i] === b.a).length; extra = `<p>ถูก <b>${n}</b> จาก ${q.b.length} ช่อง${ok ? '' : ' (ต้องถูกครบทุกช่องจึงนับว่าข้อนี้ถูก)'}</p>`; }
+  return `<div class="fb ${ok ? 'ok' : 'bad'}"><h4><svg><use href="#i-${ok ? 'check' : 'x'}"/></svg>${ok ? 'ถูกต้อง เยี่ยมมาก!' : 'ยังไม่ถูก ลองดูเหตุผลนะ'}</h4>${extra}<p><b>เฉลยอธิบาย:</b> ${q.e}</p>${withRead ? `<button class="btn b-ghost" data-read="${q.s}" style="margin-top:6px"><svg><use href="#i-book"/></svg>กลับไปอ่านเนื้อหาที่เกี่ยวข้อง</button>` : ''}</div>`;
+}
+function head(q, i, n) {
+  return `<div class="chips"><span class="chip">${CATS[q.c].n}</span><span class="chip d${q.d}">${DN[q.d]}</span><span class="chip">${typeLabel(q)}</span></div>
+  <p class="qtext"><span class="qno">ข้อ ${i}.</span>${q.q}</p>${q.fig ? `<div class="qfig">${FIG[q.fig]()}</div>` : ''}`;
+}
+function renderQ() {
+  const s = sess, id = s.ids[s.idx], q = byId[id], st = s.ans[id], n = s.ids.length, done = Object.keys(s.ans).length;
+  const tmp = s.tmp[id];
+  let checkBtn = '';
+  if (!st && q.type === 'multi') checkBtn = `<button class="btn b-blue" data-act="check" ${tmp && tmp.length ? '' : 'disabled'}>ตรวจคำตอบ</button>`;
+  if (!st && q.type === 'fill') checkBtn = '';
+  $('#pr-run').innerHTML = `
+  <div class="qtop"><h3>${s.title}</h3><div class="qnav grp" style="margin:0"><button class="btn b-ghost" data-act="menu">ออกจากการฝึก</button><button class="btn b-ghost" data-act="finish">ดูผลสรุป</button></div></div>
+  <div class="pbar" aria-label="ความคืบหน้า"><i style="width:${done / n * 100}%"></i></div>
+  <div class="qcard">
+  <p style="margin:0 0 8px;color:var(--mut);font-size:15px">ข้อที่ ${s.idx + 1} จาก ${n} · ตอบแล้ว ${done} ข้อ</p>
+  ${head(q, s.idx + 1, n)}
+  ${q.type === 'multi' && !st ? '<p style="font-size:15px;color:var(--mut);margin:-4px 0 10px">แตะเพื่อเลือกได้หลายตัวเลือก แล้วกด “ตรวจคำตอบ”</p>' : ''}
+  <div id="qb">${qBody(q, st, s.perm[id], tmp, !!st)}</div>
+  ${checkBtn ? `<div style="margin-top:14px">${checkBtn}</div>` : ''}
+  ${st ? fbBox(q, st, s.perm[id]) : ''}
+  <div class="qnav"><button class="btn b-ghost" data-act="prev" ${s.idx ? '' : 'disabled'}>← ข้อก่อนหน้า</button>${s.idx < n - 1 ? `<button class="btn b-pri" data-act="next">ข้อถัดไป →</button>` : `<button class="btn b-pri" data-act="finish">ดูผลสรุป</button>`}</div>
+  </div>`;
+}
+function answer(q, pick) {
+  let ok;
+  if (q.type === 'fill') ok = q.b.every((b, i) => pick[i] === b.a);
+  else if (q.type === 'multi') ok = pick.length === q.a.length && q.a.every(a => pick.includes(a));
+  else ok = pick === q.a;
+  sess.ans[q.id] = {pick, correct: ok}; record(q.id, ok); renderQ();
+}
+$('#pr-run').addEventListener('click', async e => {
+  if (exam) return examClick(e);
+  if (!sess) return;
+  const id = sess.ids[sess.idx], q = byId[id];
+  const ob = e.target.closest('.opt');
+  if (ob && !ob.disabled && !sess.ans[id]) {
+    const oi = +ob.dataset.o;
+    if (q.type === 'multi') { const t = new Set(sess.tmp[id] || []); t.has(oi) ? t.delete(oi) : t.add(oi); sess.tmp[id] = [...t]; renderQ(); }
+    else answer(q, oi);
+    return;
+  }
+  const a = e.target.closest('[data-act]'); if (!a || a.disabled) return;
+  const act = a.dataset.act;
+  if (act === 'check') answer(q, (sess.tmp[id] || []).slice());
+  if (act === 'prev' && sess.idx > 0) { sess.idx--; renderQ(); scrollTo({top: 0}); }
+  if (act === 'next' && sess.idx < sess.ids.length - 1) { sess.idx++; renderQ(); scrollTo({top: 0}); }
+  if (act === 'finish') {
+    const left = sess.ids.length - Object.keys(sess.ans).length;
+    if (left && !(await ask('ดูผลสรุปเลยไหม?', `ยังเหลืออีก ${left} ข้อที่ยังไม่ได้ตอบ ข้อที่ไม่ได้ตอบจะนับเป็นข้อที่ต้องทบทวน`, 'ดูผลสรุป'))) return;
+    finish();
+  }
+  if (act === 'menu') { if (Object.keys(sess.ans).length && !sess.finished && !(await ask('ออกจากการฝึก?', 'คำตอบในชุดนี้ถูกบันทึกลงสถิติแล้ว แต่จะไม่แสดงผลสรุปของชุดนี้', 'ออก'))) return; sess = null; renderMenu(); scrollTo(0, 0); }
+  if (act === 'redo') startMode(JSON.parse(a.dataset.ids));
+  if (act === 'review') { sess.finished = false; sess.idx = 0; renderQ(); scrollTo(0, 0); }
+});
+$('#pr-run').addEventListener('change', e => {
+  if (exam) return examChange(e);
+  const sel = e.target.closest('select[data-b]'); if (!sel || !sess) return;
+  const id = sess.ids[sess.idx], q = byId[id]; const t = sess.tmp[id] || []; t[+sel.dataset.b] = sel.value === '' ? undefined : +sel.value; sess.tmp[id] = t;
+  if (q.b.every((b, i) => t[i] !== undefined)) answer(q, t.slice());
+});
+function finish() {
+  const s = sess; s.finished = true;
+  const n = s.ids.length, ok = s.ids.filter(id => s.ans[id] && s.ans[id].correct), bad = s.ids.filter(id => s.ans[id] && !s.ans[id].correct), skip = s.ids.filter(id => !s.ans[id]);
+  const pct = Math.round(ok.length / n * 100);
+  store.hist.push({t: Date.now(), m: s.title, c: ok.length, n}); store.hist = store.hist.slice(-50); save();
+  const need = bad.concat(skip), byCat = {}, secs = {};
+  need.forEach(id => { const q = byId[id]; byCat[q.c] = (byCat[q.c] || 0) + 1; secs[q.s] = (secs[q.s] || 0) + 1; });
+  const secTitle = id => (document.querySelector('#' + id + ' h3') || {}).textContent || id;
+  const msg = pct >= 80 ? 'ยอดเยี่ยม! พร้อมลงสนามสอบแล้ว' : pct >= 60 ? 'ดีมาก ทบทวนอีกนิดจะยิ่งแม่น' : pct >= 40 ? 'กำลังไปได้ดี ลองกลับไปอ่านหัวข้อที่แนะนำ' : 'ไม่เป็นไร เริ่มจากอ่านสรุปหัวข้อด้านล่าง แล้วลองใหม่อีกครั้ง';
+  $('#pr-run').innerHTML = `<div class="panel">
+    <h3><svg><use href="#i-target"/></svg>ผลสรุป: ${s.title}</h3>
+    <div class="res-big"><div><b style="color:var(--green)">${ok.length}</b><span>ตอบถูก</span></div><div><b style="color:var(--red)">${bad.length}</b><span>ตอบผิด</span></div><div><b style="color:var(--mut)">${skip.length}</b><span>ยังไม่ได้ตอบ</span></div><div><b style="color:var(--blue)">${pct}%</b><span>ร้อยละคะแนน</span></div></div>
+    <p style="font-size:18px;font-weight:600">${msg}</p>
+    ${need.length ? `<h4 style="margin:18px 0 6px">หัวข้อที่ควรกลับไปทบทวน</h4><div class="rev-list">${Object.keys(byCat).sort((a, b) => byCat[b] - byCat[a]).map(c => `<div class="rev-item"><span><b>${CATS[c].n}</b> · ต้องทบทวน ${byCat[c]} ข้อ</span></div>`).join('')}${Object.keys(secs).map(sid => `<div class="rev-item"><span>${secTitle(sid)}</span><a href="#${sid}" data-read="${sid}">อ่านสรุปหัวข้อนี้ →</a></div>`).join('')}</div>` : '<p>ตอบถูกครบทุกข้อในชุดนี้ ไม่มีหัวข้อที่ต้องทบทวน</p>'}
+    <div class="qnav" style="justify-content:flex-start">
+      <button class="btn b-ghost" data-act="review">ดูเฉลยทีละข้อ</button>
+      ${bad.length + skip.length ? `<button class="btn b-pri" data-act="redo" data-ids='${JSON.stringify(need)}'>ฝึกซ้ำเฉพาะข้อที่ผิด/ยังไม่ตอบ (${need.length})</button>` : ''}
+      <button class="btn b-blue" data-act="menu">กลับไปเลือกโหมดฝึก</button>
+    </div></div>`;
+  scrollTo(0, 0);
+}
+
+/* ---------- mock exam ---------- */
+let exam = null, timerId = null;
+const MOCK_DIST = {1: 13, 2: 7, 3: 11, 4: 4, 5: 5};
+function startExam(instant) {
+  sess = null;
+  let mc = [];
+  for (const c in MOCK_DIST) mc = mc.concat(shuffle(QB.filter(q => q.c == c && !q.type).map(q => q.id)).slice(0, MOCK_DIST[c]));
+  mc = shuffle(mc);
+  const perm = {}; mc.forEach(id => perm[id] = shuffle(range(byId[id].o.length)));
+  exam = {instant: !!instant, mc, perm, ans: {}, p2: {M1: [], M2: [], M3: []}, idx: 0, end: Date.now() + 60 * 60 * 1000, done: false};
+  $('#pr-menu').hidden = true; $('#pr-run').hidden = false;
+  clearInterval(timerId); timerId = setInterval(tick, 1000);
+  renderExam(); scrollTo(0, 0);
+}
+const fmt = ms => { const t = Math.max(0, Math.ceil(ms / 1000)); return String(Math.floor(t / 60)).padStart(2, '0') + ':' + String(t % 60).padStart(2, '0'); };
+function tick() {
+  if (!exam || exam.done) { clearInterval(timerId); return; }
+  const left = exam.end - Date.now(), el = $('#timer');
+  if (el) { el.querySelector('span').textContent = fmt(left); el.classList.toggle('warn', left < 5 * 60 * 1000); }
+  if (left <= 0) { clearInterval(timerId); toast('หมดเวลา! ระบบส่งคำตอบให้อัตโนมัติ'); submitExam(); }
+}
+const p2Done = k => exam.p2[k].some(v => v !== undefined && v !== null && v !== false);
+const p2Full = m => m.pick ? m.o.filter((_, j) => exam.p2[m.id][j]).length >= m.pick : m.b.every((b, i) => exam.p2[m.id][i] !== undefined);
+const p2Score = m => m.pick ? m.a.filter(j => exam.p2[m.id][j]).length * 0.25 : m.b.filter((b, i) => exam.p2[m.id][i] === b.a).length * 0.25;
+const p2Max = m => (m.pick || m.b.length) * 0.25;
+const answeredCount = () => exam.mc.filter(id => exam.ans[id] !== undefined).length + MOCK2.filter(m => p2Done(m.id)).length;
+function palette() {
+  const btn = (i, lab, cls) => `<button data-go="${i}" class="${cls}" aria-label="ข้อ ${lab}">${lab}</button>`;
+  const res = exam.done ? exam.result : null;
+  return `<p class="part-h">ตอนที่ 1 ปรนัย (40 ข้อ)</p><div class="pal">${exam.mc.map((id, i) => btn(i, i + 1, (res ? (res.mcOk.includes(id) ? 'ok' : 'bad') : (exam.ans[id] !== undefined ? (exam.instant ? (exam.ans[id] === byId[id].a ? 'ok' : 'bad') : 'done') : '')) + (i === exam.idx && !exam.done ? ' cur' : ''))).join('')}</div>
+  <p class="part-h">ตอนที่ 2 เติมคำและประยุกต์ใช้ (3 ข้อใหญ่)</p><div class="pal">${MOCK2.map((m, k) => btn(40 + k, 41 + k, (res ? (res.p2[k] === res.p2max[k] ? 'ok' : 'bad') : (exam.instant && p2Full(m) ? (p2Score(m) === p2Max(m) ? 'ok' : 'bad') : (p2Done(m.id) ? 'done' : ''))) + (40 + k === exam.idx && !exam.done ? ' cur' : ''))).join('')}</div>`;
+}
+function p2Body(m, picks, reveal) {
+  if (m.pick) { const n = m.o.filter((_, j) => picks[j]).length; return `<p style="font-size:15px;color:var(--mut);margin:0 0 10px">เลือกแล้ว ${n}/${m.pick} ข้อ</p><div class="opts">` + m.o.map((o, j) => { const isA = m.a.includes(j), isP = !!picks[j]; let c = isP ? 'sel' : '', mk = ''; if (reveal) { c = isP ? (isA ? 'ok' : 'bad') : (isA ? 'ok' : ''); mk = isP ? (isA ? 'check' : 'x') : (isA ? 'check' : ''); } return `<button class="opt ${c}" data-pk="${j}" ${reveal ? 'disabled' : ''}><span class="L">${j + 1}</span><span>${o}${reveal && isA && !isP ? ' <small>(ควรเลือก)</small>' : ''}</span>${mk ? `<svg class="mk"><use href="#i-${mk}"/></svg>` : ''}</button>`; }).join('') + '</div>'; }
+  if (m.tf) return m.b.map((b, i) => { const p = picks[i]; return `<div class="blank"><label>${i + 1}) ${b.t}</label><div class="tf">${b.o.map((o, j) => { let c = p === j ? 'sel' : ''; if (reveal) c = j === b.a ? 'ok' : (p === j ? 'bad' : ''); return `<button data-tf="${i}" data-v="${j}" class="${c}" ${reveal ? 'disabled' : ''}>${o}</button>`; }).join('')}</div>${reveal && p !== b.a ? `<span class="fixed">คำตอบที่ถูก: ${b.o[b.a]}</span>` : ''}</div>`; }).join('');
+  return qBody({id: m.id, type: 'fill', b: m.b}, null, null, picks, reveal);
+}
+function renderExam() {
+  const i = exam.idx, total = 43;
+  let body;
+  if (i < 40) {
+    const id = exam.mc[i], q = byId[id];
+    const p = exam.ans[id], rv = exam.instant && p !== undefined, st = {pick: p, correct: p === q.a};
+    body = `${head(q, i + 1, 40).replace(/<div class="chips">[\s\S]*?<\/div>/, '<div class="chips"><span class="chip">ตอนที่ 1 · ข้อละ 0.25 คะแนน</span></div>')}<div id="qb">${qBody(q, rv ? st : null, exam.perm[id], p, rv)}</div>${rv ? fbBox(q, st, exam.perm[id], false) : ''}`;
+  } else {
+    const m = MOCK2[i - 40];
+    const rv = exam.instant && p2Full(m);
+    body = `<div class="chips"><span class="chip">ตอนที่ 2</span></div><h3 style="font-size:20px">ข้อ ${i + 1}. ${m.title}</h3><p class="qtext">${m.q}</p><div id="qb">${p2Body(m, exam.p2[m.id], rv)}</div>${rv ? `<div class="fb ${p2Score(m) === p2Max(m) ? 'ok' : 'bad'}"><h4>ได้ ${p2Score(m)} จาก ${p2Max(m)} คะแนน</h4><p><b>เฉลยอธิบาย:</b> ${m.e}</p></div>` : ''}`;
+  }
+  $('#pr-run').innerHTML = `
+  <div class="exam-bar"><div class="timer" id="timer"><svg><use href="#i-clock"/></svg><span>${fmt(exam.end - Date.now())}</span></div><span id="ansc" style="font-size:15px;color:var(--mut)">ตอบแล้ว ${answeredCount()}/${total} ข้อ</span><button class="btn b-pri" data-x="submit">ส่งคำตอบ</button></div>
+  <div class="qcard">${body}
+  <div class="qnav"><button class="btn b-ghost" data-x="prev" ${i ? '' : 'disabled'}>← ข้อก่อนหน้า</button><button class="btn b-blue" data-x="next" ${i < total - 1 ? '' : 'disabled'}>ข้อถัดไป →</button></div></div>
+  <div class="panel" style="margin-top:16px"><h3 style="font-size:18px">แผงข้อสอบ</h3>${palette()}<p style="font-size:14px;color:var(--mut);margin:8px 0 0">สีฟ้า = ตอบแล้ว · กรอบส้ม = ข้อปัจจุบัน · ${exam.instant ? 'โหมดเฉลยทันที' : 'ไม่แสดงเฉลยระหว่างสอบ'}</p>
+  <button class="btn b-ghost" data-x="quit" style="margin-top:12px">ยกเลิกการสอบ</button></div>`;
+  tick();
+}
+async function examClick(e) {
+  if (exam.done) { const b = e.target.closest('[data-x]'); if (b && b.dataset.x === 'menu') { exam = null; renderMenu(); scrollTo(0, 0); } if (b && b.dataset.x === 'again') startExam(exam.instant); const g = e.target.closest('[data-go]'); if (g) { const el = document.getElementById('rv' + g.dataset.go); if (el) el.scrollIntoView({behavior: 'smooth', block: 'start'}); } return; }
+  const ob = e.target.closest('.opt'); if (ob && exam.idx < 40 && !(exam.instant && exam.ans[exam.mc[exam.idx]] !== undefined)) { exam.ans[exam.mc[exam.idx]] = +ob.dataset.o; renderExam(); return; }
+  const pk = e.target.closest('[data-pk]'); if (pk && exam.idx >= 40 && !(exam.instant && p2Full(MOCK2[exam.idx - 40]))) { const m = MOCK2[exam.idx - 40], j = +pk.dataset.pk, cur = exam.p2[m.id]; const n = m.o.filter((_, k) => cur[k]).length; if (cur[j]) cur[j] = false; else if (n < m.pick) cur[j] = true; else { toast(`เลือกได้ไม่เกิน ${m.pick} ข้อ`); return; } renderExam(); return; }
+  const tf = e.target.closest('[data-tf]'); if (tf) { const m = MOCK2[exam.idx - 40]; exam.p2[m.id][+tf.dataset.tf] = +tf.dataset.v; renderExam(); return; }
+  const g = e.target.closest('[data-go]'); if (g) { exam.idx = +g.dataset.go; renderExam(); scrollTo({top: 0}); return; }
+  const b = e.target.closest('[data-x]'); if (!b || b.disabled) return;
+  const x = b.dataset.x;
+  if (x === 'prev') { exam.idx--; renderExam(); scrollTo({top: 0}); }
+  if (x === 'next') { exam.idx++; renderExam(); scrollTo({top: 0}); }
+  if (x === 'submit') { const left = 43 - answeredCount(); if (await ask('ส่งคำตอบ?', left ? `ยังมีอีก ${left} ข้อที่ยังไม่ได้ตอบหรือตอบไม่ครบ ต้องการส่งเลยหรือไม่` : 'ตรวจทานเรียบร้อยแล้ว ต้องการส่งคำตอบเพื่อดูคะแนนและเฉลยหรือไม่', 'ส่งคำตอบ')) submitExam(); }
+  if (x === 'quit') { if (await ask('ยกเลิกการสอบ?', 'คำตอบในการสอบครั้งนี้จะไม่ถูกบันทึก', 'ยกเลิกการสอบ', true)) { clearInterval(timerId); exam = null; renderMenu(); scrollTo(0, 0); } }
+}
+function examChange(e) {
+  const sel = e.target.closest('select[data-b]'); if (!sel || exam.done || exam.idx < 40) return;
+  const m = MOCK2[exam.idx - 40]; exam.p2[m.id][+sel.dataset.b] = sel.value === '' ? undefined : +sel.value;
+  if (exam.instant && p2Full(m)) { renderExam(); return; }
+  $('#ansc').textContent = `ตอบแล้ว ${answeredCount()}/43 ข้อ`;
+  $$('#pr-run .pal button')[exam.idx].className = (p2Done(m.id) ? 'done' : '') + ' cur';
+}
+function submitExam() {
+  if (!exam || exam.done) return;
+  clearInterval(timerId); exam.done = true;
+  const mcOk = exam.mc.filter(id => exam.ans[id] === byId[id].a);
+  exam.mc.forEach(id => { if (exam.ans[id] !== undefined) record(id, exam.ans[id] === byId[id].a); });
+  const p2 = MOCK2.map(m => m.pick ? m.a.filter(j => exam.p2[m.id][j]).length * 0.25 : m.b.filter((b, i) => exam.p2[m.id][i] === b.a).length * 0.25);
+  const p2max = MOCK2.map(m => (m.pick || m.b.length) * 0.25);
+  const s1 = mcOk.length * 0.25, s2 = p2.reduce((a, b) => a + b, 0), total = s1 + s2;
+  const used = Math.min(60 * 60, Math.round((Date.now() - (exam.end - 3600000)) / 1000));
+  exam.result = {mcOk, p2, p2max};
+  const f2 = v => (Math.round(v * 100) / 100).toString();
+  store.hist.push({t: Date.now(), m: 'สอบจำลอง', mock: 1, score: f2(total)}); store.hist = store.hist.slice(-50); save();
+  const weak = {}; exam.mc.forEach(id => { if (!mcOk.includes(id)) { const c = byId[id].c; weak[c] = (weak[c] || 0) + 1; } });
+  const review = exam.mc.map((id, i) => { const q = byId[id], p = exam.ans[id]; const st = {pick: p, correct: p === q.a};
+    return `<div class="qcard" id="rv${i}" style="margin-bottom:14px">${head(q, i + 1, 40).replace(/<div class="chips">[\s\S]*?<\/div>/, `<div class="chips"><span class="chip">${CATS[q.c].n}</span><span class="chip d${q.d}">${DN[q.d]}</span>${p === undefined ? '<span class="chip d3">ไม่ได้ตอบ</span>' : ''}</div>`)}${qBody(q, st, exam.perm[id], null, true)}${fbBox(q, st, exam.perm[id])}</div>`; }).join('') +
+    MOCK2.map((m, k) => `<div class="qcard" id="rv${40 + k}" style="margin-bottom:14px"><h3 style="font-size:20px">ข้อ ${41 + k}. ${m.title}</h3><p class="qtext">${m.q}</p>${p2Body(m, exam.p2[m.id], true)}<div class="fb ${p2[k] === p2max[k] ? 'ok' : 'bad'}"><h4>ได้ ${f2(p2[k])} จาก ${f2(p2max[k])} คะแนน</h4><p><b>เฉลยอธิบาย:</b> ${m.e}</p></div></div>`).join('');
+  $('#pr-run').innerHTML = `<div class="panel">
+    <h3><svg><use href="#i-target"/></svg>ผลสอบจำลอง</h3>
+    <div class="res-big"><div><b style="color:var(--blue)">${f2(total)}</b><span>คะแนนรวม / 15</span></div><div><b>${Math.round(total / 15 * 100)}%</b><span>ร้อยละคะแนน</span></div><div><b style="color:var(--green)">${mcOk.length}</b><span>ปรนัยถูก / 40</span></div><div><b>${fmt(used * 1000)}</b><span>เวลาที่ใช้ (นาที:วินาที)</span></div></div>
+    <div class="scroll"><table class="t score-tbl"><thead><tr><th>ส่วน</th><th>คะแนนที่ได้</th><th>คะแนนเต็ม</th></tr></thead><tbody>
+    <tr><td>ตอนที่ 1 ปรนัย 40 ข้อ (${mcOk.length} × 0.25)</td><td>${f2(s1)}</td><td>10</td></tr>
+    ${MOCK2.map((m, k) => `<tr><td>ตอนที่ 2 ข้อใหญ่ที่ ${k + 1}</td><td>${f2(p2[k])}</td><td>${f2(p2max[k])}</td></tr>`).join('')}
+    <tr><td><b>รวม</b></td><td><b>${f2(total)}</b></td><td><b>15</b></td></tr></tbody></table></div>
+    ${Object.keys(weak).length ? `<h4 style="margin:16px 0 6px">หัวข้อที่ควรทบทวน (จากปรนัยที่ผิดหรือไม่ได้ตอบ)</h4><div class="rev-list">${Object.keys(weak).sort((a, b) => weak[b] - weak[a]).map(c => `<div class="rev-item"><span><b>${CATS[c].n}</b> · ${weak[c]} ข้อ</span><a href="#${CATS[c].s}" data-read="${CATS[c].s}">อ่านสรุป →</a></div>`).join('')}</div>` : ''}
+    <h4 style="margin:18px 0 0">แผงเฉลย (แตะเพื่อเลื่อนไปยังข้อนั้น)</h4>${palette()}
+    <div class="qnav" style="justify-content:flex-start"><button class="btn b-pri" data-x="again">สอบจำลองอีกครั้ง (สุ่มชุดใหม่)</button><button class="btn b-blue" data-x="menu">กลับไปเลือกโหมดฝึก</button></div></div>
+    <h3 style="margin:24px 0 12px;font-size:22px">เฉลยละเอียดทุกข้อ</h3>${review}`;
+  scrollTo(0, 0);
+}
+
+/* ---------- init ---------- */
+$$('.stack td:not([data-l])').forEach(c => { let i = 0, p = c; while (p = p.previousElementSibling) i += p.colSpan; c.dataset.l = c.closest('table').rows[0].cells[i]?.textContent || ''; });
+renderFigs(document);
+setCh('ch1');
+show();
+}
+</script>
+</body>
+</html>
