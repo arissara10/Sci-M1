@@ -159,7 +159,7 @@ header.top .wrap{display:flex;align-items:center;gap:12px;min-height:64px}
 </div>
 <div class="cta">
 <a class="btn b-pri" href="#summary" data-route="summary"><svg><use href="#i-book"/></svg>เริ่มอ่านสรุปความรู้</a>
-<a class="btn b-light" href="#practice" data-route="practice"><svg><use href="#i-pen"/></svg>เริ่มทำแนวข้อสอบ</a>
+<a class="btn b-light" href="#practice" data-route="practice"><svg><use href="#i-pen"/></svg>ทำแบบทดสอบเสมือนจริง</a>
 </div>
 </div>
 <div class="hero-art">
@@ -430,7 +430,7 @@ table.t tr:nth-child(even) td{background:var(--panel)}
 <li>โจทย์ “ข้อใดไม่เกี่ยวข้องกับการหด/ขยายตัว”: ระวังตัวเลือกที่เป็นเรื่องอื่น เช่น <b>พืชสังเคราะห์ด้วยแสง</b> (ไม่เกี่ยว) · <b>ด้ามจับพลาสติก</b> (ฉนวนความร้อน) · <b>ช่องระบายความร้อนของบ้าน</b> (การพาความร้อน)</li>
 <li>ลูกปิงปองยุบต้องแช่ <b>น้ำร้อน</b> ไม่ใช่น้ำเย็น · ราดน้ำอุ่นที่ฝาโลหะทำให้ฝา <b>ขยายตัว</b> ไม่ใช่หดตัว</li>
 </ul></div>
-<div class="sec-foot"><a href="#practice" data-practice="ch1">ฝึกแนวข้อสอบบทที่ 1 →</a></div>
+<div class="sec-foot"><a href="#practice">ไปทำแบบทดสอบเสมือนจริง →</a></div>
 </section>
 </article>
 
@@ -621,7 +621,7 @@ table.t tr:nth-child(even) td{background:var(--panel)}
 <li>โจทย์ “ข้อใดแตกต่างจากข้ออื่น”: จัดกลุ่มก่อน เช่น ทอดไข่ รีดผ้า ประคบถุงน้ำร้อน = <b>การนำ</b> ส่วนตากของกลางแดด = <b>การแผ่รังสี</b></li>
 <li>ฟอยล์ห่ออาหาร แผ่นสะท้อนความร้อน = ลด <b>การแผ่รังสี</b> · นึ่งอาหาร = <b>การพา</b>ของไอน้ำ</li>
 </ul></div>
-<div class="sec-foot"><a href="#practice" data-practice="ch2">ฝึกแนวข้อสอบบทที่ 2 →</a></div>
+<div class="sec-foot"><a href="#practice">ไปทำแบบทดสอบเสมือนจริง →</a></div>
 </section>
 </article>
 </div>
@@ -740,7 +740,7 @@ footer.ft .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-b
 footer.ft b{color:#fff}
 </style>
 <section class="view" id="v-practice">
-<div class="pr-head"><div class="wrap"><h2>แนวข้อสอบ</h2><p>คลังโจทย์ใหม่ 100 ข้อ ตรวจคำตอบทันที พร้อมเฉลยอธิบายเหตุผล และสนามสอบจำลองจับเวลา</p></div></div>
+<div class="pr-head"><div class="wrap"><h2>แนวข้อสอบ</h2><p>แบบทดสอบเสมือนจริง 30 นาที คะแนนส่งให้ครูอัตโนมัติ</p></div></div>
 <div class="wrap pr-body">
 <div id="pr-menu">
 <div class="panel" id="profile-panel">
@@ -757,15 +757,15 @@ footer.ft b{color:#fff}
 <p style="margin:0 0 12px">ฉบับย่อ: <b>ปรนัย 20 ข้อ (ข้อละ 0.5 คะแนน = 10 คะแนน)</b> + <b>เติมคำและประยุกต์ใช้ 3 ข้อใหญ่ (2 + 2 + 1 = 5 คะแนน)</b> · ปรนัยแบ่งตามตัวชี้วัด ม.1/4 และ ม.1/7 อย่างละ 10 ข้อ · คะแนนเต็ม <b>15 คะแนน</b> · เวลา <b>30 นาที</b> · ไม่แสดงเฉลยระหว่างสอบ ส่งคำตอบแล้วจึงเห็นคะแนนและเฉลย · <b>คะแนนส่งให้ครูอัตโนมัติ</b></p>
 <div style="display:flex;flex-wrap:wrap;gap:10px"><button class="btn b-pri" id="start-exam"><svg><use href="#i-clock"/></svg>เริ่มทำแบบทดสอบเสมือนจริง (30 นาที)</button></div>
 </div>
-<div class="panel">
+<div class="panel" style="display:none">
 <h3><svg><use href="#i-pen"/></svg>ฝึกแบบสุ่มและทั้งหมด</h3>
 <div class="modes" id="m-rand"></div>
 </div>
-<div class="panel">
+<div class="panel" style="display:none">
 <h3><svg><use href="#i-book"/></svg>ฝึกแยกตามบทเรียน</h3>
 <div class="modes" id="m-ch"></div>
 </div>
-<div class="panel">
+<div class="panel" style="display:none">
 <h3><svg><use href="#i-star"/></svg>ฝึกตามหัวข้อ</h3>
 <div class="modes" id="m-cat"></div>
 <div class="note"><b>วิธีนับจำนวนข้อ:</b> แบบฝึกเติมคำและจำแนกประเภทแต่ละชุดมีหลายช่อง แต่นับเป็น <b>1 ข้อ</b> และนับว่าตอบถูกเมื่อเติมถูก <b>ครบทุกช่อง</b> · โจทย์แบบเลือกหลายคำตอบก็นับเป็น 1 ข้อ และต้องเลือกถูกครบโดยไม่เลือกตัวเลือกที่ผิด · คลังทั้งหมดจึงมี <b>100 ข้อพอดี</b></div>
@@ -776,7 +776,7 @@ footer.ft b{color:#fff}
 <div class="scroll"><table class="t" id="score-tbl"><thead><tr><th>วันที่–เวลา</th><th>โหมด</th><th>ปรนัย /10</th><th>เติมคำ /5</th><th>รวม /15</th><th>ส่งครู</th></tr></thead><tbody></tbody></table></div>
 <p id="score-empty" class="note">ยังไม่มีประวัติ ทำสนามสอบจำลองแล้วคะแนนจะขึ้นที่นี่</p>
 </div>
-<div class="panel">
+<div class="panel" style="display:none">
 <h3><svg><use href="#i-check"/></svg>ประวัติการฝึก</h3>
 <div class="hist"><div class="hist-stats" id="hist"></div><button class="btn b-ghost" id="clear-hist">ล้างประวัติการฝึก</button></div>
 </div>
