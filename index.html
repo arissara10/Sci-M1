@@ -715,11 +715,11 @@ table.t tr:nth-child(even) td{background:var(--panel)}
 .pal button.bad{background:var(--soft-r);border-color:var(--red);color:var(--red)}
 .part-h{font-size:15px;font-weight:600;color:var(--mut);margin:10px 0 0}
 .score-tbl td,.score-tbl th{text-align:center}
-.pf{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1.4fr) auto;gap:12px;align-items:end}
+.pf{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:end}
 .pf label{display:grid;gap:4px;font-weight:600;font-size:15px}
 .pf input,.pf select{min-height:50px;border-radius:12px;border:2px solid var(--line);background:var(--card);padding:8px 12px;font-size:16px}
 .pf input:focus,.pf select:focus{border-color:var(--sky);outline:none}
-@media(max-width:760px){.pf{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.pf label:first-child,.pf button{grid-column:1/-1}}
+@media(max-width:560px){.pf{grid-template-columns:minmax(0,1fr)}}
 #score-tbl td,#score-tbl th{text-align:center;white-space:nowrap}
 .sent{color:var(--green);font-weight:600}.wait{color:#A16207;font-weight:600}
 .tf{display:flex;gap:8px;flex:0 0 auto}
@@ -745,11 +745,9 @@ footer.ft b{color:#fff}
 <div id="pr-menu">
 <div class="panel" id="profile-panel">
 <h3><svg><use href="#i-pen"/></svg>ข้อมูลนักเรียน</h3>
-<p style="margin:0 0 12px;color:var(--mut);font-size:15.5px">กรอกก่อนทำสนามสอบจำลอง คะแนนโหมด “เหมือนจริง” จะส่งให้ครูโดยระบบจับคู่กับรายชื่อในห้องให้อัตโนมัติ</p>
+<p style="margin:0 0 12px;color:var(--mut);font-size:15.5px">พิมพ์ <b>ชื่อและนามสกุล</b> ให้ตรงกับรายชื่อของโรงเรียน (ไม่ต้องใส่ เด็กชาย/เด็กหญิง) คะแนนโหมด “เหมือนจริง” จะส่งให้ครูอัตโนมัติ</p>
 <form id="pf" class="pf">
-<label>ห้อง<select id="st-room" required><option value="">— เลือกห้อง —</option></select></label>
-<label>เลขที่<input id="st-no" inputmode="numeric" placeholder="เช่น 12" required></label>
-<label>เลขประจำตัว 5 หลัก<input id="st-sid" inputmode="numeric" maxlength="5" placeholder="เช่น 37940" required></label>
+<label>ชื่อ–นามสกุล<input id="st-name" autocomplete="name" placeholder="เช่น ปาลิตา ชุดไม้หอม" required></label>
 <button class="btn b-blue" type="submit">บันทึกข้อมูล</button>
 </form>
 <p id="pf-now" style="margin:10px 0 0;font-weight:600"></p>
@@ -1301,17 +1299,15 @@ function setFs(c) { document.body.classList.remove('zl', 'zx'); if (c) document.
 $$('.fsz button').forEach(b => b.onclick = () => setFs(b.dataset.fs));
 
 /* ---------- student profile & scores ---------- */
-const ROOMS = {'ม.1/2': 34, 'ม.1/3': 38, 'ม.1/4': 39, 'ม.1/5': 38, 'ม.1/6': 37};
-$('#st-room').insertAdjacentHTML('beforeend', Object.keys(ROOMS).map(r => `<option>${r}</option>`).join(''));
-const pfText = p => p && p.sid ? `ห้อง ${p.room} · เลขที่ ${p.no} · เลขประจำตัว ${p.sid}` : '';
+const pfText = p => p && p.name ? p.name : '';
 function renderProfile() {
-  const p = store.profile && store.profile.sid ? store.profile : null;
-  if (p) { $('#st-room').value = p.room; $('#st-no').value = p.no; $('#st-sid').value = p.sid; }
-  $('#pf-now').innerHTML = p ? `<span class="sent">✓ บันทึกแล้ว:</span> ${escH(pfText(p))}` : '<span class="wait">ยังไม่ได้กรอกข้อมูล</span>';
+  const p = store.profile && store.profile.name ? store.profile : null;
+  if (p) $('#st-name').value = p.name;
+  $('#pf-now').innerHTML = p ? `<span class="sent">✓ บันทึกแล้ว:</span> ${escH(p.name)}` : '<span class="wait">ยังไม่ได้กรอกชื่อ</span>';
 }
-$('#pf').addEventListener('submit', e => { e.preventDefault(); const room = $('#st-room').value, no = +$('#st-no').value.trim(), sid = $('#st-sid').value.trim();
-  if (!ROOMS[room]) { toast('เลือกห้องก่อน'); return; } if (!Number.isInteger(no) || no < 1 || no > ROOMS[room]) { toast(`เลขที่ต้องอยู่ระหว่าง 1–${ROOMS[room]}`); return; } if (!/^\d{5}$/.test(sid)) { toast('เลขประจำตัวต้องเป็นตัวเลข 5 หลัก'); return; }
-  store.profile = {room, no, sid}; save(); renderProfile(); toast('บันทึกข้อมูลนักเรียนแล้ว'); });
+$('#pf').addEventListener('submit', e => { e.preventDefault(); const name = $('#st-name').value.trim().replace(/\s+/g, ' ');
+  if (name.replace(/^(เด็กชาย|เด็กหญิง|ด\.\s?ช\.|ด\.\s?ญ\.|นางสาว|นาย)\s*/, '').length < 2) { toast('พิมพ์ชื่อและนามสกุลของนักเรียน'); return; }
+  store.profile = {name}; save(); renderProfile(); toast('บันทึกชื่อแล้ว'); });
 const sentLabel = s => s.sent === 'practice' ? '<span style="color:var(--mut)">ฝึก (ไม่ส่ง)</span>' : s.sent === true ? '<span class="sent">ส่งแล้ว</span>' : s.sent === 'local' ? '<span style="color:var(--mut)">เก็บในเครื่อง</span>' : '<span class="wait">รอส่ง</span>';
 function renderScores() {
   const sc = store.scores, tb = $('#score-tbl tbody');
@@ -1322,7 +1318,7 @@ function renderScores() {
 function sendScore(s) {
   if (s.sent === 'practice') return Promise.resolve();
   if (!SHEET_URL) { s.sent = 'local'; save(); return Promise.resolve(); }
-  const body = JSON.stringify({time: new Date(s.t).toISOString(), sid: s.sid, no: s.no, room: s.room, mode: s.mode, part1: s.p1, part2: s.p2, total: s.total, percent: s.pct, used: s.used, weak: s.weak});
+  const body = JSON.stringify({time: new Date(s.t).toISOString(), name: s.name, mode: s.mode, part1: s.p1, part2: s.p2, total: s.total, percent: s.pct, used: s.used, weak: s.weak});
   return fetch(SHEET_URL, {method: 'POST', mode: 'no-cors', headers: {'Content-Type': 'text/plain;charset=utf-8'}, body}).then(() => { s.sent = true; save(); }).catch(() => { s.sent = false; save(); });
 }
 function flushScores() { const p = store.scores.filter(s => s.sent === false || (s.sent === 'local' && SHEET_URL)); if (!p.length) return; Promise.all(p.map(sendScore)).then(() => { if (!sess && !exam) renderScores(); }); }
@@ -1513,7 +1509,7 @@ function finish() {
 let exam = null, timerId = null;
 const MOCK_DIST = {1: 13, 2: 7, 3: 11, 4: 4, 5: 5};
 function startExam(instant) {
-  if (!(store.profile && store.profile.sid)) { $('#profile-panel').scrollIntoView({behavior: 'smooth', block: 'center'}); $('#st-room').focus(); toast('กรอกห้อง เลขที่ และเลขประจำตัวก่อนเริ่มสอบจำลอง'); return; }
+  if (!(store.profile && store.profile.name)) { $('#profile-panel').scrollIntoView({behavior: 'smooth', block: 'center'}); $('#st-name').focus(); toast('พิมพ์ชื่อและนามสกุลก่อนเริ่มสอบจำลอง'); return; }
   sess = null;
   let mc = [];
   for (const c in MOCK_DIST) mc = mc.concat(shuffle(QB.filter(q => q.c == c && !q.type).map(q => q.id)).slice(0, MOCK_DIST[c]));
@@ -1599,8 +1595,8 @@ function submitExam() {
   exam.result = {mcOk, p2, p2max};
   const f2 = v => (Math.round(v * 100) / 100).toString();
   store.hist.push({t: Date.now(), m: 'สอบจำลอง', mock: 1, score: f2(total)}); store.hist = store.hist.slice(-50);
-  const pf = store.profile || {sid: '-', no: '-', room: '-'};
-  const entry = {t: Date.now(), sid: pf.sid, no: pf.no, room: pf.room, mode: exam.instant ? 'เฉลยทันที' : 'เหมือนจริง', p1: f2(s1), p2: f2(s2), total: f2(total), pct: Math.round(total / 15 * 100), used: fmt(used * 1000), weak: '', sent: exam.instant ? 'practice' : false};
+  const pf = store.profile || {name: '-'};
+  const entry = {t: Date.now(), name: pf.name, mode: exam.instant ? 'เฉลยทันที' : 'เหมือนจริง', p1: f2(s1), p2: f2(s2), total: f2(total), pct: Math.round(total / 15 * 100), used: fmt(used * 1000), weak: '', sent: exam.instant ? 'practice' : false};
   store.scores.push(entry); store.scores = store.scores.slice(-100); save();
   const sendP = sendScore(entry);
   const weak = {}; exam.mc.forEach(id => { if (!mcOk.includes(id)) { const c = byId[id].c; weak[c] = (weak[c] || 0) + 1; } });
