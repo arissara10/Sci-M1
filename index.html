@@ -715,10 +715,10 @@ table.t tr:nth-child(even) td{background:var(--panel)}
 .pal button.bad{background:var(--soft-r);border-color:var(--red);color:var(--red)}
 .part-h{font-size:15px;font-weight:600;color:var(--mut);margin:10px 0 0}
 .score-tbl td,.score-tbl th{text-align:center}
-.pf{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr) auto;gap:12px;align-items:end}
+.pf{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1.4fr) auto;gap:12px;align-items:end}
 .pf label{display:grid;gap:4px;font-weight:600;font-size:15px}
-.pf input{min-height:50px;border-radius:12px;border:2px solid var(--line);background:var(--card);padding:8px 12px;font-size:16px}
-.pf input:focus{border-color:var(--sky);outline:none}
+.pf input,.pf select{min-height:50px;border-radius:12px;border:2px solid var(--line);background:var(--card);padding:8px 12px;font-size:16px}
+.pf input:focus,.pf select:focus{border-color:var(--sky);outline:none}
 @media(max-width:760px){.pf{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.pf label:first-child,.pf button{grid-column:1/-1}}
 #score-tbl td,#score-tbl th{text-align:center;white-space:nowrap}
 .sent{color:var(--green);font-weight:600}.wait{color:#A16207;font-weight:600}
@@ -745,18 +745,18 @@ footer.ft b{color:#fff}
 <div id="pr-menu">
 <div class="panel" id="profile-panel">
 <h3><svg><use href="#i-pen"/></svg>ข้อมูลนักเรียน</h3>
-<p style="margin:0 0 12px;color:var(--mut);font-size:15.5px">กรอกก่อนทำสนามสอบจำลอง คะแนนจะบันทึกในเครื่องนี้และส่งให้ครู</p>
+<p style="margin:0 0 12px;color:var(--mut);font-size:15.5px">กรอกก่อนทำสนามสอบจำลอง คะแนนโหมด “เหมือนจริง” จะส่งให้ครูโดยระบบจับคู่กับรายชื่อในห้องให้อัตโนมัติ</p>
 <form id="pf" class="pf">
-<label>ชื่อ–นามสกุล<input id="st-name" autocomplete="name" placeholder="เช่น ด.ญ.ใจดี มีสุข" required></label>
+<label>ห้อง<select id="st-room" required><option value="">— เลือกห้อง —</option></select></label>
 <label>เลขที่<input id="st-no" inputmode="numeric" placeholder="เช่น 12" required></label>
-<label>ห้อง<input id="st-room" placeholder="เช่น ม.1/3" required></label>
+<label>เลขประจำตัว 5 หลัก<input id="st-sid" inputmode="numeric" maxlength="5" placeholder="เช่น 37940" required></label>
 <button class="btn b-blue" type="submit">บันทึกข้อมูล</button>
 </form>
 <p id="pf-now" style="margin:10px 0 0;font-weight:600"></p>
 </div>
 <div class="panel">
 <h3><svg><use href="#i-target"/></svg>สนามสอบจำลอง</h3>
-<p style="margin:0 0 12px">จำลองโครงสร้างข้อสอบกลางภาค: <b>ปรนัย 40 ข้อ (ข้อละ 0.25 คะแนน = 10 คะแนน)</b> + <b>เติมคำและประยุกต์ใช้ 3 ข้อใหญ่ (2 + 2 + 1 = 5 คะแนน)</b> · ปรนัยแบ่งตามตัวชี้วัด ม.1/4 และ ม.1/7 อย่างละ 20 ข้อ · คะแนนเต็ม <b>15 คะแนน</b> · เวลา <b>60 นาที</b> · เลือกได้ว่าจะให้เฉลยทันทีหรือเฉลยหลังส่งคำตอบ</p>
+<p style="margin:0 0 12px">จำลองโครงสร้างข้อสอบกลางภาค: <b>ปรนัย 40 ข้อ (ข้อละ 0.25 คะแนน = 10 คะแนน)</b> + <b>เติมคำและประยุกต์ใช้ 3 ข้อใหญ่ (2 + 2 + 1 = 5 คะแนน)</b> · ปรนัยแบ่งตามตัวชี้วัด ม.1/4 และ ม.1/7 อย่างละ 20 ข้อ · คะแนนเต็ม <b>15 คะแนน</b> · เวลา <b>60 นาที</b> · เลือกได้ว่าจะให้เฉลยทันทีหรือเฉลยหลังส่งคำตอบ · <b>ส่งคะแนนให้ครูเฉพาะโหมดเหมือนจริง</b></p>
 <div style="display:flex;flex-wrap:wrap;gap:10px"><button class="btn b-pri" id="start-exam-instant"><svg><use href="#i-check"/></svg>สอบจำลองแบบเฉลยทันที</button><button class="btn b-ghost" id="start-exam"><svg><use href="#i-clock"/></svg>สอบจำลองเหมือนจริง (เฉลยหลังส่ง)</button></div><p style="font-size:14.5px;color:var(--mut);margin:10px 0 0"><b>เฉลยทันที:</b> ตอบแต่ละข้อแล้วเห็นเฉลยและคำอธิบายทันที · <b>เหมือนจริง:</b> ไม่แสดงเฉลยจนกว่าจะส่งคำตอบ</p>
 </div>
 <div class="panel">
@@ -1301,14 +1301,18 @@ function setFs(c) { document.body.classList.remove('zl', 'zx'); if (c) document.
 $$('.fsz button').forEach(b => b.onclick = () => setFs(b.dataset.fs));
 
 /* ---------- student profile & scores ---------- */
-const pfText = p => p ? `${p.name} · เลขที่ ${p.no} · ห้อง ${p.room}` : '';
+const ROOMS = {'ม.1/2': 34, 'ม.1/3': 38, 'ม.1/4': 39, 'ม.1/5': 38, 'ม.1/6': 37};
+$('#st-room').insertAdjacentHTML('beforeend', Object.keys(ROOMS).map(r => `<option>${r}</option>`).join(''));
+const pfText = p => p && p.sid ? `ห้อง ${p.room} · เลขที่ ${p.no} · เลขประจำตัว ${p.sid}` : '';
 function renderProfile() {
-  const p = store.profile;
-  if (p) { $('#st-name').value = p.name; $('#st-no').value = p.no; $('#st-room').value = p.room; }
+  const p = store.profile && store.profile.sid ? store.profile : null;
+  if (p) { $('#st-room').value = p.room; $('#st-no').value = p.no; $('#st-sid').value = p.sid; }
   $('#pf-now').innerHTML = p ? `<span class="sent">✓ บันทึกแล้ว:</span> ${escH(pfText(p))}` : '<span class="wait">ยังไม่ได้กรอกข้อมูล</span>';
 }
-$('#pf').addEventListener('submit', e => { e.preventDefault(); const name = $('#st-name').value.trim(), no = $('#st-no').value.trim(), room = $('#st-room').value.trim(); if (!name || !no || !room) { toast('กรอกให้ครบทั้งชื่อ เลขที่ และห้อง'); return; } store.profile = {name, no, room}; save(); renderProfile(); toast('บันทึกข้อมูลนักเรียนแล้ว'); });
-const sentLabel = s => s.sent === true ? '<span class="sent">ส่งแล้ว</span>' : s.sent === 'local' ? '<span style="color:var(--mut)">เก็บในเครื่อง</span>' : '<span class="wait">รอส่ง</span>';
+$('#pf').addEventListener('submit', e => { e.preventDefault(); const room = $('#st-room').value, no = +$('#st-no').value.trim(), sid = $('#st-sid').value.trim();
+  if (!ROOMS[room]) { toast('เลือกห้องก่อน'); return; } if (!Number.isInteger(no) || no < 1 || no > ROOMS[room]) { toast(`เลขที่ต้องอยู่ระหว่าง 1–${ROOMS[room]}`); return; } if (!/^\d{5}$/.test(sid)) { toast('เลขประจำตัวต้องเป็นตัวเลข 5 หลัก'); return; }
+  store.profile = {room, no, sid}; save(); renderProfile(); toast('บันทึกข้อมูลนักเรียนแล้ว'); });
+const sentLabel = s => s.sent === 'practice' ? '<span style="color:var(--mut)">ฝึก (ไม่ส่ง)</span>' : s.sent === true ? '<span class="sent">ส่งแล้ว</span>' : s.sent === 'local' ? '<span style="color:var(--mut)">เก็บในเครื่อง</span>' : '<span class="wait">รอส่ง</span>';
 function renderScores() {
   const sc = store.scores, tb = $('#score-tbl tbody');
   $('#score-empty').hidden = !!sc.length; $('#score-tbl').hidden = !sc.length;
@@ -1316,8 +1320,9 @@ function renderScores() {
   if (sc.length) { const tots = sc.map(s => +s.total); $('#score-sum').innerHTML = `<span>ทำแล้ว <b>${sc.length}</b> ครั้ง</span><span>สูงสุด <b>${Math.max(...tots)}</b>/15</span><span>เฉลี่ย <b>${(tots.reduce((a, b) => a + b, 0) / tots.length).toFixed(2)}</b>/15</span><span>ล่าสุด <b>${tots[tots.length - 1]}</b>/15</span>`; } else $('#score-sum').innerHTML = '';
 }
 function sendScore(s) {
+  if (s.sent === 'practice') return Promise.resolve();
   if (!SHEET_URL) { s.sent = 'local'; save(); return Promise.resolve(); }
-  const body = JSON.stringify({time: new Date(s.t).toISOString(), name: s.name, no: s.no, room: s.room, mode: s.mode, part1: s.p1, part2: s.p2, total: s.total, percent: s.pct, used: s.used, weak: s.weak});
+  const body = JSON.stringify({time: new Date(s.t).toISOString(), sid: s.sid, no: s.no, room: s.room, mode: s.mode, part1: s.p1, part2: s.p2, total: s.total, percent: s.pct, used: s.used, weak: s.weak});
   return fetch(SHEET_URL, {method: 'POST', mode: 'no-cors', headers: {'Content-Type': 'text/plain;charset=utf-8'}, body}).then(() => { s.sent = true; save(); }).catch(() => { s.sent = false; save(); });
 }
 function flushScores() { const p = store.scores.filter(s => s.sent === false || (s.sent === 'local' && SHEET_URL)); if (!p.length) return; Promise.all(p.map(sendScore)).then(() => { if (!sess && !exam) renderScores(); }); }
@@ -1508,7 +1513,7 @@ function finish() {
 let exam = null, timerId = null;
 const MOCK_DIST = {1: 13, 2: 7, 3: 11, 4: 4, 5: 5};
 function startExam(instant) {
-  if (!store.profile) { $('#profile-panel').scrollIntoView({behavior: 'smooth', block: 'center'}); $('#st-name').focus(); toast('กรอกชื่อ เลขที่ และห้องก่อนเริ่มสอบจำลอง'); return; }
+  if (!(store.profile && store.profile.sid)) { $('#profile-panel').scrollIntoView({behavior: 'smooth', block: 'center'}); $('#st-room').focus(); toast('กรอกห้อง เลขที่ และเลขประจำตัวก่อนเริ่มสอบจำลอง'); return; }
   sess = null;
   let mc = [];
   for (const c in MOCK_DIST) mc = mc.concat(shuffle(QB.filter(q => q.c == c && !q.type).map(q => q.id)).slice(0, MOCK_DIST[c]));
@@ -1594,8 +1599,8 @@ function submitExam() {
   exam.result = {mcOk, p2, p2max};
   const f2 = v => (Math.round(v * 100) / 100).toString();
   store.hist.push({t: Date.now(), m: 'สอบจำลอง', mock: 1, score: f2(total)}); store.hist = store.hist.slice(-50);
-  const pf = store.profile || {name: '-', no: '-', room: '-'};
-  const entry = {t: Date.now(), name: pf.name, no: pf.no, room: pf.room, mode: exam.instant ? 'เฉลยทันที' : 'เหมือนจริง', p1: f2(s1), p2: f2(s2), total: f2(total), pct: Math.round(total / 15 * 100), used: fmt(used * 1000), weak: '', sent: false};
+  const pf = store.profile || {sid: '-', no: '-', room: '-'};
+  const entry = {t: Date.now(), sid: pf.sid, no: pf.no, room: pf.room, mode: exam.instant ? 'เฉลยทันที' : 'เหมือนจริง', p1: f2(s1), p2: f2(s2), total: f2(total), pct: Math.round(total / 15 * 100), used: fmt(used * 1000), weak: '', sent: exam.instant ? 'practice' : false};
   store.scores.push(entry); store.scores = store.scores.slice(-100); save();
   const sendP = sendScore(entry);
   const weak = {}; exam.mc.forEach(id => { if (!mcOk.includes(id)) { const c = byId[id].c; weak[c] = (weak[c] || 0) + 1; } });
@@ -1605,7 +1610,7 @@ function submitExam() {
     MOCK2.map((m, k) => `<div class="qcard" id="rv${40 + k}" style="margin-bottom:14px"><h3 style="font-size:20px">ข้อ ${41 + k}. ${m.title}</h3><p class="qtext">${m.q}</p>${p2Body(m, exam.p2[m.id], true)}<div class="fb ${p2[k] === p2max[k] ? 'ok' : 'bad'}"><h4>ได้ ${f2(p2[k])} จาก ${f2(p2max[k])} คะแนน</h4><p><b>เฉลยอธิบาย:</b> ${m.e}</p></div></div>`).join('');
   $('#pr-run').innerHTML = `<div class="panel">
     <h3><svg><use href="#i-target"/></svg>ผลสอบจำลอง</h3>
-    <p style="margin:0 0 6px;font-weight:600">${escH(pfText(store.profile))} · โหมด${entry.mode}</p><p id="send-st" class="wait" style="margin:0">${SHEET_URL ? 'กำลังส่งคะแนนให้ครู…' : 'บันทึกคะแนนไว้ในประวัติของเครื่องนี้แล้ว'}</p>
+    <p style="margin:0 0 6px;font-weight:600">${escH(pfText(store.profile))} · โหมด${entry.mode}</p><p id="send-st" class="wait" style="margin:0">${exam.instant ? 'โหมดฝึก: บันทึกไว้ในประวัติของเครื่องนี้ ไม่ส่งให้ครู' : SHEET_URL ? 'กำลังส่งคะแนนให้ครู…' : 'บันทึกคะแนนไว้ในประวัติของเครื่องนี้แล้ว'}</p>
     <div class="res-big"><div><b style="color:var(--blue)">${f2(total)}</b><span>คะแนนรวม / 15</span></div><div><b>${Math.round(total / 15 * 100)}%</b><span>ร้อยละคะแนน</span></div><div><b style="color:var(--green)">${mcOk.length}</b><span>ปรนัยถูก / 40</span></div><div><b>${fmt(used * 1000)}</b><span>เวลาที่ใช้ (นาที:วินาที)</span></div></div>
     <div class="scroll"><table class="t score-tbl"><thead><tr><th>ส่วน</th><th>คะแนนที่ได้</th><th>คะแนนเต็ม</th></tr></thead><tbody>
     <tr><td>ตอนที่ 1 ปรนัย 40 ข้อ (${mcOk.length} × 0.25)</td><td>${f2(s1)}</td><td>10</td></tr>
@@ -1616,7 +1621,7 @@ function submitExam() {
     <div class="qnav" style="justify-content:flex-start"><button class="btn b-pri" data-x="again">สอบจำลองอีกครั้ง (สุ่มชุดใหม่)</button><button class="btn b-blue" data-x="menu">กลับไปเลือกโหมดฝึก</button></div></div>
     <h3 style="margin:24px 0 12px;font-size:22px">เฉลยละเอียดทุกข้อ</h3>${review}`;
   scrollTo(0, 0);
-  sendP.then(() => { const el = $('#send-st'); if (!el || !SHEET_URL) return; el.className = entry.sent === true ? 'sent' : 'wait'; el.textContent = entry.sent === true ? '✓ ส่งคะแนนให้ครูแล้ว' : 'ยังส่งไม่ได้ (ไม่มีอินเทอร์เน็ต) ระบบจะส่งให้อัตโนมัติเมื่อออนไลน์'; });
+  sendP.then(() => { const el = $('#send-st'); if (!el || !SHEET_URL || entry.sent === 'practice') return; el.className = entry.sent === true ? 'sent' : 'wait'; el.textContent = entry.sent === true ? '✓ ส่งคะแนนให้ครูแล้ว' : 'ยังส่งไม่ได้ (ไม่มีอินเทอร์เน็ต) ระบบจะส่งให้อัตโนมัติเมื่อออนไลน์'; });
 }
 
 /* ---------- init ---------- */
