@@ -754,7 +754,7 @@ footer.ft b{color:#fff}
 </div>
 <div class="panel">
 <h3><svg><use href="#i-target"/></svg>สนามสอบจำลอง</h3>
-<p style="margin:0 0 12px">จำลองโครงสร้างข้อสอบกลางภาค: <b>ปรนัย 40 ข้อ (ข้อละ 0.25 คะแนน = 10 คะแนน)</b> + <b>เติมคำและประยุกต์ใช้ 3 ข้อใหญ่ (2 + 2 + 1 = 5 คะแนน)</b> · ปรนัยแบ่งตามตัวชี้วัด ม.1/4 และ ม.1/7 อย่างละ 20 ข้อ · คะแนนเต็ม <b>15 คะแนน</b> · เวลา <b>60 นาที</b> · เลือกได้ว่าจะให้เฉลยทันทีหรือเฉลยหลังส่งคำตอบ · <b>ส่งคะแนนให้ครูเฉพาะโหมดเหมือนจริง</b></p>
+<p style="margin:0 0 12px">ฉบับย่อ: <b>ปรนัย 20 ข้อ (ข้อละ 0.5 คะแนน = 10 คะแนน)</b> + <b>เติมคำและประยุกต์ใช้ 3 ข้อใหญ่ (2 + 2 + 1 = 5 คะแนน)</b> · ปรนัยแบ่งตามตัวชี้วัด ม.1/4 และ ม.1/7 อย่างละ 10 ข้อ · คะแนนเต็ม <b>15 คะแนน</b> · เวลา <b>30 นาที</b> · เลือกได้ว่าจะให้เฉลยทันทีหรือเฉลยหลังส่งคำตอบ · <b>ส่งคะแนนให้ครูเฉพาะโหมดเหมือนจริง</b></p>
 <div style="display:flex;flex-wrap:wrap;gap:10px"><button class="btn b-pri" id="start-exam-instant"><svg><use href="#i-check"/></svg>สอบจำลองแบบเฉลยทันที</button><button class="btn b-ghost" id="start-exam"><svg><use href="#i-clock"/></svg>สอบจำลองเหมือนจริง (เฉลยหลังส่ง)</button></div><p style="font-size:14.5px;color:var(--mut);margin:10px 0 0"><b>เฉลยทันที:</b> ตอบแต่ละข้อแล้วเห็นเฉลยและคำอธิบายทันที · <b>เหมือนจริง:</b> ไม่แสดงเฉลยจนกว่าจะส่งคำตอบ</p>
 </div>
 <div class="panel">
@@ -1507,7 +1507,8 @@ function finish() {
 
 /* ---------- mock exam ---------- */
 let exam = null, timerId = null;
-const MOCK_DIST = {1: 13, 2: 7, 3: 11, 4: 4, 5: 5};
+const MOCK_DIST = {1: 7, 2: 3, 3: 6, 4: 2, 5: 2};
+const NMC = 20, MCP = 0.5, DUR = 30 * 60 * 1000;
 function startExam(instant) {
   if (!(store.profile && store.profile.name)) { $('#profile-panel').scrollIntoView({behavior: 'smooth', block: 'center'}); $('#st-name').focus(); toast('พิมพ์ชื่อและนามสกุลก่อนเริ่มสอบจำลอง'); return; }
   sess = null;
@@ -1515,7 +1516,7 @@ function startExam(instant) {
   for (const c in MOCK_DIST) mc = mc.concat(shuffle(QB.filter(q => q.c == c && !q.type).map(q => q.id)).slice(0, MOCK_DIST[c]));
   mc = shuffle(mc);
   const perm = {}; mc.forEach(id => perm[id] = shuffle(range(byId[id].o.length)));
-  exam = {instant: !!instant, mc, perm, ans: {}, p2: {M1: [], M2: [], M3: []}, idx: 0, end: Date.now() + 60 * 60 * 1000, done: false};
+  exam = {instant: !!instant, mc, perm, ans: {}, p2: {M1: [], M2: [], M3: []}, idx: 0, end: Date.now() + DUR, done: false};
   $('#pr-menu').hidden = true; $('#pr-run').hidden = false;
   clearInterval(timerId); timerId = setInterval(tick, 1000);
   renderExam(); scrollTo(0, 0);
@@ -1535,8 +1536,8 @@ const answeredCount = () => exam.mc.filter(id => exam.ans[id] !== undefined).len
 function palette() {
   const btn = (i, lab, cls) => `<button data-go="${i}" class="${cls}" aria-label="ข้อ ${lab}">${lab}</button>`;
   const res = exam.done ? exam.result : null;
-  return `<p class="part-h">ตอนที่ 1 ปรนัย (40 ข้อ)</p><div class="pal">${exam.mc.map((id, i) => btn(i, i + 1, (res ? (res.mcOk.includes(id) ? 'ok' : 'bad') : (exam.ans[id] !== undefined ? (exam.instant ? (exam.ans[id] === byId[id].a ? 'ok' : 'bad') : 'done') : '')) + (i === exam.idx && !exam.done ? ' cur' : ''))).join('')}</div>
-  <p class="part-h">ตอนที่ 2 เติมคำและประยุกต์ใช้ (3 ข้อใหญ่)</p><div class="pal">${MOCK2.map((m, k) => btn(40 + k, 41 + k, (res ? (res.p2[k] === res.p2max[k] ? 'ok' : 'bad') : (exam.instant && p2Full(m) ? (p2Score(m) === p2Max(m) ? 'ok' : 'bad') : (p2Done(m.id) ? 'done' : ''))) + (40 + k === exam.idx && !exam.done ? ' cur' : ''))).join('')}</div>`;
+  return `<p class="part-h">ตอนที่ 1 ปรนัย (${NMC} ข้อ)</p><div class="pal">${exam.mc.map((id, i) => btn(i, i + 1, (res ? (res.mcOk.includes(id) ? 'ok' : 'bad') : (exam.ans[id] !== undefined ? (exam.instant ? (exam.ans[id] === byId[id].a ? 'ok' : 'bad') : 'done') : '')) + (i === exam.idx && !exam.done ? ' cur' : ''))).join('')}</div>
+  <p class="part-h">ตอนที่ 2 เติมคำและประยุกต์ใช้ (3 ข้อใหญ่)</p><div class="pal">${MOCK2.map((m, k) => btn(NMC + k, NMC + 1 + k, (res ? (res.p2[k] === res.p2max[k] ? 'ok' : 'bad') : (exam.instant && p2Full(m) ? (p2Score(m) === p2Max(m) ? 'ok' : 'bad') : (p2Done(m.id) ? 'done' : ''))) + (NMC + k === exam.idx && !exam.done ? ' cur' : ''))).join('')}</div>`;
 }
 function p2Body(m, picks, reveal) {
   if (m.pick) { const n = m.o.filter((_, j) => picks[j]).length; return `<p style="font-size:15px;color:var(--mut);margin:0 0 10px">เลือกแล้ว ${n}/${m.pick} ข้อ</p><div class="opts">` + m.o.map((o, j) => { const isA = m.a.includes(j), isP = !!picks[j]; let c = isP ? 'sel' : '', mk = ''; if (reveal) { c = isP ? (isA ? 'ok' : 'bad') : (isA ? 'ok' : ''); mk = isP ? (isA ? 'check' : 'x') : (isA ? 'check' : ''); } return `<button class="opt ${c}" data-pk="${j}" ${reveal ? 'disabled' : ''}><span class="L">${j + 1}</span><span>${o}${reveal && isA && !isP ? ' <small>(ควรเลือก)</small>' : ''}</span>${mk ? `<svg class="mk"><use href="#i-${mk}"/></svg>` : ''}</button>`; }).join('') + '</div>'; }
@@ -1544,14 +1545,14 @@ function p2Body(m, picks, reveal) {
   return qBody({id: m.id, type: 'fill', b: m.b}, null, null, picks, reveal);
 }
 function renderExam() {
-  const i = exam.idx, total = 43;
+  const i = exam.idx, total = NMC + 3;
   let body;
-  if (i < 40) {
+  if (i < NMC) {
     const id = exam.mc[i], q = byId[id];
     const p = exam.ans[id], rv = exam.instant && p !== undefined, st = {pick: p, correct: p === q.a};
-    body = `${head(q, i + 1, 40).replace(/<div class="chips">[\s\S]*?<\/div>/, '<div class="chips"><span class="chip">ตอนที่ 1 · ข้อละ 0.25 คะแนน</span></div>')}<div id="qb">${qBody(q, rv ? st : null, exam.perm[id], p, rv)}</div>${rv ? fbBox(q, st, exam.perm[id], false) : ''}`;
+    body = `${head(q, i + 1, NMC).replace(/<div class="chips">[\s\S]*?<\/div>/, '<div class="chips"><span class="chip">ตอนที่ 1 · ข้อละ 0.5 คะแนน</span></div>')}<div id="qb">${qBody(q, rv ? st : null, exam.perm[id], p, rv)}</div>${rv ? fbBox(q, st, exam.perm[id], false) : ''}`;
   } else {
-    const m = MOCK2[i - 40];
+    const m = MOCK2[i - NMC];
     const rv = exam.instant && p2Full(m);
     body = `<div class="chips"><span class="chip">ตอนที่ 2</span></div><h3 style="font-size:20px">ข้อ ${i + 1}. ${m.title}</h3><p class="qtext">${m.q}</p><div id="qb">${p2Body(m, exam.p2[m.id], rv)}</div>${rv ? `<div class="fb ${p2Score(m) === p2Max(m) ? 'ok' : 'bad'}"><h4>ได้ ${p2Score(m)} จาก ${p2Max(m)} คะแนน</h4><p><b>เฉลยอธิบาย:</b> ${m.e}</p></div>` : ''}`;
   }
@@ -1565,22 +1566,22 @@ function renderExam() {
 }
 async function examClick(e) {
   if (exam.done) { const b = e.target.closest('[data-x]'); if (b && b.dataset.x === 'menu') { exam = null; renderMenu(); scrollTo(0, 0); } if (b && b.dataset.x === 'again') startExam(exam.instant); const g = e.target.closest('[data-go]'); if (g) { const el = document.getElementById('rv' + g.dataset.go); if (el) el.scrollIntoView({behavior: 'smooth', block: 'start'}); } return; }
-  const ob = e.target.closest('.opt'); if (ob && exam.idx < 40 && !(exam.instant && exam.ans[exam.mc[exam.idx]] !== undefined)) { exam.ans[exam.mc[exam.idx]] = +ob.dataset.o; renderExam(); return; }
-  const pk = e.target.closest('[data-pk]'); if (pk && exam.idx >= 40 && !(exam.instant && p2Full(MOCK2[exam.idx - 40]))) { const m = MOCK2[exam.idx - 40], j = +pk.dataset.pk, cur = exam.p2[m.id]; const n = m.o.filter((_, k) => cur[k]).length; if (cur[j]) cur[j] = false; else if (n < m.pick) cur[j] = true; else { toast(`เลือกได้ไม่เกิน ${m.pick} ข้อ`); return; } renderExam(); return; }
-  const tf = e.target.closest('[data-tf]'); if (tf) { const m = MOCK2[exam.idx - 40]; exam.p2[m.id][+tf.dataset.tf] = +tf.dataset.v; renderExam(); return; }
+  const ob = e.target.closest('.opt'); if (ob && exam.idx < NMC && !(exam.instant && exam.ans[exam.mc[exam.idx]] !== undefined)) { exam.ans[exam.mc[exam.idx]] = +ob.dataset.o; renderExam(); return; }
+  const pk = e.target.closest('[data-pk]'); if (pk && exam.idx >= NMC && !(exam.instant && p2Full(MOCK2[exam.idx - NMC]))) { const m = MOCK2[exam.idx - NMC], j = +pk.dataset.pk, cur = exam.p2[m.id]; const n = m.o.filter((_, k) => cur[k]).length; if (cur[j]) cur[j] = false; else if (n < m.pick) cur[j] = true; else { toast(`เลือกได้ไม่เกิน ${m.pick} ข้อ`); return; } renderExam(); return; }
+  const tf = e.target.closest('[data-tf]'); if (tf) { const m = MOCK2[exam.idx - NMC]; exam.p2[m.id][+tf.dataset.tf] = +tf.dataset.v; renderExam(); return; }
   const g = e.target.closest('[data-go]'); if (g) { exam.idx = +g.dataset.go; renderExam(); scrollTo({top: 0}); return; }
   const b = e.target.closest('[data-x]'); if (!b || b.disabled) return;
   const x = b.dataset.x;
   if (x === 'prev') { exam.idx--; renderExam(); scrollTo({top: 0}); }
   if (x === 'next') { exam.idx++; renderExam(); scrollTo({top: 0}); }
-  if (x === 'submit') { const left = 43 - answeredCount(); if (await ask('ส่งคำตอบ?', left ? `ยังมีอีก ${left} ข้อที่ยังไม่ได้ตอบหรือตอบไม่ครบ ต้องการส่งเลยหรือไม่` : 'ตรวจทานเรียบร้อยแล้ว ต้องการส่งคำตอบเพื่อดูคะแนนและเฉลยหรือไม่', 'ส่งคำตอบ')) submitExam(); }
+  if (x === 'submit') { const left = NMC + 3 - answeredCount(); if (await ask('ส่งคำตอบ?', left ? `ยังมีอีก ${left} ข้อที่ยังไม่ได้ตอบหรือตอบไม่ครบ ต้องการส่งเลยหรือไม่` : 'ตรวจทานเรียบร้อยแล้ว ต้องการส่งคำตอบเพื่อดูคะแนนและเฉลยหรือไม่', 'ส่งคำตอบ')) submitExam(); }
   if (x === 'quit') { if (await ask('ยกเลิกการสอบ?', 'คำตอบในการสอบครั้งนี้จะไม่ถูกบันทึก', 'ยกเลิกการสอบ', true)) { clearInterval(timerId); exam = null; renderMenu(); scrollTo(0, 0); } }
 }
 function examChange(e) {
-  const sel = e.target.closest('select[data-b]'); if (!sel || exam.done || exam.idx < 40) return;
-  const m = MOCK2[exam.idx - 40]; exam.p2[m.id][+sel.dataset.b] = sel.value === '' ? undefined : +sel.value;
+  const sel = e.target.closest('select[data-b]'); if (!sel || exam.done || exam.idx < NMC) return;
+  const m = MOCK2[exam.idx - NMC]; exam.p2[m.id][+sel.dataset.b] = sel.value === '' ? undefined : +sel.value;
   if (exam.instant && p2Full(m)) { renderExam(); return; }
-  $('#ansc').textContent = `ตอบแล้ว ${answeredCount()}/43 ข้อ`;
+  $('#ansc').textContent = `ตอบแล้ว ${answeredCount()}/${NMC + 3} ข้อ`;
   $$('#pr-run .pal button')[exam.idx].className = (p2Done(m.id) ? 'done' : '') + ' cur';
 }
 function submitExam() {
@@ -1590,8 +1591,8 @@ function submitExam() {
   exam.mc.forEach(id => { if (exam.ans[id] !== undefined) record(id, exam.ans[id] === byId[id].a); });
   const p2 = MOCK2.map(m => m.pick ? m.a.filter(j => exam.p2[m.id][j]).length * 0.25 : m.b.filter((b, i) => exam.p2[m.id][i] === b.a).length * 0.25);
   const p2max = MOCK2.map(m => (m.pick || m.b.length) * 0.25);
-  const s1 = mcOk.length * 0.25, s2 = p2.reduce((a, b) => a + b, 0), total = s1 + s2;
-  const used = Math.min(60 * 60, Math.round((Date.now() - (exam.end - 3600000)) / 1000));
+  const s1 = mcOk.length * MCP, s2 = p2.reduce((a, b) => a + b, 0), total = s1 + s2;
+  const used = Math.min(DUR / 1000, Math.round((Date.now() - (exam.end - DUR)) / 1000));
   exam.result = {mcOk, p2, p2max};
   const f2 = v => (Math.round(v * 100) / 100).toString();
   store.hist.push({t: Date.now(), m: 'สอบจำลอง', mock: 1, score: f2(total)}); store.hist = store.hist.slice(-50);
@@ -1602,14 +1603,14 @@ function submitExam() {
   const weak = {}; exam.mc.forEach(id => { if (!mcOk.includes(id)) { const c = byId[id].c; weak[c] = (weak[c] || 0) + 1; } });
   entry.weak = Object.keys(weak).map(c => CATS[c].n + ' ' + weak[c]).join(', '); save();
   const review = exam.mc.map((id, i) => { const q = byId[id], p = exam.ans[id]; const st = {pick: p, correct: p === q.a};
-    return `<div class="qcard" id="rv${i}" style="margin-bottom:14px">${head(q, i + 1, 40).replace(/<div class="chips">[\s\S]*?<\/div>/, `<div class="chips"><span class="chip">${CATS[q.c].n}</span><span class="chip d${q.d}">${DN[q.d]}</span>${p === undefined ? '<span class="chip d3">ไม่ได้ตอบ</span>' : ''}</div>`)}${qBody(q, st, exam.perm[id], null, true)}${fbBox(q, st, exam.perm[id])}</div>`; }).join('') +
-    MOCK2.map((m, k) => `<div class="qcard" id="rv${40 + k}" style="margin-bottom:14px"><h3 style="font-size:20px">ข้อ ${41 + k}. ${m.title}</h3><p class="qtext">${m.q}</p>${p2Body(m, exam.p2[m.id], true)}<div class="fb ${p2[k] === p2max[k] ? 'ok' : 'bad'}"><h4>ได้ ${f2(p2[k])} จาก ${f2(p2max[k])} คะแนน</h4><p><b>เฉลยอธิบาย:</b> ${m.e}</p></div></div>`).join('');
+    return `<div class="qcard" id="rv${i}" style="margin-bottom:14px">${head(q, i + 1, NMC).replace(/<div class="chips">[\s\S]*?<\/div>/, `<div class="chips"><span class="chip">${CATS[q.c].n}</span><span class="chip d${q.d}">${DN[q.d]}</span>${p === undefined ? '<span class="chip d3">ไม่ได้ตอบ</span>' : ''}</div>`)}${qBody(q, st, exam.perm[id], null, true)}${fbBox(q, st, exam.perm[id])}</div>`; }).join('') +
+    MOCK2.map((m, k) => `<div class="qcard" id="rv${NMC + k}" style="margin-bottom:14px"><h3 style="font-size:20px">ข้อ ${NMC + 1 + k}. ${m.title}</h3><p class="qtext">${m.q}</p>${p2Body(m, exam.p2[m.id], true)}<div class="fb ${p2[k] === p2max[k] ? 'ok' : 'bad'}"><h4>ได้ ${f2(p2[k])} จาก ${f2(p2max[k])} คะแนน</h4><p><b>เฉลยอธิบาย:</b> ${m.e}</p></div></div>`).join('');
   $('#pr-run').innerHTML = `<div class="panel">
     <h3><svg><use href="#i-target"/></svg>ผลสอบจำลอง</h3>
     <p style="margin:0 0 6px;font-weight:600">${escH(pfText(store.profile))} · โหมด${entry.mode}</p><p id="send-st" class="wait" style="margin:0">${exam.instant ? 'โหมดฝึก: บันทึกไว้ในประวัติของเครื่องนี้ ไม่ส่งให้ครู' : SHEET_URL ? 'กำลังส่งคะแนนให้ครู…' : 'บันทึกคะแนนไว้ในประวัติของเครื่องนี้แล้ว'}</p>
-    <div class="res-big"><div><b style="color:var(--blue)">${f2(total)}</b><span>คะแนนรวม / 15</span></div><div><b>${Math.round(total / 15 * 100)}%</b><span>ร้อยละคะแนน</span></div><div><b style="color:var(--green)">${mcOk.length}</b><span>ปรนัยถูก / 40</span></div><div><b>${fmt(used * 1000)}</b><span>เวลาที่ใช้ (นาที:วินาที)</span></div></div>
+    <div class="res-big"><div><b style="color:var(--blue)">${f2(total)}</b><span>คะแนนรวม / 15</span></div><div><b>${Math.round(total / 15 * 100)}%</b><span>ร้อยละคะแนน</span></div><div><b style="color:var(--green)">${mcOk.length}</b><span>ปรนัยถูก / ${NMC}</span></div><div><b>${fmt(used * 1000)}</b><span>เวลาที่ใช้ (นาที:วินาที)</span></div></div>
     <div class="scroll"><table class="t score-tbl"><thead><tr><th>ส่วน</th><th>คะแนนที่ได้</th><th>คะแนนเต็ม</th></tr></thead><tbody>
-    <tr><td>ตอนที่ 1 ปรนัย 40 ข้อ (${mcOk.length} × 0.25)</td><td>${f2(s1)}</td><td>10</td></tr>
+    <tr><td>ตอนที่ 1 ปรนัย ${NMC} ข้อ (${mcOk.length} × 0.5)</td><td>${f2(s1)}</td><td>10</td></tr>
     ${MOCK2.map((m, k) => `<tr><td>ตอนที่ 2 ข้อใหญ่ที่ ${k + 1}</td><td>${f2(p2[k])}</td><td>${f2(p2max[k])}</td></tr>`).join('')}
     <tr><td><b>รวม</b></td><td><b>${f2(total)}</b></td><td><b>15</b></td></tr></tbody></table></div>
     ${Object.keys(weak).length ? `<h4 style="margin:16px 0 6px">หัวข้อที่ควรทบทวน (จากปรนัยที่ผิดหรือไม่ได้ตอบ)</h4><div class="rev-list">${Object.keys(weak).sort((a, b) => weak[b] - weak[a]).map(c => `<div class="rev-item"><span><b>${CATS[c].n}</b> · ${weak[c]} ข้อ</span><a href="#${CATS[c].s}" data-read="${CATS[c].s}">อ่านสรุป →</a></div>`).join('')}</div>` : ''}
