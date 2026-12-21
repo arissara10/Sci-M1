@@ -754,8 +754,8 @@ footer.ft b{color:#fff}
 </div>
 <div class="panel">
 <h3><svg><use href="#i-target"/></svg>สนามสอบจำลอง</h3>
-<p style="margin:0 0 12px">ฉบับย่อ: <b>ปรนัย 20 ข้อ (ข้อละ 0.5 คะแนน = 10 คะแนน)</b> + <b>เติมคำและประยุกต์ใช้ 3 ข้อใหญ่ (2 + 2 + 1 = 5 คะแนน)</b> · ปรนัยแบ่งตามตัวชี้วัด ม.1/4 และ ม.1/7 อย่างละ 10 ข้อ · คะแนนเต็ม <b>15 คะแนน</b> · เวลา <b>30 นาที</b> · เลือกได้ว่าจะให้เฉลยทันทีหรือเฉลยหลังส่งคำตอบ · <b>ส่งคะแนนให้ครูเฉพาะโหมดเหมือนจริง</b></p>
-<div style="display:flex;flex-wrap:wrap;gap:10px"><button class="btn b-pri" id="start-exam-instant"><svg><use href="#i-check"/></svg>สอบจำลองแบบเฉลยทันที</button><button class="btn b-ghost" id="start-exam"><svg><use href="#i-clock"/></svg>สอบจำลองเหมือนจริง (เฉลยหลังส่ง)</button></div><p style="font-size:14.5px;color:var(--mut);margin:10px 0 0"><b>เฉลยทันที:</b> ตอบแต่ละข้อแล้วเห็นเฉลยและคำอธิบายทันที · <b>เหมือนจริง:</b> ไม่แสดงเฉลยจนกว่าจะส่งคำตอบ</p>
+<p style="margin:0 0 12px">ฉบับย่อ: <b>ปรนัย 20 ข้อ (ข้อละ 0.5 คะแนน = 10 คะแนน)</b> + <b>เติมคำและประยุกต์ใช้ 3 ข้อใหญ่ (2 + 2 + 1 = 5 คะแนน)</b> · ปรนัยแบ่งตามตัวชี้วัด ม.1/4 และ ม.1/7 อย่างละ 10 ข้อ · คะแนนเต็ม <b>15 คะแนน</b> · เวลา <b>30 นาที</b> · ไม่แสดงเฉลยระหว่างสอบ ส่งคำตอบแล้วจึงเห็นคะแนนและเฉลย · <b>คะแนนส่งให้ครูอัตโนมัติ</b></p>
+<div style="display:flex;flex-wrap:wrap;gap:10px"><button class="btn b-pri" id="start-exam"><svg><use href="#i-clock"/></svg>เริ่มทำแบบทดสอบเสมือนจริง (30 นาที)</button></div>
 </div>
 <div class="panel">
 <h3><svg><use href="#i-pen"/></svg>ฝึกแบบสุ่มและทั้งหมด</h3>
@@ -1359,7 +1359,6 @@ function renderMenu() {
 $('#pr-menu').addEventListener('click', e => { const b = e.target.closest('[data-mode]'); if (b) startMode(b.dataset.mode); });
 $('#clear-hist').onclick = async () => { if (await ask('ล้างประวัติการฝึก?', 'ความคืบหน้า สถิติ และรายการข้อที่ตอบผิดทั้งหมดในเครื่องนี้จะถูกลบ และกู้คืนไม่ได้', 'ล้างประวัติ', true)) { store = {wrong: [], stats: {}, hist: []}; save(); renderMenu(); toast('ล้างประวัติเรียบร้อยแล้ว'); } };
 $('#start-exam').onclick = () => startExam(false);
-$('#start-exam-instant').onclick = () => startExam(true);
 
 /* ---------- practice session ---------- */
 let sess = null;
