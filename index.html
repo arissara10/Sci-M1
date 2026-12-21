@@ -232,17 +232,24 @@ header.top .wrap{display:flex;align-items:center;gap:12px;min-height:64px}
 .chap-title .num{width:64px;height:64px;border-radius:18px;display:grid;place-items:center;font-size:30px;font-weight:700;color:#fff;flex:none}
 .chap-title h2{font-size:clamp(24px,3.4vw,34px);margin:0}
 .chap-title p{margin:0;color:var(--mut);font-size:15.5px}
-.sec{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(18px,3vw,30px);margin-bottom:22px}
+@media(max-width:640px){.chap-title{flex-direction:column;align-items:flex-start;gap:10px}.chap-title .num{width:52px;height:52px;font-size:26px}}
+.sec{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,3.4vw,38px);margin-bottom:28px}
+.zl #chaps,.zl #pr-run{zoom:1.12}.zx #chaps,.zx #pr-run{zoom:1.25}
+.fsz{display:flex;gap:6px;align-items:center}
+.fsz button{min-width:50px;min-height:50px;border-radius:14px;border:2px solid rgba(255,255,255,.3);background:transparent;color:#fff;font-weight:700}
+.fsz button.on{background:#fff;color:var(--navy)}
 .sec>h3{font-size:clamp(21px,2.6vw,26px);display:flex;gap:10px;align-items:baseline}
 .sec>h3 .n{color:var(--orange);font-weight:700;flex:none}
 .sec h4{font-size:18.5px;margin:22px 0 8px;color:var(--blue)}
-.sec p{margin:0 0 12px}
+.sec p{margin:0 0 14px;line-height:1.9}
+.sec p,.sec ul,.sec ol,.sec .chain{max-width:46em}
+.sec>h3{padding-bottom:12px;border-bottom:2px solid var(--line);margin-bottom:18px}
 .sec ul,.sec ol{margin:0 0 12px;padding-left:24px}
-.sec li{margin:3px 0}
+.sec li{margin:8px 0;line-height:1.8}
 .k{color:var(--blue);font-weight:600}.h{color:#EA580C;font-weight:600}.c{color:#0284C7;font-weight:600}
 .fig{background:var(--panel);border-radius:18px;padding:14px;margin:14px 0 16px}
 .fig figcaption{font-size:14.5px;color:var(--mut);text-align:center;margin-top:8px}
-.bx{border-radius:16px;padding:14px 18px 12px;margin:14px 0;border:1px solid;font-size:16.5px}
+.bx{border-radius:16px;padding:16px 20px 14px;margin:20px 0;border:1px solid;font-size:17px;line-height:1.85}
 .bx .bt{display:flex;align-items:center;gap:8px;font-weight:700;font-size:14.5px;letter-spacing:.3px;margin-bottom:6px}
 .bx .bt svg{width:19px;height:19px}
 .bx p:last-child,.bx ul:last-child{margin-bottom:0}
@@ -259,8 +266,8 @@ header.top .wrap{display:flex;align-items:center;gap:12px;min-height:64px}
 @media(max-width:760px){.two,.three{grid-template-columns:minmax(0,1fr)}}
 .mini{background:var(--panel);border-radius:16px;padding:16px}
 .mini h5{font-size:17px;margin:0 0 6px}
-.mini p{font-size:15.5px;margin:0 0 6px}
-table.t{width:100%;border-collapse:separate;border-spacing:0;font-size:15.5px;margin:12px 0;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.mini p{font-size:16.5px;margin:0 0 6px;line-height:1.8}
+table.t{width:100%;border-collapse:separate;border-spacing:0;font-size:16.5px;line-height:1.7;margin:12px 0;border:1px solid var(--line);border-radius:14px;overflow:hidden}
 table.t th{background:var(--navy);color:#fff;font-weight:600;padding:11px 12px;text-align:left;vertical-align:top}
 table.t td{padding:10px 12px;border-top:1px solid var(--line);vertical-align:top;background:var(--card)}
 table.t tr:nth-child(even) td{background:var(--panel)}
@@ -268,8 +275,8 @@ table.t tr:nth-child(even) td{background:var(--panel)}
 .app-card{background:var(--panel);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:6px}
 .app-card h5{font-size:18px;margin:0;display:flex;gap:8px;align-items:center}
 .app-card h5 .dot{width:10px;height:10px;border-radius:50%;background:var(--orange);flex:none}
-.app-card p{margin:0;font-size:15.5px}
-.app-card .why{font-size:15px;color:var(--mut)}
+.app-card p{margin:0;font-size:16.5px;line-height:1.8}
+.app-card .why{font-size:16px;color:var(--mut)}
 .chain{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
 .chain span{background:var(--soft-b);color:var(--blue);border-radius:99px;padding:6px 14px;font-weight:600;font-size:15px}
 .chain i{font-style:normal;color:var(--mut)}
@@ -289,6 +296,7 @@ table.t tr:nth-child(even) td{background:var(--panel)}
 <div class="sbar">
 <div class="srch"><svg><use href="#i-search"/></svg><input id="q" type="search" placeholder="ค้นหาคำศัพท์หรือหัวข้อ เช่น ฉนวน, ลมทะเล, ความหนาแน่น" autocomplete="off" aria-label="ค้นหาคำศัพท์หรือหัวข้อ"><div id="sres" role="listbox"></div></div>
 <div class="chsw" role="tablist"><button data-ch="ch1" class="on" role="tab">บทที่ 1</button><button data-ch="ch2" role="tab">บทที่ 2</button></div>
+<div class="fsz" aria-label="ขนาดตัวอักษร"><button data-fs="" class="on" aria-label="ตัวอักษรปกติ" style="font-size:15px">ก</button><button data-fs="zl" aria-label="ตัวอักษรใหญ่" style="font-size:19px">ก</button><button data-fs="zx" aria-label="ตัวอักษรใหญ่มาก" style="font-size:23px">ก</button></div>
 </div>
 </div>
 </div>
@@ -654,7 +662,7 @@ table.t tr:nth-child(even) td{background:var(--panel)}
 .chip{font-size:13px;font-weight:600;padding:3px 11px;border-radius:99px;background:var(--panel);color:var(--mut)}
 .chip.d1{background:var(--soft-g);color:var(--green)}.chip.d2{background:var(--soft-y);color:#A16207}.chip.d3{background:var(--soft-r);color:var(--red)}
 .qno{font-weight:700;color:var(--orange);margin-right:6px}
-.qtext{font-size:18.5px;line-height:1.75;margin:0 0 14px}
+.qtext{font-size:19px;line-height:1.85;margin:0 0 16px}
 .qtext .st{display:block;background:var(--panel);border-radius:12px;padding:10px 14px;margin:10px 0;font-size:17px}
 .qfig{background:var(--panel);border-radius:16px;padding:10px;margin:0 0 16px;max-width:620px}
 .opts{display:grid;gap:10px}
@@ -707,6 +715,13 @@ table.t tr:nth-child(even) td{background:var(--panel)}
 .pal button.bad{background:var(--soft-r);border-color:var(--red);color:var(--red)}
 .part-h{font-size:15px;font-weight:600;color:var(--mut);margin:10px 0 0}
 .score-tbl td,.score-tbl th{text-align:center}
+.pf{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr) auto;gap:12px;align-items:end}
+.pf label{display:grid;gap:4px;font-weight:600;font-size:15px}
+.pf input{min-height:50px;border-radius:12px;border:2px solid var(--line);background:var(--card);padding:8px 12px;font-size:16px}
+.pf input:focus{border-color:var(--sky);outline:none}
+@media(max-width:760px){.pf{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.pf label:first-child,.pf button{grid-column:1/-1}}
+#score-tbl td,#score-tbl th{text-align:center;white-space:nowrap}
+.sent{color:var(--green);font-weight:600}.wait{color:#A16207;font-weight:600}
 .tf{display:flex;gap:8px;flex:0 0 auto}
 .tf button{min-height:46px;min-width:110px;border-radius:12px;border:2px solid var(--line);background:var(--card);font-weight:600;padding:6px 12px}
 .tf button.sel{border-color:var(--blue);background:var(--soft-b);color:var(--blue)}
@@ -728,6 +743,17 @@ footer.ft b{color:#fff}
 <div class="pr-head"><div class="wrap"><h2>แนวข้อสอบ</h2><p>คลังโจทย์ใหม่ 100 ข้อ ตรวจคำตอบทันที พร้อมเฉลยอธิบายเหตุผล และสนามสอบจำลองจับเวลา</p></div></div>
 <div class="wrap pr-body">
 <div id="pr-menu">
+<div class="panel" id="profile-panel">
+<h3><svg><use href="#i-pen"/></svg>ข้อมูลนักเรียน</h3>
+<p style="margin:0 0 12px;color:var(--mut);font-size:15.5px">กรอกก่อนทำสนามสอบจำลอง คะแนนจะบันทึกในเครื่องนี้และส่งให้ครู</p>
+<form id="pf" class="pf">
+<label>ชื่อ–นามสกุล<input id="st-name" autocomplete="name" placeholder="เช่น ด.ญ.ใจดี มีสุข" required></label>
+<label>เลขที่<input id="st-no" inputmode="numeric" placeholder="เช่น 12" required></label>
+<label>ห้อง<input id="st-room" placeholder="เช่น ม.1/3" required></label>
+<button class="btn b-blue" type="submit">บันทึกข้อมูล</button>
+</form>
+<p id="pf-now" style="margin:10px 0 0;font-weight:600"></p>
+</div>
 <div class="panel">
 <h3><svg><use href="#i-target"/></svg>สนามสอบจำลอง</h3>
 <p style="margin:0 0 12px">จำลองโครงสร้างข้อสอบกลางภาค: <b>ปรนัย 40 ข้อ (ข้อละ 0.25 คะแนน = 10 คะแนน)</b> + <b>เติมคำและประยุกต์ใช้ 3 ข้อใหญ่ (2 + 2 + 1 = 5 คะแนน)</b> · ปรนัยแบ่งตามตัวชี้วัด ม.1/4 และ ม.1/7 อย่างละ 20 ข้อ · คะแนนเต็ม <b>15 คะแนน</b> · เวลา <b>60 นาที</b> · เลือกได้ว่าจะให้เฉลยทันทีหรือเฉลยหลังส่งคำตอบ</p>
@@ -745,6 +771,12 @@ footer.ft b{color:#fff}
 <h3><svg><use href="#i-star"/></svg>ฝึกตามหัวข้อ</h3>
 <div class="modes" id="m-cat"></div>
 <div class="note"><b>วิธีนับจำนวนข้อ:</b> แบบฝึกเติมคำและจำแนกประเภทแต่ละชุดมีหลายช่อง แต่นับเป็น <b>1 ข้อ</b> และนับว่าตอบถูกเมื่อเติมถูก <b>ครบทุกช่อง</b> · โจทย์แบบเลือกหลายคำตอบก็นับเป็น 1 ข้อ และต้องเลือกถูกครบโดยไม่เลือกตัวเลือกที่ผิด · คลังทั้งหมดจึงมี <b>100 ข้อพอดี</b></div>
+</div>
+<div class="panel">
+<h3><svg><use href="#i-clock"/></svg>ประวัติคะแนนสอบจำลอง</h3>
+<div id="score-sum" class="hist-stats" style="margin-bottom:10px"></div>
+<div class="scroll"><table class="t" id="score-tbl"><thead><tr><th>วันที่–เวลา</th><th>โหมด</th><th>ปรนัย /10</th><th>เติมคำ /5</th><th>รวม /15</th><th>ส่งครู</th></tr></thead><tbody></tbody></table></div>
+<p id="score-empty" class="note">ยังไม่มีประวัติ ทำสนามสอบจำลองแล้วคะแนนจะขึ้นที่นี่</p>
 </div>
 <div class="panel">
 <h3><svg><use href="#i-check"/></svg>ประวัติการฝึก</h3>
@@ -1168,6 +1200,8 @@ const MOCK2 = [
 </style>
 <script>
 {
+/* ใส่ลิงก์ Web app จาก Google Apps Script ตรงนี้ เพื่อส่งคะแนนเข้า Google Sheets ของครู */
+const SHEET_URL = '';
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const CATS = {1:{n:'การหดและขยายตัวของสสาร',ch:1,s:'s1-2'},2:{n:'การประยุกต์ใช้การหดและขยายตัว',ch:1,s:'s1-5'},3:{n:'การถ่ายโอนความร้อน',ch:2,s:'s2-2'},4:{n:'ตัวนำและฉนวนความร้อน',ch:2,s:'s2-6'},5:{n:'การประยุกต์ใช้การถ่ายโอนความร้อน',ch:2,s:'s2-9'},6:{n:'แบบฝึกเติมคำและจำแนกประเภท',ch:0,s:'s2-5'}};
 const DN = {1:'ง่าย',2:'ปานกลาง',3:'ยาก'};
@@ -1182,7 +1216,7 @@ const typeLabel = q => q.type === 'multi' ? 'เลือกหลายคำ�
 const KEY = 'science-review-m1-v1';
 let store = {};
 try { store = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { store = {}; }
-store.wrong = store.wrong || []; store.stats = store.stats || {}; store.hist = store.hist || [];
+store.wrong = store.wrong || []; store.stats = store.stats || {}; store.hist = store.hist || []; store.scores = store.scores || [];
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} };
 function record(id, ok) {
   const st = store.stats[id] || [0, 0]; st[0]++; if (ok) st[1]++; store.stats[id] = st;
@@ -1262,6 +1296,33 @@ $('#q').addEventListener('keydown', e => { if (e.key === 'Enter') { const f = $(
 $('#sres').addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (b) { $('#sres').classList.remove('on'); gotoSec(b.dataset.go); } });
 document.addEventListener('click', e => { if (!e.target.closest('.srch')) $('#sres').classList.remove('on'); });
 
+/* ---------- font size ---------- */
+function setFs(c) { document.body.classList.remove('zl', 'zx'); if (c) document.body.classList.add(c); $$('.fsz button').forEach(b => b.classList.toggle('on', b.dataset.fs === (c || ''))); store.fs = c || ''; save(); }
+$$('.fsz button').forEach(b => b.onclick = () => setFs(b.dataset.fs));
+
+/* ---------- student profile & scores ---------- */
+const pfText = p => p ? `${p.name} · เลขที่ ${p.no} · ห้อง ${p.room}` : '';
+function renderProfile() {
+  const p = store.profile;
+  if (p) { $('#st-name').value = p.name; $('#st-no').value = p.no; $('#st-room').value = p.room; }
+  $('#pf-now').innerHTML = p ? `<span class="sent">✓ บันทึกแล้ว:</span> ${escH(pfText(p))}` : '<span class="wait">ยังไม่ได้กรอกข้อมูล</span>';
+}
+$('#pf').addEventListener('submit', e => { e.preventDefault(); const name = $('#st-name').value.trim(), no = $('#st-no').value.trim(), room = $('#st-room').value.trim(); if (!name || !no || !room) { toast('กรอกให้ครบทั้งชื่อ เลขที่ และห้อง'); return; } store.profile = {name, no, room}; save(); renderProfile(); toast('บันทึกข้อมูลนักเรียนแล้ว'); });
+const sentLabel = s => s.sent === true ? '<span class="sent">ส่งแล้ว</span>' : s.sent === 'local' ? '<span style="color:var(--mut)">เก็บในเครื่อง</span>' : '<span class="wait">รอส่ง</span>';
+function renderScores() {
+  const sc = store.scores, tb = $('#score-tbl tbody');
+  $('#score-empty').hidden = !!sc.length; $('#score-tbl').hidden = !sc.length;
+  tb.innerHTML = sc.slice().reverse().map(s => `<tr><td>${new Date(s.t).toLocaleString('th-TH', {dateStyle: 'short', timeStyle: 'short'})}</td><td>${s.mode}</td><td>${s.p1}</td><td>${s.p2}</td><td><b>${s.total}</b></td><td>${sentLabel(s)}</td></tr>`).join('');
+  if (sc.length) { const tots = sc.map(s => +s.total); $('#score-sum').innerHTML = `<span>ทำแล้ว <b>${sc.length}</b> ครั้ง</span><span>สูงสุด <b>${Math.max(...tots)}</b>/15</span><span>เฉลี่ย <b>${(tots.reduce((a, b) => a + b, 0) / tots.length).toFixed(2)}</b>/15</span><span>ล่าสุด <b>${tots[tots.length - 1]}</b>/15</span>`; } else $('#score-sum').innerHTML = '';
+}
+function sendScore(s) {
+  if (!SHEET_URL) { s.sent = 'local'; save(); return Promise.resolve(); }
+  const body = JSON.stringify({time: new Date(s.t).toISOString(), name: s.name, no: s.no, room: s.room, mode: s.mode, part1: s.p1, part2: s.p2, total: s.total, percent: s.pct, used: s.used, weak: s.weak});
+  return fetch(SHEET_URL, {method: 'POST', mode: 'no-cors', headers: {'Content-Type': 'text/plain;charset=utf-8'}, body}).then(() => { s.sent = true; save(); }).catch(() => { s.sent = false; save(); });
+}
+function flushScores() { const p = store.scores.filter(s => s.sent === false || (s.sent === 'local' && SHEET_URL)); if (!p.length) return; Promise.all(p.map(sendScore)).then(() => { if (!sess && !exam) renderScores(); }); }
+addEventListener('online', flushScores);
+
 /* ---------- scroll: progress & to top ---------- */
 function onScroll() {
   const y = scrollY, h = document.documentElement.scrollHeight - innerHeight;
@@ -1289,6 +1350,7 @@ function renderMenu() {
   $('#m-rand').innerHTML = modeBtn('r10', 'สุ่มแนวข้อสอบ 10 ข้อ', 'อุ่นเครื่องเร็ว ๆ คละทุกหัวข้อ', '10 ข้อ', 'blue') + modeBtn('r20', 'สุ่มแนวข้อสอบ 20 ข้อ', 'ทบทวนคละทั้งสองบท', '20 ข้อ') + modeBtn('r40', 'สุ่มแนวข้อสอบ 40 ข้อ', 'เท่าจำนวนปรนัยในข้อสอบจริง', '40 ข้อ') + modeBtn('all', 'ฝึกทำทุกข้อ', 'ครบทั้งคลัง สลับลำดับให้ใหม่ทุกครั้ง', '100 ข้อ') + modeBtn('wrong', 'ทบทวนเฉพาะข้อที่ตอบผิด', w ? 'ตอบถูกแล้วจะถูกนำออกจากรายการ' : 'ยังไม่มีข้อที่ตอบผิด ลองฝึกก่อน', w + ' ข้อ', w ? 'hot' : '');
   $('#m-ch').innerHTML = modeBtn('ch1', 'บทที่ 1 การหดและขยายตัวของสสาร', 'ตัวชี้วัด ว 2.3 ม.1/4 (รวมแบบฝึกเติมคำที่เกี่ยวข้อง)', poolCh(1).length + ' ข้อ') + modeBtn('ch2', 'บทที่ 2 การถ่ายโอนพลังงานความร้อน', 'ตัวชี้วัด ว 2.3 ม.1/7 (รวมแบบฝึกเติมคำที่เกี่ยวข้อง)', poolCh(2).length + ' ข้อ');
   $('#m-cat').innerHTML = [1, 2, 3, 4, 5, 6].map(c => modeBtn('c' + c, CATS[c].n, c === 6 ? 'เติมคำศัพท์และจำแนกประเภท ข้อละหลายช่อง' : (CATS[c].ch === 1 ? 'บทที่ 1' : 'บทที่ 2'), poolCat(c).length + ' ข้อ')).join('');
+  renderProfile(); renderScores();
   const ids = Object.keys(store.stats), tot = ids.reduce((s, k) => s + store.stats[k][0], 0), ok = ids.reduce((s, k) => s + store.stats[k][1], 0);
   const lastMock = store.hist.filter(h => h.mock).slice(-1)[0];
   $('#hist').innerHTML = `<span>เคยทำแล้ว <b>${ids.length}</b>/100 ข้อ</span><span>ตอบถูกสะสม <b>${tot ? Math.round(ok / tot * 100) : 0}%</b></span><span>รอทบทวน <b>${w}</b> ข้อ</span><span>สอบจำลองล่าสุด <b>${lastMock ? lastMock.score + '/15' : '–'}</b></span>`;
@@ -1446,6 +1508,7 @@ function finish() {
 let exam = null, timerId = null;
 const MOCK_DIST = {1: 13, 2: 7, 3: 11, 4: 4, 5: 5};
 function startExam(instant) {
+  if (!store.profile) { $('#profile-panel').scrollIntoView({behavior: 'smooth', block: 'center'}); $('#st-name').focus(); toast('กรอกชื่อ เลขที่ และห้องก่อนเริ่มสอบจำลอง'); return; }
   sess = null;
   let mc = [];
   for (const c in MOCK_DIST) mc = mc.concat(shuffle(QB.filter(q => q.c == c && !q.type).map(q => q.id)).slice(0, MOCK_DIST[c]));
@@ -1492,7 +1555,7 @@ function renderExam() {
     body = `<div class="chips"><span class="chip">ตอนที่ 2</span></div><h3 style="font-size:20px">ข้อ ${i + 1}. ${m.title}</h3><p class="qtext">${m.q}</p><div id="qb">${p2Body(m, exam.p2[m.id], rv)}</div>${rv ? `<div class="fb ${p2Score(m) === p2Max(m) ? 'ok' : 'bad'}"><h4>ได้ ${p2Score(m)} จาก ${p2Max(m)} คะแนน</h4><p><b>เฉลยอธิบาย:</b> ${m.e}</p></div>` : ''}`;
   }
   $('#pr-run').innerHTML = `
-  <div class="exam-bar"><div class="timer" id="timer"><svg><use href="#i-clock"/></svg><span>${fmt(exam.end - Date.now())}</span></div><span id="ansc" style="font-size:15px;color:var(--mut)">ตอบแล้ว ${answeredCount()}/${total} ข้อ</span><button class="btn b-pri" data-x="submit">ส่งคำตอบ</button></div>
+  <div class="exam-bar"><div class="timer" id="timer"><svg><use href="#i-clock"/></svg><span>${fmt(exam.end - Date.now())}</span></div><span style="font-size:15px;font-weight:600">${escH(pfText(store.profile))}</span><span id="ansc" style="font-size:15px;color:var(--mut)">ตอบแล้ว ${answeredCount()}/${total} ข้อ</span><button class="btn b-pri" data-x="submit">ส่งคำตอบ</button></div>
   <div class="qcard">${body}
   <div class="qnav"><button class="btn b-ghost" data-x="prev" ${i ? '' : 'disabled'}>← ข้อก่อนหน้า</button><button class="btn b-blue" data-x="next" ${i < total - 1 ? '' : 'disabled'}>ข้อถัดไป →</button></div></div>
   <div class="panel" style="margin-top:16px"><h3 style="font-size:18px">แผงข้อสอบ</h3>${palette()}<p style="font-size:14px;color:var(--mut);margin:8px 0 0">สีฟ้า = ตอบแล้ว · กรอบส้ม = ข้อปัจจุบัน · ${exam.instant ? 'โหมดเฉลยทันที' : 'ไม่แสดงเฉลยระหว่างสอบ'}</p>
@@ -1530,13 +1593,19 @@ function submitExam() {
   const used = Math.min(60 * 60, Math.round((Date.now() - (exam.end - 3600000)) / 1000));
   exam.result = {mcOk, p2, p2max};
   const f2 = v => (Math.round(v * 100) / 100).toString();
-  store.hist.push({t: Date.now(), m: 'สอบจำลอง', mock: 1, score: f2(total)}); store.hist = store.hist.slice(-50); save();
+  store.hist.push({t: Date.now(), m: 'สอบจำลอง', mock: 1, score: f2(total)}); store.hist = store.hist.slice(-50);
+  const pf = store.profile || {name: '-', no: '-', room: '-'};
+  const entry = {t: Date.now(), name: pf.name, no: pf.no, room: pf.room, mode: exam.instant ? 'เฉลยทันที' : 'เหมือนจริง', p1: f2(s1), p2: f2(s2), total: f2(total), pct: Math.round(total / 15 * 100), used: fmt(used * 1000), weak: '', sent: false};
+  store.scores.push(entry); store.scores = store.scores.slice(-100); save();
+  const sendP = sendScore(entry);
   const weak = {}; exam.mc.forEach(id => { if (!mcOk.includes(id)) { const c = byId[id].c; weak[c] = (weak[c] || 0) + 1; } });
+  entry.weak = Object.keys(weak).map(c => CATS[c].n + ' ' + weak[c]).join(', '); save();
   const review = exam.mc.map((id, i) => { const q = byId[id], p = exam.ans[id]; const st = {pick: p, correct: p === q.a};
     return `<div class="qcard" id="rv${i}" style="margin-bottom:14px">${head(q, i + 1, 40).replace(/<div class="chips">[\s\S]*?<\/div>/, `<div class="chips"><span class="chip">${CATS[q.c].n}</span><span class="chip d${q.d}">${DN[q.d]}</span>${p === undefined ? '<span class="chip d3">ไม่ได้ตอบ</span>' : ''}</div>`)}${qBody(q, st, exam.perm[id], null, true)}${fbBox(q, st, exam.perm[id])}</div>`; }).join('') +
     MOCK2.map((m, k) => `<div class="qcard" id="rv${40 + k}" style="margin-bottom:14px"><h3 style="font-size:20px">ข้อ ${41 + k}. ${m.title}</h3><p class="qtext">${m.q}</p>${p2Body(m, exam.p2[m.id], true)}<div class="fb ${p2[k] === p2max[k] ? 'ok' : 'bad'}"><h4>ได้ ${f2(p2[k])} จาก ${f2(p2max[k])} คะแนน</h4><p><b>เฉลยอธิบาย:</b> ${m.e}</p></div></div>`).join('');
   $('#pr-run').innerHTML = `<div class="panel">
     <h3><svg><use href="#i-target"/></svg>ผลสอบจำลอง</h3>
+    <p style="margin:0 0 6px;font-weight:600">${escH(pfText(store.profile))} · โหมด${entry.mode}</p><p id="send-st" class="wait" style="margin:0">${SHEET_URL ? 'กำลังส่งคะแนนให้ครู…' : 'บันทึกคะแนนไว้ในประวัติของเครื่องนี้แล้ว'}</p>
     <div class="res-big"><div><b style="color:var(--blue)">${f2(total)}</b><span>คะแนนรวม / 15</span></div><div><b>${Math.round(total / 15 * 100)}%</b><span>ร้อยละคะแนน</span></div><div><b style="color:var(--green)">${mcOk.length}</b><span>ปรนัยถูก / 40</span></div><div><b>${fmt(used * 1000)}</b><span>เวลาที่ใช้ (นาที:วินาที)</span></div></div>
     <div class="scroll"><table class="t score-tbl"><thead><tr><th>ส่วน</th><th>คะแนนที่ได้</th><th>คะแนนเต็ม</th></tr></thead><tbody>
     <tr><td>ตอนที่ 1 ปรนัย 40 ข้อ (${mcOk.length} × 0.25)</td><td>${f2(s1)}</td><td>10</td></tr>
@@ -1547,12 +1616,15 @@ function submitExam() {
     <div class="qnav" style="justify-content:flex-start"><button class="btn b-pri" data-x="again">สอบจำลองอีกครั้ง (สุ่มชุดใหม่)</button><button class="btn b-blue" data-x="menu">กลับไปเลือกโหมดฝึก</button></div></div>
     <h3 style="margin:24px 0 12px;font-size:22px">เฉลยละเอียดทุกข้อ</h3>${review}`;
   scrollTo(0, 0);
+  sendP.then(() => { const el = $('#send-st'); if (!el || !SHEET_URL) return; el.className = entry.sent === true ? 'sent' : 'wait'; el.textContent = entry.sent === true ? '✓ ส่งคะแนนให้ครูแล้ว' : 'ยังส่งไม่ได้ (ไม่มีอินเทอร์เน็ต) ระบบจะส่งให้อัตโนมัติเมื่อออนไลน์'; });
 }
 
 /* ---------- init ---------- */
 $$('.stack td:not([data-l])').forEach(c => { let i = 0, p = c; while (p = p.previousElementSibling) i += p.colSpan; c.dataset.l = c.closest('table').rows[0].cells[i]?.textContent || ''; });
 renderFigs(document);
+if (store.fs) setFs(store.fs);
 setCh('ch1');
+flushScores();
 show();
 }
 </script>
